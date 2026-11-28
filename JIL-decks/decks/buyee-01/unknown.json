@@ -1,0 +1,99 @@
+{
+"title": "buyee-01.txt",
+"url": "",
+"known_before_pct": 14.3,
+"unknown": [
+{
+"lemma": "下記",
+"form": "下記",
+"reading": "かき",
+"pos": "名詞",
+"count": 1,
+"first": 0,
+"first_t": 0,
+"lines": [
+{
+"t": 0,
+"text": "下記"
+}
+]
+},
+{
+"lemma": "商品",
+"form": "商品",
+"reading": "しょうひん",
+"pos": "名詞",
+"count": 1,
+"first": 1,
+"first_t": 0,
+"lines": [
+{
+"t": 0,
+"text": "商品"
+}
+]
+},
+{
+"lemma": "弊社",
+"form": "弊社",
+"reading": "へいしゃ",
+"pos": "名詞",
+"count": 1,
+"first": 2,
+"first_t": 0,
+"lines": [
+{
+"t": 0,
+"text": "弊社"
+}
+]
+},
+{
+"lemma": "部署",
+"form": "部署",
+"reading": "ぶしょ",
+"pos": "名詞",
+"count": 1,
+"first": 3,
+"first_t": 0,
+"lines": [
+{
+"t": 0,
+"text": "担当部署"
+}
+]
+},
+{
+"lemma": "販売",
+"form": "販売",
+"reading": "はんばい",
+"pos": "名詞",
+"count": 1,
+"first": 4,
+"first_t": 0,
+"lines": [
+{
+"t": 0,
+"text": "販売"
+}
+]
+},
+{
+"lemma": "照会",
+"form": "照会",
+"reading": "しょうかい",
+"pos": "名詞",
+"count": 1,
+"first": 5,
+"first_t": 0,
+"lines": [
+{
+"t": 0,
+"text": "照会"
+}
+]
+}
+],
+"names": {},
+"known_chunks_heard": []
+}

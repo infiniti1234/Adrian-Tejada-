@@ -1,0 +1,228 @@
+[
+ {
+  "target": "商品",
+  "kind": "word",
+  "sentence": "この商品は明日届きます。",
+  "reading": "しょうひん",
+  "meaning": "product, goods",
+  "translation": "This product arrives tomorrow.",
+  "note": "From your Buyee email: 「下記の商品につきまして」",
+  "wm": [
+   "a product, goods, an item for sale",
+   "The everyday word on shopping sites and in order emails."
+  ],
+  "wb": [
+   "商：trade",
+   "品：goods, item",
+   "Whole: goods for trade."
+  ],
+  "we": [
+   "product",
+   "item",
+   "goods"
+  ],
+  "sm": [
+   "The item they ordered will be delivered tomorrow.",
+   "A delivery notice."
+  ],
+  "sb": [
+   "この商品は：this product",
+   "明日：tomorrow",
+   "届きます。：will arrive",
+   "Whole: this product arrives tomorrow."
+  ],
+  "se": [
+   "This product arrives tomorrow.",
+   "This item will be delivered tomorrow.",
+   "Your order arrives tomorrow."
+  ]
+ },
+ {
+  "target": "下記",
+  "kind": "word",
+  "sentence": "下記の商品をご確認ください。",
+  "reading": "かき",
+  "meaning": "the following (written below)",
+  "translation": "Please check the product below.",
+  "note": "From your Buyee email: 「下記の商品につきまして」. The opposite is 上記 (じょうき, the above).",
+  "wm": [
+   "the following, mentioned below",
+   "Written and formal: emails, forms, notices. 上記 = the above."
+  ],
+  "wb": [
+   "下：below",
+   "記：write, record",
+   "Whole: written below."
+  ],
+  "we": [
+   "the following",
+   "below",
+   "listed below"
+  ],
+  "sm": [
+   "They ask you to look at the item listed underneath.",
+   "A business email."
+  ],
+  "sb": [
+   "下記の商品を：the product below",
+   "ご確認ください。：please check (polite)",
+   "Whole: please check the product below."
+  ],
+  "se": [
+   "Please check the product below.",
+   "Please confirm the following item.",
+   "Kindly check the item listed below."
+  ]
+ },
+ {
+  "target": "販売",
+  "kind": "word",
+  "sentence": "この商品は日本でしか販売していません。",
+  "reading": "はんばい",
+  "meaning": "sale, selling",
+  "translation": "This product is only sold in Japan.",
+  "note": "From your Buyee email: 「販売元ストア」. 販売元 = the seller, the shop selling it.",
+  "wm": [
+   "selling, sales",
+   "販売する = to sell (formal). 販売元 = the seller. 発売 = release."
+  ],
+  "wb": [
+   "販：sell, trade",
+   "売：sell",
+   "Whole: selling."
+  ],
+  "we": [
+   "sale",
+   "selling",
+   "sales"
+  ],
+  "sm": [
+   "You can only buy this item in Japan.",
+   "Product information."
+  ],
+  "sb": [
+   "この商品は：this product",
+   "日本でしか：only in Japan",
+   "販売していません。：isn't sold",
+   "Whole: this product is only sold in Japan."
+  ],
+  "se": [
+   "This product is only sold in Japan.",
+   "You can only buy this in Japan.",
+   "It's a Japan-only product."
+  ]
+ },
+ {
+  "target": "弊社",
+  "kind": "word",
+  "sentence": "弊社をご利用いただき、ありがとうございます。",
+  "reading": "へいしゃ",
+  "meaning": "our company (humble)",
+  "translation": "Thank you for using our company.",
+  "note": "From your Buyee email: 「弊社の担当部署にて」. Someone else's company is 御社 (おんしゃ) when spoken, 貴社 (きしゃ) when written.",
+  "wm": [
+   "our company (humble)",
+   "Used when talking about your own company to customers. Very common in business emails."
+  ],
+  "wb": [
+   "弊：humble, worn-out",
+   "社：company",
+   "Whole: our humble company."
+  ],
+  "we": [
+   "our company",
+   "we",
+   "us"
+  ],
+  "sm": [
+   "A business thanks a customer for using it.",
+   "The start of a business email."
+  ],
+  "sb": [
+   "弊社を：our company",
+   "ご利用いただき、：your using (humble)",
+   "ありがとうございます。：thank you",
+   "Whole: thank you for using our company."
+  ],
+  "se": [
+   "Thank you for using our company.",
+   "Thank you for choosing us.",
+   "We appreciate your business."
+  ]
+ },
+ {
+  "target": "担当部署",
+  "kind": "word",
+  "sentence": "担当部署に確認いたします。",
+  "reading": "たんとうぶしょ",
+  "meaning": "the department in charge",
+  "translation": "I'll check with the department in charge.",
+  "note": "From your Buyee email: 「弊社の担当部署にて」. 担当者 = the person in charge.",
+  "wm": [
+   "the department in charge, the responsible department",
+   "担当 = in charge of. 部署 = a department, a section."
+  ],
+  "wb": [
+   "担当：in charge",
+   "部：part, division",
+   "署：office",
+   "Whole: the division in charge."
+  ],
+  "we": [
+   "department in charge",
+   "responsible team",
+   "relevant department"
+  ],
+  "sm": [
+   "Support will ask the right team about it.",
+   "A customer-support reply."
+  ],
+  "sb": [
+   "担当部署に：with the department in charge",
+   "確認いたします。：will check (humble)",
+   "Whole: I'll check with the department in charge."
+  ],
+  "se": [
+   "I'll check with the department in charge.",
+   "I'll confirm with the relevant team.",
+   "Let me check with the responsible department."
+  ]
+ },
+ {
+  "target": "照会",
+  "kind": "word",
+  "sentence": "販売元に照会しております。",
+  "reading": "しょうかい",
+  "meaning": "inquiry, checking with",
+  "translation": "We're making an inquiry with the seller.",
+  "note": "From your Buyee email: 「販売元ストアへの照会」. Don't mix it up with 紹介 (しょうかい, introduction): same sound, different word.",
+  "wm": [
+   "an inquiry, checking with someone",
+   "照会する = to make an inquiry. Formal; for orders, accounts, records."
+  ],
+  "wb": [
+   "照：shine on, check against",
+   "会：meet",
+   "Whole: checking against."
+  ],
+  "we": [
+   "inquiry",
+   "query",
+   "checking with"
+  ],
+  "sm": [
+   "They're asking the shop about your order.",
+   "A customer-support update."
+  ],
+  "sb": [
+   "販売元に：with the seller",
+   "照会しております。：are making an inquiry (humble)",
+   "Whole: we're making an inquiry with the seller."
+  ],
+  "se": [
+   "We're making an inquiry with the seller.",
+   "We're checking with the seller.",
+   "We've contacted the seller to ask."
+  ]
+ }
+]
