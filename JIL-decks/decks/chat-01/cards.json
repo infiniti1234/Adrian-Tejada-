@@ -1,0 +1,41 @@
+[
+ {
+  "target": "測る",
+  "kind": "word",
+  "sentence": "でもその試験は話す力を測らない。",
+  "reading": "はかる",
+  "meaning": "to measure",
+  "translation": "But that test doesn't measure speaking ability.",
+  "note": "測らない = doesn't (by design). 測れない = can't (a limitation). For tests you can also say 評価しない (doesn't evaluate).",
+  "wm": [
+   "to measure (size, time, temperature; also ability)",
+   "Tests 測る an ability: 話す力を測る = measure speaking ability. Not テストする for abilities."
+  ],
+  "wb": [
+   "測：measure",
+   "る：part of the word (okurigana)",
+   "Whole: to measure."
+  ],
+  "we": [
+   "measure",
+   "gauge",
+   "assess"
+  ],
+  "sm": [
+   "The test doesn't check how well you can speak.",
+   "Telling a friend about the JLPT."
+  ],
+  "sb": [
+   "でも：but",
+   "その試験は：that test",
+   "話す力を：speaking ability",
+   "測らない。：doesn't measure",
+   "Whole: but that test doesn't measure speaking ability."
+  ],
+  "se": [
+   "But that test doesn't measure speaking ability.",
+   "But that exam doesn't test how well you speak.",
+   "That test doesn't check your speaking, though."
+  ]
+ }
+]
