@@ -151,6 +151,7 @@ def token_readings(sent):
         if t.surface == "人" and prev in ("日本", "外国", "中国", "韓国", "アメリカ", "イギリス", "フランス", "ドイツ", "イタリア", "スペイン", "ロシア"): kana = "じん"  # 日本人
         if t.surface.startswith("言") and hira(kana[:1]) == "ゆ": kana = "い" + hira(kana[1:])  # 言う is written いう (ゆう is only its sound)
         if t.surface == "種" and prev == "ある": kana = "しゅ"  # ある種
+        if t.surface == "日" and (prev == "誕生" or prev.endswith("曜")): kana = "び"  # 誕生日, 日曜日 end in び
         if t.surface == "何":
             nxt = toks[ti + 1].surface if ti + 1 < len(toks) else ""
             nxt_verb = ti + 1 < len(toks) and toks[ti + 1].feature.pos1 == "動詞"

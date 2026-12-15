@@ -1,0 +1,2062 @@
+[
+ {
+  "target": "ごちゃごちゃ",
+  "kind": "word",
+  "sentence": "ごちゃごちゃ言わんといて。",
+  "t": 43,
+  "video_line": "それをごちゃごちゃ言われると本当にその出…",
+  "video_word": "ごちゃごちゃ",
+  "video_clip": [
+   43.81,
+   48.63
+  ],
+  "video_cut": [
+   "それをごちゃごちゃ",
+   "なくなっちゃう"
+  ],
+  "video_front": "それをごちゃごちゃ言われると、本当にその、出す気がなくなっちゃう。",
+  "video_en": "When people nag me about it, I honestly lose the will to post it.",
+  "front": "video",
+  "reading": "",
+  "meaning": "messy; going on and on (complaining)",
+  "translation": "Don't go on about it.",
+  "note": "言わんといて = 言わないで (Kansai).",
+  "wm": [
+   "messy, cluttered; ごちゃごちゃ言う = to nag, to go on and on",
+   "Hikaru: comments that ごちゃごちゃ言う make him not want to post."
+  ],
+  "wb": [
+   "ごちゃごちゃ：sound word for a jumbled mess"
+  ],
+  "we": [
+   "nag",
+   "go on and on",
+   "messy"
+  ],
+  "sm": [
+   "They want someone to stop complaining.",
+   "Telling a friend to drop it."
+  ],
+  "sb": [
+   "ごちゃごちゃ：on and on",
+   "言わんといて。：don't say (Kansai)",
+   "Whole: don't go on about it."
+  ],
+  "se": [
+   "Don't go on about it.",
+   "Stop going on about it.",
+   "Quit nagging me."
+  ]
+ },
+ {
+  "target": "書籍",
+  "kind": "word",
+  "sentence": "この書籍はネットで買える。",
+  "t": 299,
+  "video_line": "…インとか関係ないですよそれだったら僕の書籍も1回サブ上がってるでしょ光…",
+  "video_word": "書籍",
+  "video_clip": [
+   300.19,
+   302.57
+  ],
+  "video_cut": [
+   "僕の書籍も",
+   "上がってるでしょ"
+  ],
+  "video_front": "僕の書籍も1回サブ上がってるでしょ。",
+  "video_en": "Even my book video went up on the sub channel once, right?",
+  "front": "video",
+  "reading": "しょせき",
+  "meaning": "book, publication",
+  "translation": "You can buy this book online.",
+  "note": "",
+  "wm": [
+   "a book, a publication (formal)",
+   "The formal word for 本, used in shops and business. Hikaru calls his book 僕の書籍."
+  ],
+  "wb": [
+   "書：write, book",
+   "籍：register, record",
+   "Whole: written records, books."
+  ],
+  "we": [
+   "book",
+   "publication",
+   "title"
+  ],
+  "sm": [
+   "The book is sold on the internet.",
+   "Talking about where to buy something."
+  ],
+  "sb": [
+   "この書籍は：this book",
+   "ネットで買える。：can be bought online",
+   "Whole: you can buy this book online."
+  ],
+  "se": [
+   "You can buy this book online.",
+   "This book is available online.",
+   "You can get this book on the internet."
+  ]
+ },
+ {
+  "target": "ちなみに",
+  "kind": "chunk",
+  "sentence": "ちなみに、俺も同じこと思ってた。",
+  "t": 59,
+  "video_forms": [
+   "ちなみに"
+  ],
+  "video_line": "…物上げようって全員意識高くなってやっててちなみにミッキーの誕生日動画に関しては僕チェックしてない…",
+  "video_word": "ちなみに",
+  "video_clip": [
+   58.87,
+   62.23
+  ],
+  "video_cut": [
+   "ちなみにミッキー",
+   "してない"
+  ],
+  "video_front": "ちなみにミッキーの誕生日動画に関しては、僕チェックしてないです。",
+  "video_en": "By the way, I didn't check Mickey's birthday video myself.",
+  "front": "video",
+  "reading": "",
+  "meaning": "by the way",
+  "translation": "By the way, I thought the same thing.",
+  "note": "",
+  "wm": [
+   "by the way, incidentally",
+   "Adds a side fact. Very common in YouTube talk."
+  ],
+  "wb": [
+   "ちなみに：adverb for by the way (因みに)"
+  ],
+  "we": [
+   "by the way",
+   "incidentally",
+   "for what it's worth"
+  ],
+  "sm": [
+   "They add that they agree.",
+   "Chatting."
+  ],
+  "sb": [
+   "ちなみに、：by the way",
+   "俺も：I also",
+   "同じこと思ってた。：was thinking the same thing",
+   "Whole: by the way, I thought the same thing."
+  ],
+  "se": [
+   "By the way, I thought the same thing.",
+   "Incidentally, I was thinking that too.",
+   "Oh, and I thought the same."
+  ]
+ },
+ {
+  "target": "かわいそう",
+  "kind": "word",
+  "sentence": "それはちょっとかわいそうやな。",
+  "t": 74,
+  "video_forms": [
+   "かわいそう",
+   "可愛そう"
+  ],
+  "video_line": "…断だからこれはかわいそうかわいそうじゃないとかっていうのを考えてないんですよ!",
+  "video_word": "かわいそう",
+  "video_clip": [
+   74.61,
+   77.52
+  ],
+  "video_cut": [
+   "これはかわいそう",
+   "考えてないんですよ"
+  ],
+  "video_front": "これはかわいそう、かわいそうじゃないとかっていうのを考えてないんですよ。",
+  "video_en": "I don't think about whether it's unfair to someone or not.",
+  "front": "video",
+  "reading": "",
+  "meaning": "poor thing, unfair (on someone)",
+  "translation": "That's a bit unfair on them.",
+  "note": "やな = だな (Kansai).",
+  "wm": [
+   "pitiful, poor thing; unfair on someone",
+   "Said when you feel sorry for someone. Hikaru: viewers said it was かわいそう for Mickey."
+  ],
+  "wb": [
+   "かわいそう：adjective for pitiful (可哀想)"
+  ],
+  "we": [
+   "poor thing",
+   "pitiful",
+   "unfair on them"
+  ],
+  "sm": [
+   "They feel sorry for someone.",
+   "Reacting to someone's bad luck."
+  ],
+  "sb": [
+   "それは：that",
+   "ちょっとかわいそうやな。：is a bit unfair on them (Kansai やな)",
+   "Whole: that's a bit unfair on them."
+  ],
+  "se": [
+   "That's a bit unfair on them.",
+   "Aw, poor thing.",
+   "That's kind of harsh on them."
+  ]
+ },
+ {
+  "target": "前日",
+  "kind": "word",
+  "sentence": "旅行の前日はワクワクして眠れない。",
+  "t": 84,
+  "reading": "ぜんじつ",
+  "meaning": "the day before",
+  "translation": "I can't sleep the day before a trip; I'm too excited.",
+  "note": "",
+  "wm": [
+   "the day before, the previous day",
+   "旅行の前日 = the day before a trip."
+  ],
+  "wb": [
+   "前：before",
+   "日：day",
+   "Whole: the day before."
+  ],
+  "we": [
+   "day before",
+   "previous day",
+   "eve"
+  ],
+  "sm": [
+   "Excitement keeps them awake before travelling.",
+   "Talking about a trip."
+  ],
+  "sb": [
+   "旅行の前日は：the day before a trip",
+   "ワクワクして：excited",
+   "眠れない。：can't sleep",
+   "Whole: I can't sleep the day before a trip; I'm too excited."
+  ],
+  "se": [
+   "I can't sleep the day before a trip; I'm too excited.",
+   "I'm too excited to sleep the night before a trip.",
+   "The day before a trip, I can't sleep."
+  ]
+ },
+ {
+  "target": "構成",
+  "kind": "word",
+  "sentence": "この動画、構成がうまいな。",
+  "t": 94,
+  "video_line": "構成も似ちゃってるし近いし感覚も…",
+  "video_word": "構成",
+  "video_clip": [
+   93.99,
+   95.45
+  ],
+  "video_cut": [
+   "構成も似ちゃ",
+   "似ちゃってるし"
+  ],
+  "video_front": "構成も似ちゃってるし。",
+  "video_en": "And the structure is similar too.",
+  "front": "video",
+  "reading": "こうせい",
+  "meaning": "structure, composition",
+  "translation": "This video is well structured.",
+  "note": "",
+  "wm": [
+   "structure, composition, how something is put together",
+   "For videos, stories, teams."
+  ],
+  "wb": [
+   "構：build",
+   "成：make",
+   "Whole: building up."
+  ],
+  "we": [
+   "structure",
+   "composition",
+   "layout"
+  ],
+  "sm": [
+   "The video is well organised.",
+   "Praising a video."
+  ],
+  "sb": [
+   "この動画、：this video",
+   "構成がうまいな。：has good structure",
+   "Whole: this video is well structured."
+  ],
+  "se": [
+   "This video is well structured.",
+   "This video's really well put together.",
+   "The structure of this video is great."
+  ]
+ },
+ {
+  "target": "くどい",
+  "kind": "word",
+  "sentence": "同じ話ばっかりで、くどいわ。",
+  "t": 314,
+  "video_forms": [
+   "くどく",
+   "くどい"
+  ],
+  "video_line": "…年を話すみたいなやったからこれ以上くどくなるかなと思って成立ばっかした…",
+  "video_word": "くどく",
+  "video_clip": [
+   314.59,
+   316.61
+  ],
+  "video_cut": [
+   "これ以上くど",
+   "思って"
+  ],
+  "video_front": "これ以上くどくなるかなと思って。",
+  "video_en": "I thought it'd get repetitive if I went on any more.",
+  "front": "video",
+  "reading": "",
+  "meaning": "repetitive, long-winded",
+  "translation": "It's the same story over and over; it's tedious.",
+  "note": "",
+  "wm": [
+   "long-winded, repetitive; too rich (taste)",
+   "Used when someone keeps saying the same thing."
+  ],
+  "wb": [
+   "くどい：adjective for long-winded"
+  ],
+  "we": [
+   "repetitive",
+   "long-winded",
+   "tedious"
+  ],
+  "sm": [
+   "Someone keeps repeating themselves.",
+   "Getting bored of a story."
+  ],
+  "sb": [
+   "同じ話ばっかりで、：always the same story",
+   "くどいわ。：it's tedious",
+   "Whole: it's the same story over and over; it's tedious."
+  ],
+  "se": [
+   "It's the same story over and over; it's tedious.",
+   "You keep repeating yourself.",
+   "Same story again, so long-winded."
+  ]
+ },
+ {
+  "target": "高まる",
+  "kind": "word",
+  "sentence": "みんなの期待が高まってる。",
+  "t": 385,
+  "video_forms": [
+   "高ま"
+  ],
+  "video_line": "…今ネクセイに対する愛が深まってきて高まってきてるのを感じててでもだからこそ…",
+  "video_word": "高ま",
+  "video_clip": [
+   385.77,
+   387.47
+  ],
+  "video_cut": [
+   "高まってきてる",
+   "感じてて"
+  ],
+  "video_front": "高まってきてるのを感じてて。",
+  "video_en": "I can feel it growing.",
+  "front": "video",
+  "reading": "たかまる",
+  "meaning": "to rise, to grow",
+  "translation": "Everyone's expectations are rising.",
+  "note": "",
+  "wm": [
+   "to rise, to grow, to intensify (feelings, expectations)",
+   "期待が高まる = expectations rise."
+  ],
+  "wb": [
+   "高：high",
+   "まる：part of the word (okurigana)",
+   "Whole: to get higher."
+  ],
+  "we": [
+   "rise",
+   "grow",
+   "build up"
+  ],
+  "sm": [
+   "People are expecting more and more.",
+   "Before a big event."
+  ],
+  "sb": [
+   "みんなの期待が：everyone's expectations",
+   "高まってる。：are rising",
+   "Whole: everyone's expectations are rising."
+  ],
+  "se": [
+   "Everyone's expectations are rising.",
+   "Expectations are building.",
+   "Everyone's getting more and more hyped."
+  ]
+ },
+ {
+  "target": "要は",
+  "kind": "chunk",
+  "sentence": "要は、もっと練習しろってこと。",
+  "t": 486,
+  "video_forms": [
+   "要は"
+  ],
+  "video_line": "…難しいんですよメインってやっぱ要は中身をちゃんと見る視聴者が揃…",
+  "video_word": "要は",
+  "video_clip": [
+   485.93,
+   489.69
+  ],
+  "video_cut": [
+   "要は中身",
+   "揃ってる"
+  ],
+  "video_front": "要は、中身をちゃんと見る視聴者が揃ってるんで。",
+  "video_en": "Basically, the viewers there really pay attention to the content.",
+  "front": "video",
+  "reading": "ようは",
+  "meaning": "basically, in short",
+  "translation": "In short, practise more.",
+  "note": "",
+  "wm": [
+   "in short, basically, the point is",
+   "Sums up what you mean. Very common in casual explanations."
+  ],
+  "wb": [
+   "要：the main point",
+   "は：as for",
+   "Whole: as for the main point."
+  ],
+  "we": [
+   "in short",
+   "basically",
+   "the point is"
+  ],
+  "sm": [
+   "They sum up the advice.",
+   "Giving advice."
+  ],
+  "sb": [
+   "要は、：in short",
+   "もっと練習しろってこと。：means practise more",
+   "Whole: in short, practise more."
+  ],
+  "se": [
+   "In short, practise more.",
+   "Basically, you need to practise more.",
+   "The point is, practise more."
+  ]
+ },
+ {
+  "target": "ピリピリ",
+  "kind": "word",
+  "sentence": "撮影の前はみんなピリピリしてる。",
+  "t": 495,
+  "video_line": "…れなかったらダメなチャンネルすごいピリピリしてるとこあると思ってて…",
+  "video_word": "ピリピリ",
+  "video_clip": [
+   495.11,
+   498.81
+  ],
+  "video_cut": [
+   "すごいピリピリ",
+   "思ってて"
+  ],
+  "video_front": "すごいピリピリしてるとこあると思ってて。",
+  "video_en": "I think it's a really tense place.",
+  "front": "video",
+  "reading": "",
+  "meaning": "tense, on edge",
+  "translation": "Everyone's on edge before a shoot.",
+  "note": "",
+  "wm": [
+   "tense, on edge; a stinging feeling",
+   "空気がピリピリ = a tense atmosphere."
+  ],
+  "wb": [
+   "ピリピリ：sound word for tension or stinging"
+  ],
+  "we": [
+   "tense",
+   "on edge",
+   "edgy"
+  ],
+  "sm": [
+   "People are nervous before filming.",
+   "Behind the scenes."
+  ],
+  "sb": [
+   "撮影の前は：before a shoot",
+   "みんなピリピリしてる。：everyone's on edge",
+   "Whole: everyone's on edge before a shoot."
+  ],
+  "se": [
+   "Everyone's on edge before a shoot.",
+   "It gets tense before filming.",
+   "Everyone's nervous before we shoot."
+  ]
+ },
+ {
+  "target": "引きずる",
+  "kind": "word",
+  "sentence": "昔のことを引きずるなよ。",
+  "t": 697,
+  "video_forms": [
+   "引きず"
+  ],
+  "video_line": "…してほしいなって思ってます過去のことを引きずるとかじゃなくてうん例えば過去演奏…",
+  "video_word": "引きず",
+  "video_clip": [
+   697.71,
+   700.25
+  ],
+  "video_cut": [
+   "過去のことを引きず",
+   "じゃなくて"
+  ],
+  "video_front": "過去のことを引きずるとかじゃなくて。",
+  "video_en": "Not dragging up the past.",
+  "front": "video",
+  "reading": "ひきずる",
+  "meaning": "to drag; to dwell on",
+  "translation": "Don't dwell on the past.",
+  "note": "",
+  "wm": [
+   "to drag; to dwell on, to not let go of",
+   "過去を引きずる = to drag the past around with you."
+  ],
+  "wb": [
+   "引き：pull",
+   "ずる：drag",
+   "Whole: to drag along."
+  ],
+  "we": [
+   "dwell on",
+   "drag",
+   "hold on to"
+  ],
+  "sm": [
+   "They tell someone to move on.",
+   "Advice to a friend."
+  ],
+  "sb": [
+   "昔のことを：old things",
+   "引きずるなよ。：don't dwell on",
+   "Whole: don't dwell on the past."
+  ],
+  "se": [
+   "Don't dwell on the past.",
+   "Let the past go.",
+   "Stop hanging on to old stuff."
+  ]
+ },
+ {
+  "target": "基準",
+  "kind": "word",
+  "sentence": "何を基準に決めたの？",
+  "t": 25,
+  "video_line": "まずメインかサブかを決める基準っていうのはもう視聴者が決められると…",
+  "video_word": "基準",
+  "video_clip": [
+   25.63,
+   28.07
+  ],
+  "video_cut": [
+   "メインかサブかを決める",
+   "いうのは"
+  ],
+  "video_front": "メインかサブかを決める基準っていうのは…",
+  "video_en": "The standard for deciding main or sub channel...",
+  "front": "video",
+  "reading": "きじゅん",
+  "meaning": "standard, criterion",
+  "translation": "What did you base the decision on?",
+  "note": "",
+  "wm": [
+   "a standard, a criterion, a benchmark",
+   "何を基準に = based on what."
+  ],
+  "wb": [
+   "基：base",
+   "準：standard",
+   "Whole: a base standard."
+  ],
+  "we": [
+   "standard",
+   "criterion",
+   "benchmark"
+  ],
+  "sm": [
+   "They want to know how something was decided.",
+   "Questioning a choice."
+  ],
+  "sb": [
+   "何を基準に：based on what",
+   "決めたの？：did you decide?",
+   "Whole: what did you base the decision on?"
+  ],
+  "se": [
+   "What did you base the decision on?",
+   "How did you decide that?",
+   "What was your criterion?"
+  ]
+ },
+ {
+  "target": "編集",
+  "kind": "word",
+  "sentence": "動画の編集に時間がかかる。",
+  "t": 64,
+  "video_line": "…もう1人、ガチ勢の編集者の方がチェックして、3人が3人…",
+  "video_word": "編集",
+  "video_clip": [
+   63.44,
+   68.25
+  ],
+  "reading": "へんしゅう",
+  "meaning": "editing",
+  "translation": "Editing videos takes time.",
+  "note": "編集者 = editor.",
+  "wm": [
+   "editing",
+   "編集する = to edit. 編集者 = editor. YouTubers talk about 動画の編集."
+  ],
+  "wb": [
+   "編：compile, knit",
+   "集：gather",
+   "Whole: gathering and compiling."
+  ],
+  "we": [
+   "editing",
+   "edit",
+   "post-production"
+  ],
+  "sm": [
+   "Editing is slow work.",
+   "A YouTuber talking about work."
+  ],
+  "sb": [
+   "動画の編集に：in video editing",
+   "時間がかかる。：takes time",
+   "Whole: editing videos takes time."
+  ],
+  "se": [
+   "Editing videos takes time.",
+   "Video editing takes ages.",
+   "It takes a while to edit videos."
+  ]
+ },
+ {
+  "target": "送り出す",
+  "kind": "word",
+  "sentence": "自信を持って動画を送り出したい。",
+  "t": 114,
+  "video_forms": [
+   "送り出"
+  ],
+  "video_line": "…に僕たちも純粋に動画を送り出せないんですよね!",
+  "video_word": "送り出",
+  "video_clip": [
+   114.83,
+   116.81
+  ],
+  "video_cut": [
+   "純粋に動画を送り",
+   "ないんですよね"
+  ],
+  "video_front": "純粋に動画を送り出せないんですよね。",
+  "video_en": "We can't send our videos out with a clear conscience.",
+  "front": "video",
+  "reading": "おくりだす",
+  "meaning": "to send out",
+  "translation": "I want to send out videos I'm proud of.",
+  "note": "",
+  "wm": [
+   "to send out, to see off, to release",
+   "Putting something out into the world."
+  ],
+  "wb": [
+   "送り：sending",
+   "出す：put out",
+   "Whole: to send out."
+  ],
+  "we": [
+   "send out",
+   "put out",
+   "release"
+  ],
+  "sm": [
+   "They want to be proud of what they release.",
+   "A creator's goal."
+  ],
+  "sb": [
+   "自信を持って：with confidence",
+   "動画を送り出したい。：want to send out videos",
+   "Whole: I want to send out videos I'm proud of."
+  ],
+  "se": [
+   "I want to send out videos I'm proud of.",
+   "I want to release videos with confidence.",
+   "I want to put out videos I'm proud of."
+  ]
+ },
+ {
+  "target": "やむを得ない",
+  "kind": "chunk",
+  "sentence": "やむを得ない事情で行けなかった。",
+  "t": 125,
+  "video_forms": [
+   "やむを得ない"
+  ],
+  "video_line": "…ンで出せようってやったやつがいろんなやむを得ない事情があってサブに回ってるっていうそれ…",
+  "video_word": "やむを得ない",
+  "video_clip": [
+   124.61,
+   127.47
+  ],
+  "video_cut": [
+   "いろんなやむを得ない",
+   "あって"
+  ],
+  "video_front": "いろんなやむを得ない事情があって…",
+  "video_en": "Because of all sorts of unavoidable circumstances...",
+  "front": "video",
+  "reading": "やむをえない",
+  "meaning": "unavoidable",
+  "translation": "I couldn't go for unavoidable reasons.",
+  "note": "",
+  "wm": [
+   "unavoidable, can't be helped",
+   "Formal-ish. やむを得ない事情 = unavoidable circumstances."
+  ],
+  "wb": [
+   "やむ：stop",
+   "を得ない：can't get",
+   "Whole: can't get it to stop."
+  ],
+  "we": [
+   "unavoidable",
+   "can't be helped",
+   "no choice"
+  ],
+  "sm": [
+   "Something stopped them from going.",
+   "Apologising."
+  ],
+  "sb": [
+   "やむを得ない事情で：for unavoidable reasons",
+   "行けなかった。：couldn't go",
+   "Whole: I couldn't go for unavoidable reasons."
+  ],
+  "se": [
+   "I couldn't go for unavoidable reasons.",
+   "I had no choice but to miss it.",
+   "Circumstances meant I couldn't go."
+  ]
+ },
+ {
+  "target": "ボツ",
+  "kind": "word",
+  "sentence": "その動画はボツになった。",
+  "t": 144,
+  "video_line": "…うんでごちゃごちゃやってくるになったらもうボツにしようかなって俺はもうなっちゃうんでね!",
+  "video_word": "ボツ",
+  "video_clip": [
+   144.67,
+   146.05
+  ],
+  "video_cut": [
+   "もうボツに",
+   "かなって"
+  ],
+  "video_front": "もうボツにしようかなって。",
+  "video_en": "I start thinking I'll just scrap it.",
+  "front": "video",
+  "reading": "",
+  "meaning": "scrapped, rejected",
+  "translation": "That video got scrapped.",
+  "note": "",
+  "wm": [
+   "rejected, scrapped (an idea or video)",
+   "ボツにする = to scrap. ボツ企画 = a scrapped project."
+  ],
+  "wb": [
+   "ボツ：slang for rejected (没)"
+  ],
+  "we": [
+   "scrapped",
+   "rejected",
+   "binned"
+  ],
+  "sm": [
+   "The video was never released.",
+   "Behind the scenes."
+  ],
+  "sb": [
+   "その動画は：that video",
+   "ボツになった。：got scrapped",
+   "Whole: that video got scrapped."
+  ],
+  "se": [
+   "That video got scrapped.",
+   "That video got binned.",
+   "They scrapped that video."
+  ]
+ },
+ {
+  "target": "大半",
+  "kind": "word",
+  "sentence": "大半の人は気にしてない。",
+  "t": 156,
+  "video_line": "…で見る人もまあ正直ね大半の人はそういうコメント埋まってたらしんどい…",
+  "video_word": "大半",
+  "video_clip": [
+   156.77,
+   159.9
+  ],
+  "video_cut": [
+   "大半の人",
+   "しんどいんですよ"
+  ],
+  "video_front": "大半の人はそういうコメント埋まってたら、しんどいんですよ。",
+  "video_en": "Most people find it exhausting when the comments fill up with that.",
+  "front": "video",
+  "reading": "たいはん",
+  "meaning": "the majority, most",
+  "translation": "Most people don't care.",
+  "note": "",
+  "wm": [
+   "the majority, most",
+   "大半の人 = most people."
+  ],
+  "wb": [
+   "大：big",
+   "半：half",
+   "Whole: the bigger half."
+  ],
+  "we": [
+   "most",
+   "the majority",
+   "the bulk"
+  ],
+  "sm": [
+   "The majority aren't bothered.",
+   "Reassuring someone."
+  ],
+  "sb": [
+   "大半の人は：most people",
+   "気にしてない。：don't care",
+   "Whole: most people don't care."
+  ],
+  "se": [
+   "Most people don't care.",
+   "Most people don't mind.",
+   "The majority aren't bothered."
+  ]
+ },
+ {
+  "target": "作り上げる",
+  "kind": "word",
+  "sentence": "みんなで最高の動画を作り上げた。",
+  "t": 165,
+  "video_forms": [
+   "作り上げ"
+  ],
+  "video_line": "…そうならないように全員で作り上げていきましょう!",
+  "video_word": "作り上げ",
+  "video_clip": [
+   165.33,
+   167.13
+  ],
+  "video_cut": [
+   "全員で作り上げ",
+   "いきましょう"
+  ],
+  "video_front": "全員で作り上げていきましょう！",
+  "video_en": "Let's all build it together!",
+  "front": "video",
+  "reading": "つくりあげる",
+  "meaning": "to build, to create",
+  "translation": "We all made the best video together.",
+  "note": "",
+  "wm": [
+   "to build up, to complete, to create (with effort)",
+   "Stresses finishing something built over time."
+  ],
+  "wb": [
+   "作り：making",
+   "上げる：raise up, finish",
+   "Whole: to make and finish."
+  ],
+  "we": [
+   "create",
+   "build",
+   "put together"
+  ],
+  "sm": [
+   "A group made something great together.",
+   "A team project."
+  ],
+  "sb": [
+   "みんなで：all together",
+   "最高の動画を：the best video",
+   "作り上げた。：built",
+   "Whole: we all made the best video together."
+  ],
+  "se": [
+   "We all made the best video together.",
+   "Together, we created an amazing video.",
+   "We all built the best video together."
+  ]
+ },
+ {
+  "target": "重なる",
+  "kind": "word",
+  "sentence": "予定が重なっちゃった。",
+  "t": 175,
+  "video_forms": [
+   "重な"
+  ],
+  "video_line": "…でまず1個がさっき誕生日が重なってるっていう名人の誕生日を告示してるっていう…",
+  "video_word": "重な",
+  "video_clip": [
+   176.11,
+   177.71
+  ],
+  "video_cut": [
+   "誕生日が重な",
+   "っていう"
+  ],
+  "video_front": "誕生日が重なってるっていう…",
+  "video_en": "The birthdays fall at the same time...",
+  "front": "video",
+  "reading": "かさなる",
+  "meaning": "to overlap, to clash",
+  "translation": "My plans clashed.",
+  "note": "",
+  "wm": [
+   "to overlap, to pile up, to clash",
+   "予定が重なる = plans clash. 誕生日が重なる = birthdays fall together."
+  ],
+  "wb": [
+   "重：pile, heavy",
+   "なる：part of the word (okurigana)",
+   "Whole: to pile on top."
+  ],
+  "we": [
+   "clash",
+   "overlap",
+   "coincide"
+  ],
+  "sm": [
+   "Two plans are at the same time.",
+   "Scheduling trouble."
+  ],
+  "sb": [
+   "予定が：plans",
+   "重なっちゃった。：ended up clashing",
+   "Whole: my plans clashed."
+  ],
+  "se": [
+   "My plans clashed.",
+   "I double-booked myself.",
+   "Two things ended up at the same time."
+  ]
+ },
+ {
+  "target": "主役",
+  "kind": "word",
+  "sentence": "今日の主役は君や！",
+  "t": 200,
+  "video_line": "…動画を撮ってるんですよミッキーが主役の動画を撮ってるんですよだからそれ…",
+  "video_word": "主役",
+  "video_clip": [
+   200.69,
+   203.87
+  ],
+  "video_cut": [
+   "ミッキーが主役",
+   "撮ってるんですよ"
+  ],
+  "video_front": "ミッキーが主役の動画を撮ってるんですよ。",
+  "video_en": "We've filmed a video with Mickey as the star.",
+  "front": "video",
+  "reading": "しゅやく",
+  "meaning": "the lead, the star",
+  "translation": "You're the star today!",
+  "note": "",
+  "wm": [
+   "the lead role, the star, the main person",
+   "今日の主役 = the person of the day (a birthday, for example)."
+  ],
+  "wb": [
+   "主：main",
+   "役：role",
+   "Whole: the main role."
+  ],
+  "we": [
+   "star",
+   "lead",
+   "main character"
+  ],
+  "sm": [
+   "Today is all about one person.",
+   "At a birthday."
+  ],
+  "sb": [
+   "今日の主役は：today's star",
+   "君や！：is you (Kansai や)",
+   "Whole: you're the star today!"
+  ],
+  "se": [
+   "You're the star today!",
+   "Today's all about you!",
+   "You're the guest of honour today!"
+  ]
+ },
+ {
+  "target": "こもる",
+  "kind": "word",
+  "sentence": "気持ちのこもったプレゼントやな。",
+  "t": 288,
+  "video_forms": [
+   "こもっ",
+   "こも"
+  ],
+  "video_line": "…だったんですよねそこまでの思いがこもってのあれサブチャンネルにしぶしぶ上げてるんですよ…",
+  "video_word": "こもっ",
+  "video_clip": [
+   287.85,
+   289.95
+  ],
+  "video_cut": [
+   "そこまでの思いがこも",
+   "こもっての"
+  ],
+  "video_front": "そこまでの思いがこもっての…",
+  "video_en": "With that much feeling behind it...",
+  "front": "video",
+  "reading": "",
+  "meaning": "to be filled with (feeling)",
+  "translation": "That's a present full of feeling.",
+  "note": "",
+  "wm": [
+   "to be filled with (feeling); to shut yourself in",
+   "気持ちのこもった = heartfelt. 部屋にこもる = to stay holed up."
+  ],
+  "wb": [
+   "こもる：verb for being packed in (籠もる)"
+  ],
+  "we": [
+   "heartfelt",
+   "filled with",
+   "shut in"
+  ],
+  "sm": [
+   "The gift clearly shows real care.",
+   "Receiving a present."
+  ],
+  "sb": [
+   "気持ちのこもった：heartfelt",
+   "プレゼントやな。：present (Kansai やな)",
+   "Whole: that's a present full of feeling."
+  ],
+  "se": [
+   "That's a present full of feeling.",
+   "What a heartfelt gift.",
+   "You can feel the care in this present."
+  ]
+ },
+ {
+  "target": "しぶしぶ",
+  "kind": "word",
+  "sentence": "しぶしぶ部屋を片付けた。",
+  "t": 289,
+  "video_line": "…こまでの思いがこもってのあれサブチャンネルにしぶしぶ上げてるんですよそれは僕らだってメイ…",
+  "video_word": "しぶしぶ",
+  "video_clip": [
+   289.57,
+   291.79
+  ],
+  "video_cut": [
+   "サブチャンネルにしぶしぶ",
+   "上げてるんですよ"
+  ],
+  "video_front": "サブチャンネルにしぶしぶ上げてるんですよ。",
+  "video_en": "We reluctantly put it on the sub channel.",
+  "front": "video",
+  "reading": "",
+  "meaning": "reluctantly",
+  "translation": "I reluctantly tidied my room.",
+  "note": "",
+  "wm": [
+   "reluctantly, grudgingly",
+   "Doing something you don't want to."
+  ],
+  "wb": [
+   "しぶしぶ：adverb for reluctantly (渋々)"
+  ],
+  "we": [
+   "reluctantly",
+   "grudgingly",
+   "unwillingly"
+  ],
+  "sm": [
+   "They didn't want to clean but did.",
+   "Chores."
+  ],
+  "sb": [
+   "しぶしぶ：reluctantly",
+   "部屋を片付けた。：tidied my room",
+   "Whole: I reluctantly tidied my room."
+  ],
+  "se": [
+   "I reluctantly tidied my room.",
+   "I grudgingly cleaned my room.",
+   "I tidied up, but I didn't want to."
+  ]
+ },
+ {
+  "target": "入れ替える",
+  "kind": "word",
+  "sentence": "メンバーを入れ替えた。",
+  "t": 346,
+  "video_forms": [
+   "入れ替え"
+  ],
+  "video_line": "…ネクセイ寄り過ぎてたなっていうのがあったからメイン入れ替えたんですよんーだから…",
+  "video_word": "入れ替え",
+  "video_clip": [
+   346.19,
+   348.35
+  ],
+  "video_cut": [
+   "メイン入れ替え",
+   "たんですよ"
+  ],
+  "video_front": "メイン入れ替えたんですよ。",
+  "video_en": "We swapped it onto the main channel.",
+  "front": "video",
+  "reading": "いれかえる",
+  "meaning": "to swap, to replace",
+  "translation": "We swapped members.",
+  "note": "",
+  "wm": [
+   "to replace, to swap, to switch around",
+   "Hikaru: メイン入れ替えた = swapped it onto the main channel."
+  ],
+  "wb": [
+   "入れ：put in",
+   "替える：change",
+   "Whole: to put in and change."
+  ],
+  "we": [
+   "swap",
+   "replace",
+   "switch"
+  ],
+  "sm": [
+   "The group's members changed.",
+   "Talking about a team."
+  ],
+  "sb": [
+   "メンバーを：members",
+   "入れ替えた。：swapped",
+   "Whole: we swapped members."
+  ],
+  "se": [
+   "We swapped members.",
+   "We switched up the members.",
+   "We changed the line-up."
+  ]
+ },
+ {
+  "target": "例外",
+  "kind": "word",
+  "sentence": "これは例外やで。",
+  "t": 349,
+  "video_line": "…だからあれはすごい珍しい例外な訳でそんなのばっかりが…",
+  "video_word": "例外",
+  "video_clip": [
+   349.71,
+   352.47
+  ],
+  "video_cut": [
+   "あれはすごい珍しい",
+   "訳で"
+  ],
+  "video_front": "あれはすごい珍しい例外な訳で。",
+  "video_en": "That was a really rare exception.",
+  "front": "video",
+  "reading": "れいがい",
+  "meaning": "exception",
+  "translation": "This is an exception.",
+  "note": "やで = だよ (Kansai).",
+  "wm": [
+   "an exception",
+   "例外なく = without exception."
+  ],
+  "wb": [
+   "例：example, rule",
+   "外：outside",
+   "Whole: outside the rule."
+  ],
+  "we": [
+   "exception",
+   "special case",
+   "outlier"
+  ],
+  "sm": [
+   "The rule doesn't apply this time.",
+   "Making a one-off allowance."
+  ],
+  "sb": [
+   "これは：this",
+   "例外やで。：is an exception (Kansai やで)",
+   "Whole: this is an exception."
+  ],
+  "se": [
+   "This is an exception.",
+   "Just this once.",
+   "This is a special case."
+  ]
+ },
+ {
+  "target": "ゆえ",
+  "kind": "chunk",
+  "sentence": "愛ゆえに厳しく言った。",
+  "t": 380,
+  "video_forms": [
+   "ゆえ"
+  ],
+  "video_line": "…でこれに関しては正直皆さんの愛ゆえのだと思ってます…",
+  "video_word": "ゆえ",
+  "video_clip": [
+   380.93,
+   382.47
+  ],
+  "video_cut": [
+   "皆さんの愛ゆえ",
+   "愛ゆえの"
+  ],
+  "video_front": "皆さんの愛ゆえの…",
+  "video_en": "It comes from your love...",
+  "front": "video",
+  "reading": "",
+  "meaning": "because of (formal)",
+  "translation": "I spoke harshly out of love.",
+  "note": "",
+  "wm": [
+   "because of, due to (formal, literary)",
+   "〜ゆえに = because of. Hikaru: 皆さんの愛ゆえ = because of your love."
+  ],
+  "wb": [
+   "ゆえ：noun for reason (故)"
+  ],
+  "we": [
+   "because of",
+   "out of",
+   "due to"
+  ],
+  "sm": [
+   "They were strict because they cared.",
+   "Explaining tough love."
+  ],
+  "sb": [
+   "愛ゆえに：out of love",
+   "厳しく言った。：spoke harshly",
+   "Whole: I spoke harshly out of love."
+  ],
+  "se": [
+   "I spoke harshly out of love.",
+   "I was hard on you because I care.",
+   "It was tough love."
+  ]
+ },
+ {
+  "target": "深まる",
+  "kind": "word",
+  "sentence": "ファンの愛が深まってきた。",
+  "t": 384,
+  "video_forms": [
+   "深ま"
+  ],
+  "video_line": "…ます今ネクセイに対する愛が深まってきて高まってきてるのを感じてて…",
+  "video_word": "深ま",
+  "video_clip": [
+   384.17,
+   386.27
+  ],
+  "video_cut": [
+   "ネクセイに対する愛",
+   "深まってきて"
+  ],
+  "video_front": "ネクステに対する愛が深まってきて…",
+  "video_en": "Your love for NextStage has been deepening...",
+  "front": "video",
+  "reading": "ふかまる",
+  "meaning": "to deepen",
+  "translation": "The fans' love has been deepening.",
+  "note": "",
+  "wm": [
+   "to deepen, to grow stronger",
+   "愛が深まる, 仲が深まる = love, friendship deepens."
+  ],
+  "wb": [
+   "深：deep",
+   "まる：part of the word (okurigana)",
+   "Whole: to get deeper."
+  ],
+  "we": [
+   "deepen",
+   "grow",
+   "strengthen"
+  ],
+  "sm": [
+   "Fans care more and more.",
+   "A YouTuber noticing support."
+  ],
+  "sb": [
+   "ファンの愛が：the fans' love",
+   "深まってきた。：has been deepening",
+   "Whole: the fans' love has been deepening."
+  ],
+  "se": [
+   "The fans' love has been deepening.",
+   "The fans love us more and more.",
+   "Our fans' love keeps growing."
+  ]
+ },
+ {
+  "target": "苦渋の決断",
+  "kind": "chunk",
+  "sentence": "苦渋の決断やった。",
+  "t": 417,
+  "video_forms": [
+   "苦重の決断",
+   "決断"
+  ],
+  "video_line": "…サブに判断する苦重の決断を僕らもしてるんですよ…",
+  "video_word": "苦重の決断",
+  "video_clip": [
+   417.05,
+   420.19
+  ],
+  "video_cut": [
+   "苦重の決断",
+   "してるんですよ"
+  ],
+  "video_front": "苦渋の決断を僕らもしてるんですよ。",
+  "video_en": "We're making painful decisions too.",
+  "front": "video",
+  "reading": "くじゅうのけつだん",
+  "meaning": "a painful decision",
+  "translation": "It was a painful decision.",
+  "note": "",
+  "wm": [
+   "a painful, agonising decision",
+   "A set phrase. 苦渋 = bitterness, agony. 決断 = decision."
+  ],
+  "wb": [
+   "苦渋：bitter agony",
+   "の：of",
+   "決断：decision",
+   "Whole: a decision of bitter agony."
+  ],
+  "we": [
+   "painful decision",
+   "tough call",
+   "agonising choice"
+  ],
+  "sm": [
+   "They had to make a hard choice.",
+   "Explaining a difficult decision."
+  ],
+  "sb": [
+   "苦渋の決断：a painful decision",
+   "やった。：it was (Kansai)",
+   "Whole: it was a painful decision."
+  ],
+  "se": [
+   "It was a painful decision.",
+   "It was a really tough call.",
+   "That decision hurt."
+  ]
+ },
+ {
+  "target": "素材",
+  "kind": "word",
+  "sentence": "動画の素材がたくさんある。",
+  "t": 464,
+  "video_line": "…で7時間ぐらいの素材なんかすごい頑張っとってきたんです…",
+  "video_word": "素材",
+  "video_clip": [
+   463.97,
+   465.69
+  ],
+  "video_cut": [
+   "7時間ぐらいの素材",
+   "なんか"
+  ],
+  "video_front": "7時間ぐらいの素材…",
+  "video_en": "About seven hours of footage...",
+  "front": "video",
+  "reading": "そざい",
+  "meaning": "material, raw footage",
+  "translation": "We've got loads of video footage.",
+  "note": "",
+  "wm": [
+   "material; raw footage (for videos)",
+   "動画の素材 = raw footage before editing."
+  ],
+  "wb": [
+   "素：element, raw",
+   "材：material",
+   "Whole: raw material."
+  ],
+  "we": [
+   "footage",
+   "material",
+   "raw material"
+  ],
+  "sm": [
+   "They filmed a lot that isn't edited yet.",
+   "Behind the scenes."
+  ],
+  "sb": [
+   "動画の素材が：video footage",
+   "たくさんある。：there's lots",
+   "Whole: we've got loads of video footage."
+  ],
+  "se": [
+   "We've got loads of video footage.",
+   "There's tons of raw footage.",
+   "We have so much material."
+  ]
+ },
+ {
+  "target": "突っ張る",
+  "kind": "word",
+  "sentence": "そんなに突っ張らんでもいいやん。",
+  "t": 572,
+  "video_forms": [
+   "突っ張"
+  ],
+  "video_line": "…まぁこう、突っ張れるっていうのもできるんですけど…",
+  "video_word": "突っ張れる",
+  "video_clip": [
+   571.12,
+   575.27
+  ],
+  "reading": "つっぱる",
+  "meaning": "to dig in, to be stubborn",
+  "translation": "You don't have to be so stubborn.",
+  "note": "突っ張らんでも = 突っ張らなくても (Kansai).",
+  "wm": [
+   "to dig your heels in, to act tough, to be stubborn",
+   "Also: to stretch tight (skin, muscles)."
+  ],
+  "wb": [
+   "突っ：thrust",
+   "張る：stretch",
+   "Whole: to push and stretch out."
+  ],
+  "we": [
+   "be stubborn",
+   "dig in",
+   "act tough"
+  ],
+  "sm": [
+   "They tell someone to relax and give in a bit.",
+   "Calming a friend."
+  ],
+  "sb": [
+   "そんなに：that much",
+   "突っ張らんでもいいやん。：no need to be stubborn (Kansai)",
+   "Whole: you don't have to be so stubborn."
+  ],
+  "se": [
+   "You don't have to be so stubborn.",
+   "No need to act so tough.",
+   "You don't need to dig your heels in."
+  ]
+ },
+ {
+  "target": "共に",
+  "kind": "word",
+  "sentence": "これからも共に頑張ろう。",
+  "t": 575,
+  "video_forms": [
+   "共に"
+  ],
+  "video_line": "…のもできるんですけどでも僕はこうしようじゃないとと共に上がっていきたいと今ネクスタの中で高まっているのも感じ…",
+  "video_word": "共に",
+  "video_clip": [
+   575.01,
+   576.39
+  ],
+  "video_cut": [
+   "共に上がって",
+   "いきたいと"
+  ],
+  "video_front": "共に上がっていきたいと。",
+  "video_en": "I want us to rise together.",
+  "front": "video",
+  "reading": "ともに",
+  "meaning": "together",
+  "translation": "Let's keep working hard together.",
+  "note": "",
+  "wm": [
+   "together, along with",
+   "A bit formal; common in speeches and promises."
+  ],
+  "wb": [
+   "共：together",
+   "に：adverb ending",
+   "Whole: together."
+  ],
+  "we": [
+   "together",
+   "side by side",
+   "with each other"
+  ],
+  "sm": [
+   "They encourage a team to continue.",
+   "Motivating friends."
+  ],
+  "sb": [
+   "これからも：from now on too",
+   "共に頑張ろう。：let's work hard together",
+   "Whole: let's keep working hard together."
+  ],
+  "se": [
+   "Let's keep working hard together.",
+   "Let's keep at it together.",
+   "Together, let's keep pushing."
+  ]
+ },
+ {
+  "target": "押し上げる",
+  "kind": "word",
+  "sentence": "チーム全体を押し上げたい。",
+  "t": 606,
+  "video_forms": [
+   "押し上げ"
+  ],
+  "video_line": "…分のことだけじゃなくてチーム全体押し上げると思って頑張ってるっていう…",
+  "video_word": "押し上げ",
+  "video_clip": [
+   605.95,
+   607.65
+  ],
+  "video_cut": [
+   "チーム全体押し上げ",
+   "思って"
+  ],
+  "video_front": "チーム全体押し上げると思って…",
+  "video_en": "Thinking we'll lift the whole team up...",
+  "front": "video",
+  "reading": "おしあげる",
+  "meaning": "to push up, to lift",
+  "translation": "I want to lift up the whole team.",
+  "note": "",
+  "wm": [
+   "to push up, to boost",
+   "チーム全体を押し上げる = to lift the whole team."
+  ],
+  "wb": [
+   "押し：push",
+   "上げる：raise",
+   "Whole: to push up."
+  ],
+  "we": [
+   "lift up",
+   "boost",
+   "push up"
+  ],
+  "sm": [
+   "They want everyone to improve.",
+   "Team spirit."
+  ],
+  "sb": [
+   "チーム全体を：the whole team",
+   "押し上げたい。：want to lift up",
+   "Whole: I want to lift up the whole team."
+  ],
+  "se": [
+   "I want to lift up the whole team.",
+   "I want to raise the whole team up.",
+   "I want to boost everyone on the team."
+  ]
+ },
+ {
+  "target": "踏まえる",
+  "kind": "word",
+  "sentence": "みんなの意見を踏まえて決めた。",
+  "t": 637,
+  "video_forms": [
+   "踏まえ"
+  ],
+  "video_line": "…でも色んな本当に事情を踏まえてやってるんでファンの…",
+  "video_word": "踏まえ",
+  "video_clip": [
+   637.47,
+   640.21
+  ],
+  "video_cut": [
+   "色んな本当に事情",
+   "やってるんで"
+  ],
+  "video_front": "色んな本当に事情を踏まえてやってるんで。",
+  "video_en": "We do it taking all kinds of circumstances into account.",
+  "front": "video",
+  "reading": "ふまえる",
+  "meaning": "to take into account",
+  "translation": "We decided after taking everyone's opinions into account.",
+  "note": "",
+  "wm": [
+   "to take into account, to be based on",
+   "〜を踏まえて = based on, considering."
+  ],
+  "wb": [
+   "踏：step on",
+   "まえる：part of the word",
+   "Whole: to step on firm ground."
+  ],
+  "we": [
+   "take into account",
+   "based on",
+   "consider"
+  ],
+  "sm": [
+   "The decision reflected everyone's views.",
+   "Explaining a decision."
+  ],
+  "sb": [
+   "みんなの意見を：everyone's opinions",
+   "踏まえて決めた。：decided taking into account",
+   "Whole: we decided after taking everyone's opinions into account."
+  ],
+  "se": [
+   "We decided after taking everyone's opinions into account.",
+   "We decided based on everyone's input.",
+   "We considered everyone's opinions."
+  ]
+ },
+ {
+  "target": "新規",
+  "kind": "word",
+  "sentence": "新規のファンも増えてきた。",
+  "t": 644,
+  "video_line": "…やってるわけじゃないんでやっぱこう新規の人だったりとか薄いファンなん…",
+  "video_word": "新規",
+  "video_clip": [
+   644.67,
+   646.37
+  ],
+  "video_cut": [
+   "新規の人",
+   "とか"
+  ],
+  "video_front": "新規の人だったりとか…",
+  "video_en": "New viewers and so on...",
+  "front": "video",
+  "reading": "しんき",
+  "meaning": "new (customer, viewer)",
+  "translation": "New fans are increasing too.",
+  "note": "",
+  "wm": [
+   "new, fresh (customers, fans, accounts)",
+   "新規の人 = newcomers. 新規登録 = new sign-up."
+  ],
+  "wb": [
+   "新：new",
+   "規：rule, standard",
+   "Whole: new."
+  ],
+  "we": [
+   "new",
+   "newcomer",
+   "first-time"
+  ],
+  "sm": [
+   "More newcomers are following them.",
+   "A YouTuber noticing growth."
+  ],
+  "sb": [
+   "新規のファンも：new fans too",
+   "増えてきた。：have been increasing",
+   "Whole: new fans are increasing too."
+  ],
+  "se": [
+   "New fans are increasing too.",
+   "We're getting new fans too.",
+   "More newcomers are joining."
+  ]
+ },
+ {
+  "target": "柔軟",
+  "kind": "word",
+  "sentence": "もっと柔軟に考えよう。",
+  "t": 730,
+  "video_line": "…まぁ確かにやって思う時もあるしそうやって柔軟に俺は変化していく人間なんでま…",
+  "video_word": "柔軟",
+  "video_clip": [
+   729.93,
+   732.67
+  ],
+  "video_cut": [
+   "そうやって柔軟",
+   "人間なんで"
+  ],
+  "video_front": "そうやって柔軟に俺は変化していく人間なんで。",
+  "video_en": "I'm the kind of person who changes flexibly like that.",
+  "front": "video",
+  "reading": "じゅうなん",
+  "meaning": "flexible",
+  "translation": "Let's think more flexibly.",
+  "note": "",
+  "wm": [
+   "flexible, soft",
+   "柔軟に考える = to think flexibly."
+  ],
+  "wb": [
+   "柔：soft",
+   "軟：soft",
+   "Whole: soft and supple."
+  ],
+  "we": [
+   "flexible",
+   "open-minded",
+   "adaptable"
+  ],
+  "sm": [
+   "They suggest not being so rigid.",
+   "A team discussion."
+  ],
+  "sb": [
+   "もっと：more",
+   "柔軟に考えよう。：let's think flexibly",
+   "Whole: let's think more flexibly."
+  ],
+  "se": [
+   "Let's think more flexibly.",
+   "Let's be more open-minded.",
+   "We should think more flexibly."
+  ]
+ },
+ {
+  "target": "寄せる",
+  "kind": "word",
+  "sentence": "コメント欄に意見を寄せてください。",
+  "t": 734,
+  "video_forms": [
+   "寄せ"
+  ],
+  "video_line": "…これに関してね思ったことがあったらコメント欄に寄せてもらえればなと思いますはい…",
+  "video_word": "寄せ",
+  "video_clip": [
+   734.63,
+   737.49
+  ],
+  "video_cut": [
+   "思ったことがあったらコメント欄",
+   "思います"
+  ],
+  "video_front": "思ったことがあったら、コメント欄に寄せてもらえればなと思います。",
+  "video_en": "If you've got thoughts, please leave them in the comments.",
+  "front": "video",
+  "reading": "よせる",
+  "meaning": "to send in, to bring closer",
+  "translation": "Please send your opinions to the comments.",
+  "note": "",
+  "wm": [
+   "to bring closer; to send in (opinions, messages)",
+   "意見を寄せる = to submit an opinion."
+  ],
+  "wb": [
+   "寄：draw near",
+   "せる：part of the word (okurigana)",
+   "Whole: to bring near."
+  ],
+  "we": [
+   "send in",
+   "submit",
+   "leave"
+  ],
+  "sm": [
+   "A YouTuber asks viewers to comment.",
+   "The end of a video."
+  ],
+  "sb": [
+   "コメント欄に：in the comments",
+   "意見を寄せてください。：please send your opinions",
+   "Whole: please send your opinions to the comments."
+  ],
+  "se": [
+   "Please send your opinions to the comments.",
+   "Leave your thoughts in the comments.",
+   "Please share your opinions in the comments."
+  ]
+ },
+ {
+  "target": "できる限り",
+  "kind": "chunk",
+  "sentence": "できる限り頑張ります。",
+  "t": 713,
+  "video_forms": [
+   "できる限り"
+  ],
+  "video_line": "…じでうん全員ができる限り楽しめる楽しめる場にしたい…",
+  "video_word": "できる限り",
+  "video_clip": [
+   713.65,
+   715.75
+  ],
+  "video_cut": [
+   "全員ができる限り",
+   "楽しめる"
+  ],
+  "video_front": "全員ができる限り楽しめる…",
+  "video_en": "So everyone can enjoy it as much as possible...",
+  "front": "video",
+  "reading": "できるかぎり",
+  "meaning": "as much as possible",
+  "translation": "I'll do my best as much as I can.",
+  "note": "",
+  "wm": [
+   "as much as possible, to the best of your ability",
+   "できる限り早く = as soon as possible."
+  ],
+  "wb": [
+   "できる：can",
+   "限り：limit",
+   "Whole: to the limit of what you can."
+  ],
+  "we": [
+   "as much as possible",
+   "as far as I can",
+   "to the best of my ability"
+  ],
+  "sm": [
+   "They promise to try their hardest.",
+   "A promise."
+  ],
+  "sb": [
+   "できる限り：as much as possible",
+   "頑張ります。：I'll do my best",
+   "Whole: I'll do my best as much as I can."
+  ],
+  "se": [
+   "I'll do my best as much as I can.",
+   "I'll try my absolute best.",
+   "I'll do everything I can."
+  ]
+ },
+ {
+  "target": "話し合い",
+  "kind": "word",
+  "sentence": "ちゃんと話し合いをしよう。",
+  "t": 776,
+  "video_line": "…剣にこうなんて言うかな話し合いというかまぁ話をしたいなと思ってます…",
+  "video_word": "話し合い",
+  "video_clip": [
+   776.21,
+   779.83
+  ],
+  "video_cut": [
+   "話し合い",
+   "思ってます"
+  ],
+  "video_front": "話し合いというか、まぁ話をしたいなと思ってます。",
+  "video_en": "I want to have a talk, or rather, just talk it through.",
+  "front": "video",
+  "reading": "はなしあい",
+  "meaning": "discussion, talk",
+  "translation": "Let's have a proper talk.",
+  "note": "",
+  "wm": [
+   "a discussion, a talk (to sort something out)",
+   "話し合う = to discuss."
+  ],
+  "wb": [
+   "話し：talking",
+   "合い：together",
+   "Whole: talking together."
+  ],
+  "we": [
+   "discussion",
+   "talk",
+   "sit-down"
+  ],
+  "sm": [
+   "They want to sort something out by talking.",
+   "Resolving a problem."
+  ],
+  "sb": [
+   "ちゃんと：properly",
+   "話し合いをしよう。：let's have a talk",
+   "Whole: let's have a proper talk."
+  ],
+  "se": [
+   "Let's have a proper talk.",
+   "Let's talk it through properly.",
+   "We should sit down and talk."
+  ]
+ },
+ {
+  "target": "加味",
+  "kind": "word",
+  "sentence": "いろんな理由を加味して決めた。",
+  "t": 237,
+  "reading": "かみ",
+  "meaning": "taking into account, factoring in",
+  "translation": "I decided after factoring in all sorts of reasons.",
+  "note": "",
+  "wm": [
+   "factoring in, taking into account",
+   "Formal. 〜を加味して = factoring in ..."
+  ],
+  "wb": [
+   "加：add",
+   "味：flavour",
+   "Whole: adding flavour, factoring in."
+  ],
+  "we": [
+   "factor in",
+   "take into account",
+   "allow for"
+  ],
+  "sm": [
+   "Several reasons shaped the decision.",
+   "Explaining a choice."
+  ],
+  "sb": [
+   "いろんな理由を：all sorts of reasons",
+   "加味して決めた。：decided factoring in",
+   "Whole: I decided after factoring in all sorts of reasons."
+  ],
+  "se": [
+   "I decided after factoring in all sorts of reasons.",
+   "I weighed up lots of reasons before deciding.",
+   "Many factors went into the decision."
+  ]
+ },
+ {
+  "target": "考慮",
+  "kind": "word",
+  "sentence": "みんなの気持ちを考慮した。",
+  "t": 228,
+  "video_forms": [
+   "効力"
+  ],
+  "video_line": "…僕はだからそういうのも効力した上でこれはサブチャンネル…",
+  "video_word": "効力",
+  "video_clip": [
+   227.35,
+   230.13
+  ],
+  "video_cut": [
+   "そういうのも効力",
+   "上で"
+  ],
+  "video_front": "そういうのも考慮した上で…",
+  "video_en": "Taking all that into account...",
+  "front": "video",
+  "reading": "こうりょ",
+  "meaning": "consideration",
+  "translation": "I took everyone's feelings into consideration.",
+  "note": "",
+  "wm": [
+   "consideration, taking into account",
+   "考慮する = to consider. Formal-ish."
+  ],
+  "wb": [
+   "考：think",
+   "慮：consider",
+   "Whole: thinking it over."
+  ],
+  "we": [
+   "consider",
+   "take into account",
+   "be mindful of"
+  ],
+  "sm": [
+   "They thought about how others would feel.",
+   "Explaining a decision."
+  ],
+  "sb": [
+   "みんなの気持ちを：everyone's feelings",
+   "考慮した。：considered",
+   "Whole: I took everyone's feelings into consideration."
+  ],
+  "se": [
+   "I took everyone's feelings into consideration.",
+   "I was mindful of everyone's feelings.",
+   "I considered how everyone felt."
+  ]
+ },
+ {
+  "target": "上で",
+  "kind": "chunk",
+  "sentence": "よく考えた上で決めた。",
+  "t": 228,
+  "video_forms": [
+   "した上で",
+   "上で"
+  ],
+  "video_line": "…だからそういうのも効力した上でこれはサブチャンネルだっていう…",
+  "video_word": "した上で",
+  "video_clip": [
+   228.45,
+   231.35
+  ],
+  "video_cut": [
+   "効力した上で",
+   "サブチャンネル"
+  ],
+  "video_front": "考慮した上で、これはサブチャンネル…",
+  "video_en": "After considering it, this goes on the sub channel...",
+  "front": "video",
+  "reading": "うえで",
+  "meaning": "after (doing), upon",
+  "translation": "I decided after thinking it over carefully.",
+  "note": "",
+  "wm": [
+   "after doing, upon, having done",
+   "〜た上で = after doing ... (and based on it). Hikaru: 考慮した上で."
+  ],
+  "wb": [
+   "上：upon, on top",
+   "で：at",
+   "Whole: on top of having done."
+  ],
+  "we": [
+   "after",
+   "upon",
+   "having done"
+  ],
+  "sm": [
+   "The decision came after careful thought.",
+   "Explaining a decision."
+  ],
+  "sb": [
+   "よく考えた上で：after thinking carefully",
+   "決めた。：decided",
+   "Whole: I decided after thinking it over carefully."
+  ],
+  "se": [
+   "I decided after thinking it over carefully.",
+   "I made the call after careful thought.",
+   "I thought it through, then decided."
+  ]
+ }
+]
