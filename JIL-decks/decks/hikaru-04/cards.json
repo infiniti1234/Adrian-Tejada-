@@ -1,0 +1,2255 @@
+[
+ {
+  "target": "初恋",
+  "kind": "word",
+  "sentence": "俺の初恋は小学生の時やった。",
+  "t": 7,
+  "video_line": "…の動画のテーマなんですけど、初恋について、初めての彼女の…",
+  "video_word": "初恋",
+  "video_clip": [
+   9.95,
+   14.11
+  ],
+  "video_cut": [
+   "初恋について",
+   "してほしい"
+  ],
+  "video_front": "初恋について、初めての彼女の話をしてほしいって。",
+  "video_en": "People asked me to talk about my first love, my first girlfriend.",
+  "front": "video",
+  "reading": "はつこい",
+  "meaning": "first love",
+  "translation": "My first love was in primary school.",
+  "note": "",
+  "wm": [
+   "first love",
+   "The video's topic. 初恋の人 = your first love."
+  ],
+  "wb": [
+   "初：first",
+   "恋：love",
+   "Whole: first love."
+  ],
+  "we": [
+   "first love",
+   "first crush",
+   "puppy love"
+  ],
+  "sm": [
+   "They first fell for someone as a young kid.",
+   "Talking about the past."
+  ],
+  "sb": [
+   "俺の初恋は：my first love",
+   "小学生の時やった。：was in primary school (Kansai)",
+   "Whole: my first love was in primary school."
+  ],
+  "se": [
+   "My first love was in primary school.",
+   "I first fell in love in primary school.",
+   "My first crush was back in primary school."
+  ]
+ },
+ {
+  "target": "地元",
+  "kind": "word",
+  "sentence": "地元に帰るのは久しぶりや。",
+  "t": 180,
+  "video_line": "で、俺らの地元で、中学生で携帯を持ってたんですよ。",
+  "video_word": "地元",
+  "video_clip": [
+   180.35,
+   182.86
+  ],
+  "video_cut": [
+   "俺らの地元で",
+   "持ってたんですよ"
+  ],
+  "video_front": "俺らの地元で、中学生で携帯を持ってたんですよ。",
+  "video_en": "Where I grew up, I had a phone as a junior high student.",
+  "front": "video",
+  "reading": "じもと",
+  "meaning": "hometown, local area",
+  "translation": "It's been a while since I went back to my hometown.",
+  "note": "",
+  "wm": [
+   "your hometown, the local area",
+   "Where you grew up. 地元の友達 = friends from home."
+  ],
+  "wb": [
+   "地：ground, land",
+   "元：origin",
+   "Whole: the land you come from."
+  ],
+  "we": [
+   "hometown",
+   "local area",
+   "back home"
+  ],
+  "sm": [
+   "They're visiting home after a long time.",
+   "Going home for a visit."
+  ],
+  "sb": [
+   "地元に帰るのは：going back home",
+   "久しぶりや。：has been a while (Kansai)",
+   "Whole: it's been a while since I went back to my hometown."
+  ],
+  "se": [
+   "It's been a while since I went back to my hometown.",
+   "I haven't been home in ages.",
+   "First time back home in a while."
+  ]
+ },
+ {
+  "target": "取り合う",
+  "kind": "word",
+  "sentence": "今もたまに連絡を取り合ってる。",
+  "t": 204,
+  "video_forms": [
+   "取り合う",
+   "取り合"
+  ],
+  "video_line": "言ったら、親と連絡すると取り合うために、ちょっと遠いところが来頭から。",
+  "video_word": "取り合う",
+  "video_clip": [
+   205.39,
+   207.45
+  ],
+  "video_cut": [
+   "親と連絡",
+   "ために"
+  ],
+  "video_front": "親と連絡を取り合うために…",
+  "video_en": "So she could keep in touch with her parents...",
+  "front": "video",
+  "reading": "とりあう",
+  "meaning": "to keep (in touch); to grab at",
+  "translation": "We still keep in touch now and then.",
+  "note": "連絡を取り合う = to stay in touch.",
+  "wm": [
+   "to exchange; to compete for",
+   "連絡を取り合う = to keep in touch. Also: to fight over something."
+  ],
+  "wb": [
+   "取り：taking",
+   "合う：each other",
+   "Whole: to take from each other."
+  ],
+  "we": [
+   "keep in touch",
+   "exchange",
+   "fight over"
+  ],
+  "sm": [
+   "They still message each other sometimes.",
+   "Talking about an old friend."
+  ],
+  "sb": [
+   "今もたまに：even now sometimes",
+   "連絡を取り合ってる。：keep in touch",
+   "Whole: we still keep in touch now and then."
+  ],
+  "se": [
+   "We still keep in touch now and then.",
+   "We're still in touch occasionally.",
+   "We still message each other sometimes."
+  ]
+ },
+ {
+  "target": "茶髪",
+  "kind": "word",
+  "sentence": "彼女は学校で一人だけ茶髪やった。",
+  "t": 119,
+  "video_forms": [
+   "チャパツ"
+  ],
+  "video_line": "1人だけだから学校でチャパツだったんですよ。",
+  "video_word": "チャパツ",
+  "video_clip": [
+   119.13,
+   121.49
+  ],
+  "video_cut": [
+   "1人だけだから",
+   "だったんですよ"
+  ],
+  "video_front": "一人だけだから、学校で茶髪だったんですよ。",
+  "video_en": "She was the only one at school with dyed brown hair.",
+  "front": "video",
+  "reading": "ちゃぱつ",
+  "meaning": "dyed brown hair",
+  "translation": "She was the only one at school with brown hair.",
+  "note": "やった = だった (Kansai).",
+  "wm": [
+   "dyed brown hair",
+   "In Japanese schools, 茶髪 often meant a bit rebellious."
+  ],
+  "wb": [
+   "茶：tea, brown",
+   "髪：hair",
+   "Whole: brown hair."
+  ],
+  "we": [
+   "brown hair",
+   "dyed hair",
+   "bleached hair"
+  ],
+  "sm": [
+   "She stood out with dyed hair.",
+   "Describing a classmate."
+  ],
+  "sb": [
+   "彼女は：she",
+   "学校で一人だけ：the only one at school",
+   "茶髪やった。：had brown hair (Kansai)",
+   "Whole: she was the only one at school with brown hair."
+  ],
+  "se": [
+   "She was the only one at school with brown hair.",
+   "She was the only one at school with dyed hair.",
+   "Nobody else at school had brown hair."
+  ]
+ },
+ {
+  "target": "帰宅部",
+  "kind": "chunk",
+  "sentence": "俺、中学は帰宅部やったわ。",
+  "t": 86,
+  "video_forms": [
+   "北部"
+  ],
+  "video_line": "ITっていうか、北部みたいな感じを言ったら。",
+  "video_word": "北部",
+  "video_clip": [
+   86.67,
+   88.25
+  ],
+  "video_cut": [
+   "北部みたい",
+   "感じ"
+  ],
+  "video_front": "帰宅部みたいな感じ…",
+  "video_en": "Kind of like the go-home club...",
+  "front": "video",
+  "reading": "きたくぶ",
+  "meaning": "the go-home club (no club)",
+  "translation": "In junior high, I was in the go-home club.",
+  "note": "A joke name for students in no club.",
+  "wm": [
+   "the 'go-home club': students who don't join any club",
+   "A school joke: 帰宅 (going home) + 部 (club)."
+  ],
+  "wb": [
+   "帰宅：going home",
+   "部：club",
+   "Whole: the going-home club."
+  ],
+  "we": [
+   "no club",
+   "go-home club",
+   "not in any club"
+  ],
+  "sm": [
+   "They didn't join any club at school.",
+   "Talking about school days."
+  ],
+  "sb": [
+   "俺、：I",
+   "中学は：in junior high",
+   "帰宅部やったわ。：was in the go-home club (Kansai)",
+   "Whole: in junior high, I was in the go-home club."
+  ],
+  "se": [
+   "In junior high, I was in the go-home club.",
+   "I didn't do any clubs in junior high.",
+   "I just went straight home after school."
+  ]
+ },
+ {
+  "target": "裏話",
+  "kind": "word",
+  "sentence": "今日は撮影の裏話をします。",
+  "t": 620,
+  "video_line": "…みんなは、裏話してたんじゃない？",
+  "video_word": "裏話",
+  "video_clip": [
+   617.96,
+   621.73
+  ],
+  "reading": "うらばなし",
+  "meaning": "behind-the-scenes story",
+  "translation": "Today I'll tell you behind-the-scenes stories from the shoot.",
+  "note": "",
+  "wm": [
+   "a behind-the-scenes story, inside story",
+   "YouTubers often do 裏話 videos."
+  ],
+  "wb": [
+   "裏：back, behind",
+   "話：story",
+   "Whole: a story from behind."
+  ],
+  "we": [
+   "behind-the-scenes",
+   "inside story",
+   "backstory"
+  ],
+  "sm": [
+   "They'll share what really happened during filming.",
+   "A YouTuber's intro."
+  ],
+  "sb": [
+   "今日は：today",
+   "撮影の裏話を：behind-the-scenes stories from the shoot",
+   "します。：I'll do",
+   "Whole: today I'll tell you behind-the-scenes stories from the shoot."
+  ],
+  "se": [
+   "Today I'll tell you behind-the-scenes stories from the shoot.",
+   "Today I'll share some stories from behind the scenes.",
+   "Here's the inside story of the shoot."
+  ]
+ },
+ {
+  "target": "理想",
+  "kind": "word",
+  "sentence": "理想が高すぎるんちゃう？",
+  "t": 770,
+  "video_line": "…女もそうやけど、年を重ねれば重ねればこの理想を、なんか、高くなってくる。",
+  "video_word": "理想",
+  "video_clip": [
+   799.13,
+   800.67
+  ],
+  "video_cut": [
+   "理想が上が",
+   "っていう"
+  ],
+  "video_front": "理想が上がってしまうっていう。",
+  "video_en": "Your ideals end up getting higher.",
+  "front": "video",
+  "reading": "りそう",
+  "meaning": "ideal",
+  "translation": "Aren't your standards too high?",
+  "note": "ちゃう = じゃない (Kansai).",
+  "wm": [
+   "an ideal, a standard you aim for",
+   "理想が高い = to have high standards (often in love)."
+  ],
+  "wb": [
+   "理：reason",
+   "想：think, idea",
+   "Whole: an ideal."
+  ],
+  "we": [
+   "ideal",
+   "standards",
+   "dream"
+  ],
+  "sm": [
+   "They think someone is too picky.",
+   "Talking about dating."
+  ],
+  "sb": [
+   "理想が：ideals",
+   "高すぎるんちゃう？：too high, aren't they? (Kansai)",
+   "Whole: aren't your standards too high?"
+  ],
+  "se": [
+   "Aren't your standards too high?",
+   "Your standards are too high, aren't they?",
+   "Aren't you being too picky?"
+  ]
+ },
+ {
+  "target": "募集",
+  "kind": "word",
+  "sentence": "質問を募集しました。",
+  "t": 5,
+  "video_line": "インスタグラムで募集しました。",
+  "video_word": "募集",
+  "video_clip": [
+   5.45,
+   7.02
+  ],
+  "video_cut": [
+   "インスタグラムで募集",
+   "しました"
+  ],
+  "video_front": "インスタグラムで募集しました。",
+  "video_en": "I asked for questions on Instagram.",
+  "front": "video",
+  "reading": "ぼしゅう",
+  "meaning": "recruitment, call for entries",
+  "translation": "I asked for questions.",
+  "note": "",
+  "wm": [
+   "recruiting, inviting applications or submissions",
+   "質問を募集する = to ask for questions. Also job ads."
+  ],
+  "wb": [
+   "募：recruit",
+   "集：gather",
+   "Whole: recruiting and gathering."
+  ],
+  "we": [
+   "call for",
+   "recruit",
+   "ask for"
+  ],
+  "sm": [
+   "They invited viewers to send questions.",
+   "A YouTuber explaining a video."
+  ],
+  "sb": [
+   "質問を：questions",
+   "募集しました。：invited",
+   "Whole: I asked for questions."
+  ],
+  "se": [
+   "I asked for questions.",
+   "I put out a call for questions.",
+   "I collected questions from you."
+  ]
+ },
+ {
+  "target": "定義",
+  "kind": "word",
+  "sentence": "友達の定義って難しいな。",
+  "t": 39,
+  "video_line": "初恋って定義が難しいんだけど、初めて…",
+  "video_word": "定義",
+  "video_clip": [
+   39.33,
+   42.01
+  ],
+  "video_cut": [
+   "初恋って定義",
+   "けど"
+  ],
+  "video_front": "初恋って定義が難しいんだけど…",
+  "video_en": "First love is hard to define, but...",
+  "front": "video",
+  "reading": "ていぎ",
+  "meaning": "definition",
+  "translation": "It's hard to define what a friend is.",
+  "note": "",
+  "wm": [
+   "a definition",
+   "定義する = to define."
+  ],
+  "wb": [
+   "定：fix, settle",
+   "義：meaning",
+   "Whole: a fixed meaning."
+  ],
+  "we": [
+   "definition",
+   "define",
+   "meaning"
+  ],
+  "sm": [
+   "What counts as a friend is unclear.",
+   "A deep chat."
+  ],
+  "sb": [
+   "友達の定義って：the definition of a friend",
+   "難しいな。：is hard",
+   "Whole: it's hard to define what a friend is."
+  ],
+  "se": [
+   "It's hard to define what a friend is.",
+   "Defining friendship is tough.",
+   "What counts as a friend? Hard to say."
+  ]
+ },
+ {
+  "target": "いたずら",
+  "kind": "word",
+  "sentence": "子供の頃、よくいたずらしてた。",
+  "t": 61,
+  "video_forms": [
+   "いたずら"
+  ],
+  "video_line": "俺たちも好きな女の子に対していたずらをするタイプの人…",
+  "video_word": "いたずら",
+  "video_clip": [
+   61.55,
+   65.73
+  ],
+  "video_cut": [
+   "好きな女の子に対して",
+   "人間"
+  ],
+  "video_front": "好きな女の子に対していたずらをするタイプの人間…",
+  "video_en": "The type who pranks the girl he likes...",
+  "front": "video",
+  "reading": "",
+  "meaning": "prank, mischief",
+  "translation": "As a kid, I played a lot of pranks.",
+  "note": "",
+  "wm": [
+   "mischief, a prank",
+   "いたずらする = to play a prank. Hikaru pranked the girls he liked."
+  ],
+  "wb": [
+   "いたずら：noun for mischief (悪戯)"
+  ],
+  "we": [
+   "prank",
+   "mischief",
+   "trick"
+  ],
+  "sm": [
+   "They were a naughty kid.",
+   "Childhood memories."
+  ],
+  "sb": [
+   "子供の頃、：as a kid",
+   "よくいたずらしてた。：often played pranks",
+   "Whole: as a kid, I played a lot of pranks."
+  ],
+  "se": [
+   "As a kid, I played a lot of pranks.",
+   "I was always pulling pranks as a kid.",
+   "I was a mischievous kid."
+  ]
+ },
+ {
+  "target": "通学",
+  "kind": "word",
+  "sentence": "毎日バスで通学してた。",
+  "t": 102,
+  "video_line": "…福崎ってところからバスで通学してる唯一。",
+  "video_word": "通学",
+  "video_clip": [
+   105.83,
+   107.56
+  ],
+  "video_cut": [
+   "バスで通学",
+   "唯一"
+  ],
+  "video_front": "バスで通学してる唯一の…",
+  "video_en": "The only one who commuted to school by bus...",
+  "front": "video",
+  "reading": "つうがく",
+  "meaning": "commuting to school",
+  "translation": "I went to school by bus every day.",
+  "note": "",
+  "wm": [
+   "commuting to school",
+   "通学する = to go to school. 通勤 = commuting to work."
+  ],
+  "wb": [
+   "通：pass, commute",
+   "学：study, school",
+   "Whole: going to school."
+  ],
+  "we": [
+   "go to school",
+   "commute to school",
+   "school run"
+  ],
+  "sm": [
+   "They took the bus to school.",
+   "Talking about school days."
+  ],
+  "sb": [
+   "毎日：every day",
+   "バスで通学してた。：went to school by bus",
+   "Whole: I went to school by bus every day."
+  ],
+  "se": [
+   "I went to school by bus every day.",
+   "I took the bus to school daily.",
+   "Every day I rode the bus to school."
+  ]
+ },
+ {
+  "target": "堂々と",
+  "kind": "word",
+  "sentence": "もっと堂々としてたらいいやん。",
+  "t": 156,
+  "video_forms": [
+   "堂々と"
+  ],
+  "video_line": "堂々と彼氏彼女を作って…",
+  "video_word": "堂々と",
+  "video_clip": [
+   156.57,
+   161.03
+  ],
+  "video_cut": [
+   "堂々と彼氏",
+   "いなかった"
+  ],
+  "video_front": "堂々と彼氏彼女を作ってやってるって、あんまりいなかった。",
+  "video_en": "Hardly anyone openly had a boyfriend or girlfriend.",
+  "front": "video",
+  "reading": "どうどうと",
+  "meaning": "confidently, openly",
+  "translation": "You should act more confident.",
+  "note": "",
+  "wm": [
+   "confidently, openly, without shame",
+   "堂々とする = to carry yourself confidently."
+  ],
+  "wb": [
+   "堂々：dignified, grand",
+   "と：adverb marker",
+   "Whole: in a dignified way."
+  ],
+  "we": [
+   "confidently",
+   "openly",
+   "proudly"
+  ],
+  "sm": [
+   "They encourage a friend to be bolder.",
+   "Advice."
+  ],
+  "sb": [
+   "もっと：more",
+   "堂々としてたらいいやん。：should be confident (Kansai)",
+   "Whole: you should act more confident."
+  ],
+  "se": [
+   "You should act more confident.",
+   "Just own it.",
+   "Be more confident about it."
+  ]
+ },
+ {
+  "target": "先陣を切る",
+  "kind": "chunk",
+  "sentence": "誰も行かへんから、俺が先陣を切った。",
+  "t": 168,
+  "video_forms": [
+   "先人を切"
+  ],
+  "video_line": "…でもその中でもやっぱり先人を切って、まぁ多…",
+  "video_word": "先人を切",
+  "video_clip": [
+   170.89,
+   174.1
+  ],
+  "video_cut": [
+   "その中でもやっぱり先人",
+   "切って"
+  ],
+  "video_front": "その中でもやっぱり先陣を切って…",
+  "video_en": "Even so, I was the first to take the plunge...",
+  "front": "video",
+  "reading": "せんじんをきる",
+  "meaning": "to be the first to do something",
+  "translation": "Nobody would go, so I went first.",
+  "note": "",
+  "wm": [
+   "to lead the charge, to be the first to do something",
+   "From an old battle image: the front line."
+  ],
+  "wb": [
+   "先陣：the vanguard",
+   "を：object marker",
+   "切る：to cut through",
+   "Whole: to cut through at the front."
+  ],
+  "we": [
+   "go first",
+   "lead the charge",
+   "take the plunge"
+  ],
+  "sm": [
+   "They were brave enough to go first.",
+   "Telling a story."
+  ],
+  "sb": [
+   "誰も行かへんから、：since nobody would go (Kansai)",
+   "俺が先陣を切った。：I went first",
+   "Whole: nobody would go, so I went first."
+  ],
+  "se": [
+   "Nobody would go, so I went first.",
+   "No one else would, so I led the way.",
+   "I took the plunge when nobody else did."
+  ]
+ },
+ {
+  "target": "論破",
+  "kind": "word",
+  "sentence": "親を論破して携帯を買ってもらった。",
+  "t": 189,
+  "video_line": "…横生みたいな感じで親を論破して、何とか持つことを成功したけど、…",
+  "video_word": "論破",
+  "video_clip": [
+   194.11,
+   197.07
+  ],
+  "video_cut": [
+   "親を論破",
+   "成功した"
+  ],
+  "video_front": "親を論破して、何とか持つことに成功した。",
+  "video_en": "I out-argued my parents and somehow managed to get one.",
+  "front": "video",
+  "reading": "ろんぱ",
+  "meaning": "winning an argument",
+  "translation": "I won the argument with my parents and they bought me a phone.",
+  "note": "",
+  "wm": [
+   "defeating someone in an argument",
+   "論破する = to out-argue. A popular slang word."
+  ],
+  "wb": [
+   "論：argument",
+   "破：break",
+   "Whole: breaking an argument."
+  ],
+  "we": [
+   "out-argue",
+   "win an argument",
+   "refute"
+  ],
+  "sm": [
+   "They convinced their parents.",
+   "Childhood story."
+  ],
+  "sb": [
+   "親を論破して：out-arguing my parents",
+   "携帯を買ってもらった。：got a phone bought for me",
+   "Whole: I won the argument with my parents and they bought me a phone."
+  ],
+  "se": [
+   "I won the argument with my parents and they bought me a phone.",
+   "I argued my way into getting a phone.",
+   "I out-argued my parents and got a phone."
+  ]
+ },
+ {
+  "target": "同級生",
+  "kind": "word",
+  "sentence": "中学の同級生に会った。",
+  "t": 196,
+  "video_forms": [
+   "同級生"
+  ],
+  "video_line": "…何とか持つことを成功したけど、でも俺の同級生みんな持ってないんで携帯。",
+  "video_word": "同級生",
+  "video_clip": [
+   196.81,
+   198.98
+  ],
+  "video_cut": [
+   "でも俺の同級生",
+   "携帯"
+  ],
+  "video_front": "でも俺の同級生、みんな持ってないんで、携帯。",
+  "video_en": "But none of my classmates had a phone.",
+  "front": "video",
+  "reading": "どうきゅうせい",
+  "meaning": "classmate",
+  "translation": "I met a classmate from junior high.",
+  "note": "",
+  "wm": [
+   "a classmate, someone in the same year",
+   "中学の同級生 = junior high classmate."
+  ],
+  "wb": [
+   "同：same",
+   "級：grade",
+   "生：student",
+   "Whole: student of the same grade."
+  ],
+  "we": [
+   "classmate",
+   "schoolmate",
+   "same year"
+  ],
+  "sm": [
+   "They ran into someone from school.",
+   "A chance meeting."
+  ],
+  "sb": [
+   "中学の同級生に：a junior high classmate",
+   "会った。：met",
+   "Whole: I met a classmate from junior high."
+  ],
+  "se": [
+   "I met a classmate from junior high.",
+   "I ran into an old classmate.",
+   "I saw someone from my junior high year."
+  ]
+ },
+ {
+  "target": "ひたすら",
+  "kind": "word",
+  "sentence": "一日中ひたすらゲームしてた。",
+  "t": 281,
+  "video_line": "メールと電話をひたすらしてましたんで、風呂を吐える時ですら、…",
+  "video_word": "ひたすら",
+  "video_clip": [
+   281.17,
+   283.52
+  ],
+  "video_cut": [
+   "メールと電話をひたすら",
+   "ましたんで"
+  ],
+  "video_front": "メールと電話をひたすらしてましたんで。",
+  "video_en": "We did nothing but text and call.",
+  "front": "video",
+  "reading": "",
+  "meaning": "nonstop, single-mindedly",
+  "translation": "I just played games all day nonstop.",
+  "note": "",
+  "wm": [
+   "nonstop, earnestly, doing nothing but",
+   "Hikaru: メールと電話をひたすらしてました."
+  ],
+  "wb": [
+   "ひたすら：adverb for single-mindedly"
+  ],
+  "we": [
+   "nonstop",
+   "nothing but",
+   "all the time"
+  ],
+  "sm": [
+   "They spent the whole day gaming.",
+   "A lazy day."
+  ],
+  "sb": [
+   "一日中：all day",
+   "ひたすらゲームしてた。：did nothing but play games",
+   "Whole: I just played games all day nonstop."
+  ],
+  "se": [
+   "I just played games all day nonstop.",
+   "I gamed all day long.",
+   "All I did all day was play games."
+  ]
+ },
+ {
+  "target": "濡らす",
+  "kind": "word",
+  "sentence": "雨で服を濡らしてしまった。",
+  "t": 285,
+  "video_forms": [
+   "濡ら"
+  ],
+  "video_line": "…シャワー浴びて、あのー、頭を濡らして、1回取り合うと、携帯区にして、メール…",
+  "video_word": "濡ら",
+  "video_clip": [
+   285.23,
+   288.08
+  ],
+  "video_cut": [
+   "シャワー浴びて",
+   "濡らして"
+  ],
+  "video_front": "シャワー浴びて、頭を濡らして…",
+  "video_en": "I'd shower, get my hair wet...",
+  "front": "video",
+  "reading": "ぬらす",
+  "meaning": "to get (something) wet",
+  "translation": "I got my clothes wet in the rain.",
+  "note": "",
+  "wm": [
+   "to wet, to get something wet",
+   "濡れる = to get wet (by itself)."
+  ],
+  "wb": [
+   "濡：wet",
+   "らす：part of the word (okurigana)",
+   "Whole: to make wet."
+  ],
+  "we": [
+   "get wet",
+   "wet",
+   "soak"
+  ],
+  "sm": [
+   "Rain soaked their clothes.",
+   "A bad-weather day."
+  ],
+  "sb": [
+   "雨で：because of rain",
+   "服を：clothes",
+   "濡らしてしまった。：ended up getting wet",
+   "Whole: I got my clothes wet in the rain."
+  ],
+  "se": [
+   "I got my clothes wet in the rain.",
+   "The rain soaked my clothes.",
+   "My clothes got wet in the rain."
+  ]
+ },
+ {
+  "target": "拭く",
+  "kind": "word",
+  "sentence": "手を拭いてから携帯を見た。",
+  "t": 288,
+  "video_forms": [
+   "拭い",
+   "拭"
+  ],
+  "video_line": "…一旦手だけ拭いて、メール確認してみたいなことをしてましたよ。",
+  "video_word": "拭いて",
+  "video_clip": [
+   292.0,
+   296.01
+  ],
+  "reading": "ふく",
+  "meaning": "to wipe",
+  "translation": "I wiped my hands before looking at my phone.",
+  "note": "",
+  "wm": [
+   "to wipe, to dry with a cloth",
+   "手を拭く = to dry your hands."
+  ],
+  "wb": [
+   "拭：wipe",
+   "く：part of the word (okurigana)",
+   "Whole: to wipe."
+  ],
+  "we": [
+   "wipe",
+   "dry",
+   "clean"
+  ],
+  "sm": [
+   "They dried their hands first.",
+   "A small habit."
+  ],
+  "sb": [
+   "手を拭いてから：after wiping my hands",
+   "携帯を見た。：looked at my phone",
+   "Whole: I wiped my hands before looking at my phone."
+  ],
+  "se": [
+   "I wiped my hands before looking at my phone.",
+   "I dried my hands, then checked my phone.",
+   "I wiped my hands before I looked at my phone."
+  ]
+ },
+ {
+  "target": "一旦",
+  "kind": "word",
+  "sentence": "一旦休憩しよう。",
+  "t": 288,
+  "video_line": "…ーをつけて、もう1回取り合うと、一旦手だけ拭いて、メール確認してみたいなことをしてましたよ。",
+  "video_word": "一旦",
+  "video_clip": [
+   293.03,
+   295.15
+  ],
+  "video_cut": [
+   "一旦手だけ",
+   "確認して"
+  ],
+  "video_front": "一旦手だけ拭いて、メール確認して…",
+  "video_en": "Wipe just my hands for a moment, check my texts...",
+  "front": "video",
+  "reading": "いったん",
+  "meaning": "for now, for a moment",
+  "translation": "Let's take a break for now.",
+  "note": "",
+  "wm": [
+   "once, for now, for a moment",
+   "一旦休憩 = take a break for a bit."
+  ],
+  "wb": [
+   "一：one",
+   "旦：dawn, once",
+   "Whole: once."
+  ],
+  "we": [
+   "for now",
+   "for a moment",
+   "once"
+  ],
+  "sm": [
+   "They suggest pausing.",
+   "During work."
+  ],
+  "sb": [
+   "一旦：for now",
+   "休憩しよう。：let's take a break",
+   "Whole: let's take a break for now."
+  ],
+  "se": [
+   "Let's take a break for now.",
+   "Let's pause for a bit.",
+   "Break time for now."
+  ]
+ },
+ {
+  "target": "やり取り",
+  "kind": "word",
+  "sentence": "毎日メールのやり取りをしてた。",
+  "t": 302,
+  "video_line": "…一日中だから、何百…ぐらいのやり取り…",
+  "video_word": "やり取り",
+  "video_clip": [
+   302.08,
+   306.27
+  ],
+  "reading": "やりとり",
+  "meaning": "exchange, back-and-forth",
+  "translation": "We texted back and forth every day.",
+  "note": "",
+  "wm": [
+   "an exchange, back-and-forth (messages, talk)",
+   "メールのやり取り = exchanging messages."
+  ],
+  "wb": [
+   "やり：giving",
+   "取り：taking",
+   "Whole: giving and taking."
+  ],
+  "we": [
+   "exchange",
+   "back and forth",
+   "correspondence"
+  ],
+  "sm": [
+   "They messaged each other daily.",
+   "A young romance."
+  ],
+  "sb": [
+   "毎日：every day",
+   "メールのやり取りをしてた。：exchanged messages",
+   "Whole: we texted back and forth every day."
+  ],
+  "se": [
+   "We texted back and forth every day.",
+   "We messaged every day.",
+   "We were texting back and forth daily."
+  ]
+ },
+ {
+  "target": "駆け出し",
+  "kind": "word",
+  "sentence": "俺もまだ駆け出しの頃やった。",
+  "t": 345,
+  "video_forms": [
+   "駆け出"
+  ],
+  "video_line": "…まだちょっと、駆け出して…",
+  "video_word": "駆け出",
+  "video_clip": [
+   349.06,
+   351.43
+  ],
+  "reading": "かけだし",
+  "meaning": "beginner, just starting out",
+  "translation": "I was still just starting out too.",
+  "note": "",
+  "wm": [
+   "a beginner, someone just starting out",
+   "駆け出しの頃 = when you were new at it."
+  ],
+  "wb": [
+   "駆け：running",
+   "出し：starting out",
+   "Whole: just starting to run."
+  ],
+  "we": [
+   "beginner",
+   "newbie",
+   "starting out"
+  ],
+  "sm": [
+   "They were new at it back then.",
+   "Looking back on a career."
+  ],
+  "sb": [
+   "俺もまだ：I was still",
+   "駆け出しの頃やった。：just starting out (Kansai)",
+   "Whole: I was still just starting out too."
+  ],
+  "se": [
+   "I was still just starting out too.",
+   "I was a beginner back then too.",
+   "I'd only just started out."
+  ]
+ },
+ {
+  "target": "姿勢",
+  "kind": "word",
+  "sentence": "その姿勢は大事やと思う。",
+  "t": 351,
+  "video_line": "攻撃姿勢じゃなかったね。",
+  "video_word": "姿勢",
+  "video_clip": [
+   350.92,
+   352.51
+  ],
+  "reading": "しせい",
+  "meaning": "attitude; posture",
+  "translation": "I think that attitude matters.",
+  "note": "",
+  "wm": [
+   "posture; attitude, stance",
+   "Hikaru: 攻撃姿勢 = attacking stance."
+  ],
+  "wb": [
+   "姿：figure",
+   "勢：force",
+   "Whole: the figure you take."
+  ],
+  "we": [
+   "attitude",
+   "posture",
+   "stance"
+  ],
+  "sm": [
+   "They praise someone's mindset.",
+   "Giving encouragement."
+  ],
+  "sb": [
+   "その姿勢は：that attitude",
+   "大事やと思う。：is important, I think (Kansai)",
+   "Whole: I think that attitude matters."
+  ],
+  "se": [
+   "I think that attitude matters.",
+   "That mindset is important.",
+   "I think that approach really matters."
+  ]
+ },
+ {
+  "target": "吸収",
+  "kind": "word",
+  "sentence": "子供は何でもすぐ吸収する。",
+  "t": 359,
+  "video_line": "…に矢取力の種を上付けて、HPを吸収しながら、ちょっとずつ倒していくみたいな、…",
+  "video_word": "吸収",
+  "video_clip": [
+   359.01,
+   362.1
+  ],
+  "video_cut": [
+   "HPを吸収",
+   "いくみたいな"
+  ],
+  "video_front": "HPを吸収しながら、ちょっとずつ倒していくみたいな。",
+  "video_en": "Like draining their HP and wearing them down bit by bit.",
+  "front": "video",
+  "reading": "きゅうしゅう",
+  "meaning": "absorbing",
+  "translation": "Kids soak everything up quickly.",
+  "note": "",
+  "wm": [
+   "absorbing, soaking up",
+   "吸収する = to absorb (knowledge, water, HP in games)."
+  ],
+  "wb": [
+   "吸：suck in",
+   "収：take in",
+   "Whole: to suck in."
+  ],
+  "we": [
+   "absorb",
+   "soak up",
+   "take in"
+  ],
+  "sm": [
+   "Children learn things fast.",
+   "Watching kids learn."
+  ],
+  "sb": [
+   "子供は：kids",
+   "何でもすぐ吸収する。：absorb anything quickly",
+   "Whole: kids soak everything up quickly."
+  ],
+  "se": [
+   "Kids soak everything up quickly.",
+   "Kids pick everything up fast.",
+   "Children absorb things so quickly."
+  ]
+ },
+ {
+  "target": "一撃必殺",
+  "kind": "word",
+  "sentence": "この技は一撃必殺や。",
+  "t": 362,
+  "video_forms": [
+   "一撃必殺"
+  ],
+  "video_line": "…今、俺もツノドリルやから、一撃必殺ツノドリルなんだけど…",
+  "video_word": "一撃必殺",
+  "video_clip": [
+   362.5,
+   367.05
+  ],
+  "reading": "いちげきひっさつ",
+  "meaning": "one-hit KO",
+  "translation": "This move is a one-hit KO.",
+  "note": "Hikaru jokes he's ツノドリル now: a Pokémon one-hit KO move.",
+  "wm": [
+   "a one-hit kill, a one-shot KO",
+   "A four-character idiom; big in games."
+  ],
+  "wb": [
+   "一：one",
+   "撃：hit",
+   "必：certain",
+   "殺：kill",
+   "Whole: one hit, certain kill."
+  ],
+  "we": [
+   "one-hit KO",
+   "one-shot kill",
+   "knockout blow"
+  ],
+  "sm": [
+   "The move wins with a single hit.",
+   "Playing a game."
+  ],
+  "sb": [
+   "この技は：this move",
+   "一撃必殺や。：is a one-hit KO (Kansai)",
+   "Whole: this move is a one-hit KO."
+  ],
+  "se": [
+   "This move is a one-hit KO.",
+   "One hit and it's over with this move.",
+   "This attack is an instant KO."
+  ]
+ },
+ {
+  "target": "じわじわ",
+  "kind": "word",
+  "sentence": "人気がじわじわ上がってきた。",
+  "t": 366,
+  "video_forms": [
+   "ジワジワ"
+  ],
+  "video_line": "…撃必殺ツノドリルなんだけど、当時の俺は、ジワジワ先鋒、ドクドクとかみたいな感じ。",
+  "video_word": "ジワジワ",
+  "video_clip": [
+   365.85,
+   368.28
+  ],
+  "video_cut": [
+   "当時の俺は",
+   "先鋒"
+  ],
+  "video_front": "当時の俺は、じわじわ戦法。",
+  "video_en": "Back then, my strategy was slowly but surely.",
+  "front": "video",
+  "reading": "",
+  "meaning": "slowly, little by little",
+  "translation": "Popularity is slowly going up.",
+  "note": "",
+  "wm": [
+   "slowly, gradually (and steadily)",
+   "Hikaru: じわじわ戦法 = a slow-and-steady strategy."
+  ],
+  "wb": [
+   "じわじわ：sound word for slow spreading"
+  ],
+  "we": [
+   "slowly",
+   "bit by bit",
+   "gradually"
+  ],
+  "sm": [
+   "They're getting more popular, slowly.",
+   "A YouTuber noticing growth."
+  ],
+  "sb": [
+   "人気が：popularity",
+   "じわじわ上がってきた。：has been slowly rising",
+   "Whole: popularity is slowly going up."
+  ],
+  "se": [
+   "Popularity is slowly going up.",
+   "I'm getting popular bit by bit.",
+   "Popularity's creeping up."
+  ]
+ },
+ {
+  "target": "伺う",
+  "kind": "word",
+  "sentence": "話すタイミングを伺ってた。",
+  "t": 389,
+  "video_forms": [
+   "伺"
+  ],
+  "video_line": "そのタイミングを伺って、ヤキーブの部活を終わった後にまとっても…",
+  "video_word": "伺",
+  "video_clip": [
+   389.53,
+   391.04
+  ],
+  "video_cut": [
+   "そのタイミングを伺",
+   "伺って"
+  ],
+  "video_front": "そのタイミングを伺って…",
+  "video_en": "Waiting for the right moment...",
+  "front": "video",
+  "reading": "うかがう",
+  "meaning": "to wait for (a chance); to visit, ask (humble)",
+  "translation": "I was waiting for the right time to talk.",
+  "note": "",
+  "wm": [
+   "to watch for (a chance); humble: to visit, to ask",
+   "タイミングを伺う = to wait for the right moment."
+  ],
+  "wb": [
+   "伺：visit, inquire",
+   "う：part of the word (okurigana)",
+   "Whole: to look out for."
+  ],
+  "we": [
+   "wait for",
+   "watch for",
+   "look for"
+  ],
+  "sm": [
+   "They were looking for a good moment to speak.",
+   "Before confessing."
+  ],
+  "sb": [
+   "話すタイミングを：the timing to talk",
+   "伺ってた。：was waiting for",
+   "Whole: I was waiting for the right time to talk."
+  ],
+  "se": [
+   "I was waiting for the right time to talk.",
+   "I was waiting for my chance to say it.",
+   "I was looking for the right moment."
+  ]
+ },
+ {
+  "target": "狭める",
+  "kind": "word",
+  "sentence": "自分の可能性を狭めるなよ。",
+  "t": 438,
+  "video_forms": [
+   "狭め"
+  ],
+  "video_line": "…こんなところで俺の可能性は、狭めるべきじゃないっていう判断で分かりましたね。",
+  "video_word": "狭め",
+  "video_clip": [
+   438.59,
+   441.75
+  ],
+  "video_cut": [
+   "俺の可能性は",
+   "判断で"
+  ],
+  "video_front": "俺の可能性は、狭めるべきじゃないっていう判断で。",
+  "video_en": "I decided I shouldn't narrow my options.",
+  "front": "video",
+  "reading": "せばめる",
+  "meaning": "to narrow",
+  "translation": "Don't narrow your own options.",
+  "note": "",
+  "wm": [
+   "to narrow, to make smaller",
+   "可能性を狭める = to limit your possibilities."
+  ],
+  "wb": [
+   "狭：narrow",
+   "める：part of the word (okurigana)",
+   "Whole: to make narrow."
+  ],
+  "we": [
+   "narrow",
+   "limit",
+   "restrict"
+  ],
+  "sm": [
+   "They tell someone not to limit themselves.",
+   "Advice."
+  ],
+  "sb": [
+   "自分の可能性を：your own possibilities",
+   "狭めるなよ。：don't narrow",
+   "Whole: don't narrow your own options."
+  ],
+  "se": [
+   "Don't narrow your own options.",
+   "Don't limit yourself.",
+   "Don't shrink your own chances."
+  ]
+ },
+ {
+  "target": "飛び立つ",
+  "kind": "word",
+  "sentence": "鳥が空に飛び立った。",
+  "t": 469,
+  "video_forms": [
+   "飛び立"
+  ],
+  "video_line": "…俺だけ、新しい…に飛び立っていったわけや。",
+  "video_word": "飛び立",
+  "video_clip": [
+   469.16,
+   471.39
+  ],
+  "reading": "とびたつ",
+  "meaning": "to fly off, to take off",
+  "translation": "The bird flew off into the sky.",
+  "note": "",
+  "wm": [
+   "to take off, to fly away; to set off into a new world",
+   "Also figurative: 新しい世界へ飛び立つ."
+  ],
+  "wb": [
+   "飛び：flying",
+   "立つ：rise",
+   "Whole: to rise and fly."
+  ],
+  "we": [
+   "fly off",
+   "take off",
+   "set off"
+  ],
+  "sm": [
+   "A bird took off.",
+   "Watching outside."
+  ],
+  "sb": [
+   "鳥が：a bird",
+   "空に飛び立った。：flew off into the sky",
+   "Whole: the bird flew off into the sky."
+  ],
+  "se": [
+   "The bird flew off into the sky.",
+   "A bird took off into the sky.",
+   "The bird flew away."
+  ]
+ },
+ {
+  "target": "甘酸っぱい",
+  "kind": "word",
+  "sentence": "甘酸っぱい思い出やな。",
+  "t": 553,
+  "video_forms": [
+   "甘酸っぱ"
+  ],
+  "video_line": "…それって甘酸っぱい…",
+  "video_word": "甘酸っぱい",
+  "video_clip": [
+   552.63,
+   558.16
+  ],
+  "reading": "あまずっぱい",
+  "meaning": "bittersweet; sweet and sour",
+  "translation": "That's a bittersweet memory.",
+  "note": "",
+  "wm": [
+   "sweet and sour; bittersweet (first-love feelings)",
+   "Used a lot for young love: 甘酸っぱい思い出."
+  ],
+  "wb": [
+   "甘：sweet",
+   "酸っぱい：sour",
+   "Whole: sweet and sour."
+  ],
+  "we": [
+   "bittersweet",
+   "sweet and sour",
+   "wistful"
+  ],
+  "sm": [
+   "It's a tender, slightly sad memory.",
+   "Remembering first love."
+  ],
+  "sb": [
+   "甘酸っぱい：bittersweet",
+   "思い出やな。：memory (Kansai)",
+   "Whole: that's a bittersweet memory."
+  ],
+  "se": [
+   "That's a bittersweet memory.",
+   "What a bittersweet memory.",
+   "That's a sweet but painful memory."
+  ]
+ },
+ {
+  "target": "伏線",
+  "kind": "word",
+  "sentence": "この話には伏線がたくさんある。",
+  "t": 559,
+  "video_line": "もうすごい伏線が張り巡らされて…",
+  "video_word": "伏線",
+  "video_clip": [
+   559.69,
+   563.18
+  ],
+  "reading": "ふくせん",
+  "meaning": "foreshadowing",
+  "translation": "This story has lots of foreshadowing.",
+  "note": "",
+  "wm": [
+   "foreshadowing, a setup that pays off later",
+   "伏線回収 = paying off the foreshadowing."
+  ],
+  "wb": [
+   "伏：hide",
+   "線：line",
+   "Whole: a hidden line."
+  ],
+  "we": [
+   "foreshadowing",
+   "setup",
+   "hint"
+  ],
+  "sm": [
+   "Clues are hidden through the story.",
+   "Talking about a story."
+  ],
+  "sb": [
+   "この話には：in this story",
+   "伏線がたくさんある。：there's a lot of foreshadowing",
+   "Whole: this story has lots of foreshadowing."
+  ],
+  "se": [
+   "This story has lots of foreshadowing.",
+   "This story is full of setups.",
+   "There's loads of foreshadowing here."
+  ]
+ },
+ {
+  "target": "弾き出す",
+  "kind": "word",
+  "sentence": "頭の中ですぐ答えを弾き出した。",
+  "t": 565,
+  "video_forms": [
+   "弾き出"
+  ],
+  "video_line": "…がクロックアップして、高速回転して弾き出された答えが皮に捨てるっていうね。",
+  "video_word": "弾き出",
+  "video_clip": [
+   565.24,
+   568.08
+  ],
+  "video_cut": [
+   "高速回転して弾き",
+   "答えが"
+  ],
+  "video_front": "高速回転して弾き出された答えが…",
+  "video_en": "The answer my brain spat out at full speed...",
+  "front": "video",
+  "reading": "はじきだす",
+  "meaning": "to work out, to calculate",
+  "translation": "I worked out the answer in my head straight away.",
+  "note": "",
+  "wm": [
+   "to calculate, to work out; to flick out",
+   "Hikaru's brain 弾き出した an answer."
+  ],
+  "wb": [
+   "弾き：flicking",
+   "出す：put out",
+   "Whole: to flick out."
+  ],
+  "we": [
+   "work out",
+   "calculate",
+   "come up with"
+  ],
+  "sm": [
+   "They figured it out fast.",
+   "Solving a problem."
+  ],
+  "sb": [
+   "頭の中ですぐ：in my head right away",
+   "答えを弾き出した。：worked out the answer",
+   "Whole: I worked out the answer in my head straight away."
+  ],
+  "se": [
+   "I worked out the answer in my head straight away.",
+   "My brain came up with the answer instantly.",
+   "I figured it out right away."
+  ]
+ },
+ {
+  "target": "照れくさい",
+  "kind": "word",
+  "sentence": "面と向かって言うのは照れくさい。",
+  "t": 580,
+  "video_forms": [
+   "テレクサ"
+  ],
+  "video_line": "食べるのも、なんかテレクサイシーみたいな。",
+  "video_word": "テレクサ",
+  "video_clip": [
+   580.02,
+   583.2
+  ],
+  "video_cut": [
+   "食べるのも",
+   "みたいな"
+  ],
+  "video_front": "食べるのも、なんか照れくさいみたいな。",
+  "video_en": "Even eating it felt kind of embarrassing.",
+  "front": "video",
+  "reading": "てれくさい",
+  "meaning": "embarrassing (in a shy way)",
+  "translation": "Saying it face to face is embarrassing.",
+  "note": "",
+  "wm": [
+   "awkward, shy, embarrassing (in a sweet way)",
+   "Like 恥ずかしい but softer, often about feelings."
+  ],
+  "wb": [
+   "照れ：shyness",
+   "くさい：-ish, smelling of",
+   "Whole: shy-feeling."
+  ],
+  "we": [
+   "embarrassing",
+   "awkward",
+   "makes me shy"
+  ],
+  "sm": [
+   "They feel shy saying it directly.",
+   "Expressing feelings."
+  ],
+  "sb": [
+   "面と向かって言うのは：saying it face to face",
+   "照れくさい。：is embarrassing",
+   "Whole: saying it face to face is embarrassing."
+  ],
+  "se": [
+   "Saying it face to face is embarrassing.",
+   "I get shy saying it to your face.",
+   "It's awkward saying it directly."
+  ]
+ },
+ {
+  "target": "あげく",
+  "kind": "word",
+  "sentence": "悩んだあげく、行かんことにした。",
+  "t": 589,
+  "video_forms": [
+   "あげく"
+  ],
+  "video_line": "…結論、悩んだあげく捨てるって言ったんですね。",
+  "video_word": "あげく",
+  "video_clip": [
+   588.21,
+   592.86
+  ],
+  "reading": "",
+  "meaning": "after all that, in the end",
+  "translation": "After a lot of thinking, I decided not to go.",
+  "note": "",
+  "wm": [
+   "in the end, after all that (often after struggling)",
+   "〜たあげく = after doing ... for a long time."
+  ],
+  "wb": [
+   "あげく：noun for the end result (挙げ句)"
+  ],
+  "we": [
+   "in the end",
+   "after all that",
+   "eventually"
+  ],
+  "sm": [
+   "After thinking hard, they chose not to go.",
+   "Explaining a choice."
+  ],
+  "sb": [
+   "悩んだあげく、：after agonising",
+   "行かんことにした。：decided not to go (Kansai)",
+   "Whole: after a lot of thinking, I decided not to go."
+  ],
+  "se": [
+   "After a lot of thinking, I decided not to go.",
+   "After much thought, I didn't go.",
+   "In the end, I decided against going."
+  ]
+ },
+ {
+  "target": "潔癖症",
+  "kind": "word",
+  "sentence": "俺、ちょっと潔癖症やねん。",
+  "t": 596,
+  "video_forms": [
+   "欠壁"
+  ],
+  "video_line": "若干欠壁症みたいなのがあって当時。",
+  "video_word": "欠壁",
+  "video_clip": [
+   596.66,
+   598.5
+  ],
+  "video_cut": [
+   "若干欠壁症",
+   "当時"
+  ],
+  "video_front": "若干潔癖症みたいなのがあって、当時。",
+  "video_en": "Back then I was a bit of a germaphobe.",
+  "front": "video",
+  "reading": "けっぺきしょう",
+  "meaning": "germaphobia, extreme neatness",
+  "translation": "I'm a bit of a germaphobe.",
+  "note": "",
+  "wm": [
+   "germaphobia, being obsessively clean",
+   "Hikaru: why he didn't eat his girlfriend's lunch."
+  ],
+  "wb": [
+   "潔：clean",
+   "癖：habit",
+   "症：condition",
+   "Whole: a condition of clean habits."
+  ],
+  "we": [
+   "germaphobe",
+   "neat freak",
+   "fussy about cleanliness"
+  ],
+  "sm": [
+   "They're fussy about cleanliness.",
+   "Explaining a habit."
+  ],
+  "sb": [
+   "俺、：I",
+   "ちょっと潔癖症やねん。：am a bit of a germaphobe (Kansai)",
+   "Whole: I'm a bit of a germaphobe."
+  ],
+  "se": [
+   "I'm a bit of a germaphobe.",
+   "I'm kind of a clean freak.",
+   "I'm a little obsessive about germs."
+  ]
+ },
+ {
+  "target": "芋臭い",
+  "kind": "word",
+  "sentence": "昔の俺はほんまに芋臭かった。",
+  "video_forms": [
+   "芋臭"
+  ],
+  "video_line": "中学生で何か言ったら、田舎で何かその芋臭い感じのアリアン。",
+  "video_word": "芋臭",
+  "video_clip": [
+   634.29,
+   636.13
+  ],
+  "video_cut": [
+   "田舎で何かその芋臭",
+   "感じの"
+  ],
+  "video_front": "田舎で何かその芋臭い感じの…",
+  "video_en": "That uncool, countryside kind of vibe...",
+  "front": "video",
+  "reading": "いもくさい",
+  "meaning": "unrefined, uncool",
+  "translation": "I was really uncool back then.",
+  "note": "",
+  "wm": [
+   "unrefined, uncool, country-bumpkin-ish (slang)",
+   "From 芋 (potato) + 臭い (smelling of)."
+  ],
+  "wb": [
+   "芋：potato",
+   "臭い：smelling of",
+   "Whole: smelling of potatoes."
+  ],
+  "we": [
+   "uncool",
+   "unrefined",
+   "country bumpkin"
+  ],
+  "sm": [
+   "They used to have no style.",
+   "Looking at old photos."
+  ],
+  "sb": [
+   "昔の俺は：old me",
+   "ほんまに芋臭かった。：was really uncool (Kansai ほんま)",
+   "Whole: I was really uncool back then."
+  ],
+  "se": [
+   "I was really uncool back then.",
+   "I used to be such a bumpkin.",
+   "Old me was so unstylish."
+  ]
+ },
+ {
+  "target": "逃がした魚は大きい",
+  "kind": "chunk",
+  "sentence": "逃がした魚は大きいって、ほんまやな。",
+  "t": 657,
+  "video_forms": [
+   "逃がした魚"
+  ],
+  "video_line": "自分が振って、逃がした魚の大きさに気付きましたよね。",
+  "video_word": "逃がした魚",
+  "video_clip": [
+   655.58,
+   659.25
+  ],
+  "video_cut": [
+   "自分が振って",
+   "気付きましたよね"
+  ],
+  "video_front": "自分が振って、逃がした魚の大きさに気付きましたよね。",
+  "video_en": "I dumped her, and then realised what I'd lost.",
+  "front": "video",
+  "reading": "にがしたさかなはおおきい",
+  "meaning": "the one that got away",
+  "translation": "It's true: the one that got away is always bigger.",
+  "note": "",
+  "wm": [
+   "the fish that got away is always the big one",
+   "A proverb: you value what you lost more once it's gone."
+  ],
+  "wb": [
+   "逃がした：let get away",
+   "魚は：the fish",
+   "大きい：is big",
+   "Whole: the fish you let go is big."
+  ],
+  "we": [
+   "the one that got away",
+   "you don't know what you've got till it's gone",
+   "regret"
+  ],
+  "sm": [
+   "They regret losing something good.",
+   "Looking back on an ex."
+  ],
+  "sb": [
+   "逃がした魚は大きいって、：the one that got away is big",
+   "ほんまやな。：is true (Kansai)",
+   "Whole: it's true: the one that got away is always bigger."
+  ],
+  "se": [
+   "It's true: the one that got away is always bigger.",
+   "It's true what they say about the one that got away.",
+   "You only realise what you had once it's gone."
+  ]
+ },
+ {
+  "target": "たどる",
+  "kind": "word",
+  "sentence": "記憶をたどると、いろいろ思い出す。",
+  "t": 671,
+  "video_forms": [
+   "たどれ",
+   "たど"
+  ],
+  "video_line": "でも、記憶をたどれば、いろんなことしたと思うけどな。",
+  "video_word": "たどれ",
+  "video_clip": [
+   671.94,
+   674.73
+  ],
+  "video_cut": [
+   "記憶をたど",
+   "思うけどな"
+  ],
+  "video_front": "でも、記憶をたどれば、いろんなことしたと思うけどな。",
+  "video_en": "But if I trace back my memories, I think we did lots of things.",
+  "front": "video",
+  "reading": "",
+  "meaning": "to trace, to follow",
+  "translation": "When I trace back my memories, all sorts of things come back.",
+  "note": "",
+  "wm": [
+   "to follow, to trace (a path or memory)",
+   "記憶をたどる = to search your memory."
+  ],
+  "wb": [
+   "たどる：verb for trace (辿る)"
+  ],
+  "we": [
+   "trace",
+   "follow",
+   "retrace"
+  ],
+  "sm": [
+   "Thinking back brings memories.",
+   "Reminiscing."
+  ],
+  "sb": [
+   "記憶をたどると、：when I trace my memories",
+   "いろいろ思い出す。：I remember lots",
+   "Whole: when I trace back my memories, all sorts of things come back."
+  ],
+  "se": [
+   "When I trace back my memories, all sorts of things come back.",
+   "Thinking back, lots of things come to mind.",
+   "If I dig through my memories, I remember plenty."
+  ]
+ },
+ {
+  "target": "青春",
+  "kind": "word",
+  "sentence": "あれが俺の青春やった。",
+  "t": 736,
+  "video_line": "…青春みたいな感じ?",
+  "video_word": "青春",
+  "video_clip": [
+   736.21,
+   737.56
+  ],
+  "video_cut": [
+   "青春みたいな",
+   "感じ"
+  ],
+  "video_front": "青春みたいな感じ？",
+  "video_en": "Like, youth, you know?",
+  "front": "video",
+  "reading": "せいしゅん",
+  "meaning": "youth, springtime of life",
+  "translation": "That was my youth.",
+  "note": "",
+  "wm": [
+   "youth, the springtime of life",
+   "School-days romance and friendship: 青春."
+  ],
+  "wb": [
+   "青：blue, young",
+   "春：spring",
+   "Whole: blue spring, youth."
+  ],
+  "we": [
+   "youth",
+   "teenage years",
+   "the good old days"
+  ],
+  "sm": [
+   "Those were their teenage days.",
+   "Remembering school."
+  ],
+  "sb": [
+   "あれが：that",
+   "俺の青春やった。：was my youth (Kansai)",
+   "Whole: that was my youth."
+  ],
+  "se": [
+   "That was my youth.",
+   "Those were my glory days.",
+   "That was what youth meant to me."
+  ]
+ },
+ {
+  "target": "歴代",
+  "kind": "word",
+  "sentence": "歴代の彼女の中で一番優しかった。",
+  "t": 808,
+  "video_line": "でも、言い出したら、歴代の男のたちにのレベルが高すぎ…",
+  "video_word": "歴代",
+  "video_clip": [
+   808.67,
+   811.45
+  ],
+  "video_cut": [
+   "歴代の男",
+   "高すぎ"
+  ],
+  "video_front": "歴代の男たちのレベルが高すぎ…",
+  "video_en": "The bar set by all my past boyfriends is too high...",
+  "front": "video",
+  "reading": "れきだい",
+  "meaning": "successive, all-time",
+  "translation": "She was the kindest of all my girlfriends.",
+  "note": "",
+  "wm": [
+   "successive, all the ... so far",
+   "歴代の彼女 = all your past girlfriends."
+  ],
+  "wb": [
+   "歴：history",
+   "代：generation",
+   "Whole: through the generations."
+  ],
+  "we": [
+   "all-time",
+   "past",
+   "successive"
+  ],
+  "sm": [
+   "Of everyone they've dated, she was kindest.",
+   "Comparing exes."
+  ],
+  "sb": [
+   "歴代の彼女の中で：of all my girlfriends",
+   "一番優しかった。：was the kindest",
+   "Whole: she was the kindest of all my girlfriends."
+  ],
+  "se": [
+   "She was the kindest of all my girlfriends.",
+   "She was the nicest girlfriend I've had.",
+   "Of all my exes, she was the kindest."
+  ]
+ },
+ {
+  "target": "妥協",
+  "kind": "word",
+  "sentence": "どこかで妥協も必要やで。",
+  "t": 820,
+  "video_line": "だから、やっぱ、どっかで妥協は必要なのやなと思うな。",
+  "video_word": "妥協",
+  "video_clip": [
+   820.41,
+   822.2
+  ],
+  "video_cut": [
+   "どっかで妥協",
+   "思うな"
+  ],
+  "video_front": "どっかで妥協は必要なんやなと思うな。",
+  "video_en": "I think you have to compromise somewhere.",
+  "front": "video",
+  "reading": "だきょう",
+  "meaning": "compromise",
+  "translation": "You need to compromise somewhere.",
+  "note": "やで = だよ (Kansai).",
+  "wm": [
+   "compromise",
+   "妥協する = to compromise, to settle."
+  ],
+  "wb": [
+   "妥：gentle, settle",
+   "協：cooperate",
+   "Whole: settling together."
+  ],
+  "we": [
+   "compromise",
+   "settle",
+   "meet halfway"
+  ],
+  "sm": [
+   "Nobody gets everything they want.",
+   "Advice on relationships."
+  ],
+  "sb": [
+   "どこかで：somewhere",
+   "妥協も必要やで。：compromise is needed too (Kansai)",
+   "Whole: you need to compromise somewhere."
+  ],
+  "se": [
+   "You need to compromise somewhere.",
+   "You've got to compromise at some point.",
+   "Some compromise is necessary."
+  ]
+ },
+ {
+  "target": "深掘り",
+  "kind": "word",
+  "sentence": "このテーマを深掘りしていこう。",
+  "t": 851,
+  "video_forms": [
+   "フカボ"
+  ],
+  "video_line": "質問に出して、フカボルしていって、それぱんと答えて頂けるっていう。",
+  "video_word": "フカボ",
+  "video_clip": [
+   851.19,
+   852.32
+  ],
+  "video_cut": [
+   "フカボル",
+   "いって"
+  ],
+  "video_front": "深掘りしていって…",
+  "video_en": "Digging deeper into it...",
+  "front": "video",
+  "reading": "ふかぼり",
+  "meaning": "digging deeper",
+  "translation": "Let's dig deeper into this topic.",
+  "note": "",
+  "wm": [
+   "digging deep, exploring in depth",
+   "深掘りする = to go deeper into a topic."
+  ],
+  "wb": [
+   "深：deep",
+   "掘り：digging",
+   "Whole: digging deep."
+  ],
+  "we": [
+   "dig deeper",
+   "explore in depth",
+   "deep dive"
+  ],
+  "sm": [
+   "They want to explore the topic more.",
+   "A YouTuber planning a video."
+  ],
+  "sb": [
+   "このテーマを：this topic",
+   "深掘りしていこう。：let's dig deeper",
+   "Whole: let's dig deeper into this topic."
+  ],
+  "se": [
+   "Let's dig deeper into this topic.",
+   "Let's do a deep dive on this.",
+   "Let's go deeper into this topic."
+  ]
+ },
+ {
+  "target": "切り抜き",
+  "kind": "word",
+  "sentence": "最近は切り抜き動画が流行ってる。",
+  "t": 843,
+  "video_forms": [
+   "きり抜き",
+   "切り抜き"
+  ],
+  "video_line": "また、きり抜きみたいな感じのな。",
+  "video_word": "きり抜き",
+  "video_clip": [
+   843.77,
+   845.13
+  ],
+  "video_cut": [
+   "きり抜きみたい",
+   "感じのな"
+  ],
+  "video_front": "切り抜きみたいな感じのな。",
+  "video_en": "Kind of like a clip channel.",
+  "front": "video",
+  "reading": "きりぬき",
+  "meaning": "clip (from a video)",
+  "translation": "Clip videos are popular lately.",
+  "note": "",
+  "wm": [
+   "a cutting; a clip from a longer video",
+   "切り抜きチャンネル = channels that post clips of a YouTuber."
+  ],
+  "wb": [
+   "切り：cutting",
+   "抜き：pulling out",
+   "Whole: a cut-out."
+  ],
+  "we": [
+   "clip",
+   "highlight",
+   "cutting"
+  ],
+  "sm": [
+   "Short highlight videos are trendy.",
+   "Talking about YouTube."
+  ],
+  "sb": [
+   "最近は：lately",
+   "切り抜き動画が：clip videos",
+   "流行ってる。：are popular",
+   "Whole: clip videos are popular lately."
+  ],
+  "se": [
+   "Clip videos are popular lately.",
+   "Clip channels are big right now.",
+   "Highlight clips are trending lately."
+  ]
+ },
+ {
+  "target": "面と向かって",
+  "kind": "chunk",
+  "sentence": "面と向かって告白した。",
+  "t": 378,
+  "video_forms": [
+   "面と向かって"
+  ],
+  "video_line": "その、面と向かって、告白しちゃうりする。",
+  "video_word": "面と向かって",
+  "video_clip": [
+   378.97,
+   382.23
+  ],
+  "video_cut": [
+   "面と向かって",
+   "告白しちゃう"
+  ],
+  "video_front": "面と向かって告白したりする…",
+  "video_en": "Confessing face to face...",
+  "front": "video",
+  "reading": "めんとむかって",
+  "meaning": "face to face",
+  "translation": "I confessed face to face.",
+  "note": "",
+  "wm": [
+   "face to face, to someone's face",
+   "面と向かって言う = to say it to someone's face."
+  ],
+  "wb": [
+   "面：face",
+   "と：with",
+   "向かって：facing",
+   "Whole: facing face to face."
+  ],
+  "we": [
+   "face to face",
+   "to their face",
+   "in person"
+  ],
+  "sm": [
+   "They told someone their feelings directly.",
+   "A love story."
+  ],
+  "sb": [
+   "面と向かって：face to face",
+   "告白した。：confessed",
+   "Whole: I confessed face to face."
+  ],
+  "se": [
+   "I confessed face to face.",
+   "I told her to her face.",
+   "I confessed in person."
+  ]
+ },
+ {
+  "target": "年を重ねる",
+  "kind": "chunk",
+  "sentence": "年を重ねるほど理想が高くなる。",
+  "t": 767,
+  "video_forms": [
+   "年を重ね"
+  ],
+  "video_line": "…男って、女もそうやけど、年を重ねれば重ねれば、この理想が…",
+  "video_word": "年を重ね",
+  "video_clip": [
+   767.88,
+   772.49
+  ],
+  "reading": "としをかさねる",
+  "meaning": "to get older",
+  "translation": "The older you get, the higher your standards get.",
+  "note": "",
+  "wm": [
+   "to grow older, to add years",
+   "A gentle way to say get older. 〜ほど = the more ..."
+  ],
+  "wb": [
+   "年を：years",
+   "重ねる：to pile up",
+   "Whole: to pile up years."
+  ],
+  "we": [
+   "get older",
+   "age",
+   "grow older"
+  ],
+  "sm": [
+   "Getting older makes people pickier.",
+   "Talking about dating."
+  ],
+  "sb": [
+   "年を重ねるほど：the older you get",
+   "理想が高くなる。：your standards get higher",
+   "Whole: the older you get, the higher your standards get."
+  ],
+  "se": [
+   "The older you get, the higher your standards get.",
+   "The older you are, the pickier you get.",
+   "With age, your standards rise."
+  ]
+ }
+]

@@ -145,7 +145,7 @@ def token_readings(sent):
         if (t.surface not in READ_OVERRIDE and kana and f.kanaBase and UNVOICE.get(hira(kana[:1])) == hira(f.kanaBase[:1])
                 and (ti == 0 or toks[ti - 1].feature.pos1 in ("助詞", "補助記号", "記号", "連体詞", "形容詞"))):  # この箱 is はこ, not ばこ
             kana = hira(f.kanaBase[:1]) + hira(kana[1:])
-        if t.surface == "中" and prev in ("今日", "一日", "世界"): kana = "じゅう"
+        if t.surface == "中" and (prev in ("今日", "一日", "世界", "一年") or (prev in ("日", "年") and ti >= 2 and toks[ti - 2].surface in ("一", "1", "１"))): kana = "じゅう"  # 一日中, 一年中
         if t.surface == "一" and ti + 1 < len(toks) and toks[ti + 1].surface in ("回", "個", "階"): kana = "いっ"
         if t.surface == "方" and f.pos1 == "名詞": kana = "ほう"
         if t.surface == "人" and prev in ("日本", "外国", "中国", "韓国", "アメリカ", "イギリス", "フランス", "ドイツ", "イタリア", "スペイン", "ロシア"): kana = "じん"  # 日本人
