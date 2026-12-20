@@ -1,0 +1,118 @@
+[
+ {
+  "target": "自慢じゃないけど",
+  "kind": "chunk",
+  "sentence": "自慢じゃないけど、ヒカルの動画はかなり見てます。",
+  "reading": "じまんじゃないけど",
+  "meaning": "not to brag, but",
+  "translation": "Not to brag, but I've watched a lot of Hikaru's videos.",
+  "note": "For your trip: practise saying this until it comes out without thinking.",
+  "wm": [
+   "not to brag, but; I don't mean to show off, but",
+   "Said before something you're a bit proud of. Often playful. 自慢 = bragging."
+  ],
+  "wb": [
+   "自慢：bragging",
+   "じゃない：isn't",
+   "けど：but",
+   "Whole: it isn't bragging, but."
+  ],
+  "we": [
+   "not to brag",
+   "not to show off",
+   "I'm not bragging, but"
+  ],
+  "sm": [
+   "They're a little proud of how much Hikaru they've watched.",
+   "Chatting about how you learn Japanese."
+  ],
+  "sb": [
+   "自慢じゃないけど、：not to brag, but",
+   "ヒカルの動画は：Hikaru's videos",
+   "かなり見てます。：I've watched a lot",
+   "Whole: not to brag, but I've watched a lot of Hikaru's videos."
+  ],
+  "se": [
+   "Not to brag, but I've watched a lot of Hikaru's videos.",
+   "I don't mean to show off, but I've seen loads of Hikaru's videos.",
+   "Not bragging, but I watch a lot of Hikaru."
+  ]
+ },
+ {
+  "target": "なんだかんだ",
+  "kind": "chunk",
+  "sentence": "なんだかんだ、日本語の勉強は楽しいです。",
+  "reading": "",
+  "meaning": "all things considered",
+  "translation": "All things considered, studying Japanese is fun.",
+  "note": "For your trip: practise saying this until it comes out without thinking.",
+  "wm": [
+   "one way or another, all things considered, after all",
+   "Admits there are ups and downs, but the overall verdict is positive."
+  ],
+  "wb": [
+   "なんだ：what",
+   "かんだ：and this and that",
+   "Whole: what with this and that."
+  ],
+  "we": [
+   "all things considered",
+   "after all",
+   "one way or another"
+  ],
+  "sm": [
+   "Despite the hard parts, learning Japanese is enjoyable.",
+   "Telling someone why you study Japanese."
+  ],
+  "sb": [
+   "なんだかんだ、：all things considered",
+   "日本語の勉強は：studying Japanese",
+   "楽しいです。：is fun",
+   "Whole: all things considered, studying Japanese is fun."
+  ],
+  "se": [
+   "All things considered, studying Japanese is fun.",
+   "When all's said and done, I enjoy learning Japanese.",
+   "Japanese is fun to study, despite everything."
+  ]
+ },
+ {
+  "target": "ある程度",
+  "kind": "chunk",
+  "sentence": "ある程度は分かるんですけど、早いと難しいです。",
+  "reading": "あるていど",
+  "meaning": "to some extent",
+  "translation": "I understand to some extent, but it's hard when it's fast.",
+  "note": "For your trip: practise saying this until it comes out without thinking.",
+  "wm": [
+   "to some extent, to a certain degree",
+   "A useful hedge when people ask if you understand Japanese."
+  ],
+  "wb": [
+   "ある：a certain",
+   "程度：degree",
+   "Whole: a certain degree."
+  ],
+  "we": [
+   "to some extent",
+   "somewhat",
+   "up to a point"
+  ],
+  "sm": [
+   "They follow slow Japanese but struggle with fast speech.",
+   "Answering 日本語分かるんですか？"
+  ],
+  "sb": [
+   "ある程度は：to some extent",
+   "分かるんですけど、：I understand, but",
+   "早いと：when it's fast",
+   "難しいです。：it's hard",
+   "Whole: I understand to some extent, but it's hard when it's fast."
+  ],
+  "se": [
+   "I understand to some extent, but it's hard when it's fast.",
+   "I get it up to a point, but fast speech is tough.",
+   "I can follow some of it, but not when it's fast."
+  ]
+ }
+]
