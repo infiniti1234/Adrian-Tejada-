@@ -80,7 +80,7 @@ def main():
                     LineEnglish=html.escape(c.get("video_en", "")) if vfront else "", Example=example)
         fields = [vals[f] for f in FIELDS]
         tags = ["jil", "jil-deck-maker", name.replace(" ", "_")] + (["chunk"] if kind == "chunk" else [])
-        deck.add_note(genanki.Note(model=model(cfg.get("card_theme", "dark")), fields=fields, tags=tags, guid=genanki.guid_for("jil-dm", c["target"], c["sentence"])))
+        deck.add_note(genanki.Note(model=model(cfg.get("card_theme", "dark")), fields=fields, tags=tags, guid=genanki.guid_for("jil-dm", c.get("guid_target", c["target"]), c["sentence"])))
         # the deck's words become "known" for every future deck
         if kind == "chunk": known["chunks"].setdefault(c["target"], name)
         for l in tl | jp.lemmas_in(c["sentence"]): known["lemmas"].setdefault(l, name)

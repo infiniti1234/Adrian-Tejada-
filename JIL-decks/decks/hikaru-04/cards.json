@@ -1273,8 +1273,8 @@
   ]
  },
  {
-  "target": "伺う",
-  "kind": "word",
+  "target": "タイミングを伺う",
+  "kind": "chunk",
   "sentence": "話すタイミングを伺ってた。",
   "t": 389,
   "video_forms": [
@@ -1293,23 +1293,24 @@
   "video_front": "そのタイミングを伺って…",
   "video_en": "Waiting for the right moment...",
   "front": "video",
-  "reading": "うかがう",
-  "meaning": "to wait for (a chance); to visit, ask (humble)",
+  "reading": "タイミングをうかがう",
+  "meaning": "to wait for the right moment",
   "translation": "I was waiting for the right time to talk.",
-  "note": "",
+  "note": "伺う is also humble keigo for 聞く and 訪ねる (お名前を伺ってもよろしいですか？). That's a different use, so leave it for now.",
   "wm": [
-   "to watch for (a chance); humble: to visit, to ask",
-   "タイミングを伺う = to wait for the right moment."
+   "to wait for the right moment; to watch for your chance",
+   "You watch the situation and wait until it's a good time to act. Same pattern: 様子を伺う (see how things are going), 顔色を伺う (read someone's mood)."
   ],
   "wb": [
-   "伺：visit, inquire",
-   "う：part of the word (okurigana)",
-   "Whole: to look out for."
+   "タイミング：timing, moment",
+   "を：object marker",
+   "伺う：to watch for",
+   "Whole: to watch for the timing."
   ],
   "we": [
-   "wait for",
-   "watch for",
-   "look for"
+   "wait for the right moment",
+   "bide your time",
+   "watch for your chance"
   ],
   "sm": [
    "They were looking for a good moment to speak.",
@@ -1324,7 +1325,8 @@
    "I was waiting for the right time to talk.",
    "I was waiting for my chance to say it.",
    "I was looking for the right moment."
-  ]
+  ],
+  "guid_target": "伺う"
  },
  {
   "target": "狭める",
