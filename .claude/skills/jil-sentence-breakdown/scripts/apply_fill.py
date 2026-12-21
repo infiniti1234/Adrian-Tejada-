@@ -7,6 +7,7 @@
 #   t = English; c = chunks [text, meaning]; w = every word piece in order: [text, gloss, base?, reading?, "name"?]
 #   base defaults to the text; reading is filled in automatically for kanji pieces unless you give one; add "name"
 #   as a 5th item for names. Leave "w" out to keep the pre-split pieces (then every word piece needs "g" below).
+#   "x": corrected line text, when the subtitles misheard it (give "w" to match it).
 #   "g": {"piece text": "gloss"} fills glosses on the pre-split pieces without re-listing them.
 # Usage: python scripts/apply_fill.py <name> <NN>     (applies todo/fill_NN.json to todo/lines_NN.json and checks it)
 import json, os, re, sys
@@ -27,6 +28,7 @@ def main():
         if not f:
             if not l.get("translation"): problems.append(f"line {l['id']}: not in the fill file yet")
             continue
+        if "x" in f: l["text"] = f["x"]  # corrected line text (fixes a subtitle mishearing)
         if "t" in f: l["translation"] = f["t"]
         if "c" in f: l["chunks"] = [{"text": c[0], "meaning": c[1] if len(c) > 1 else ""} for c in f["c"]]
         if "w" in f:

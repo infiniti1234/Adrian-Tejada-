@@ -25,6 +25,7 @@ def main():
     has_letters = lambda s: re.search(r"[぀-ヿ㐀-鿿A-Za-z]", s)
     for l in data["lines"]:
         x = filled.get(l["id"], {})
+        if x.get("text"): l["text"] = x["text"]  # a fill can correct a misheard subtitle line
         segs = x.get("words") or []
         if not x.get("translation"): problems.append(f"line {l['id']}: no English")
         if re.sub(r"\s", "", "".join(w["text"] for w in segs)) != re.sub(r"\s", "", l["text"]):

@@ -1,0 +1,3836 @@
+[
+ {
+  "id": 41,
+  "start": "2:12",
+  "text": "その子ですね、本当に最初付き合ったの。",
+  "translation": "That's her. The first girl I really went out with.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "子",
+    "base": "子",
+    "reading": "こ",
+    "gloss": "girl"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "本当に",
+    "base": "本当に",
+    "reading": "ほんとうに",
+    "gloss": "really"
+   },
+   {
+    "text": "最初",
+    "base": "最初",
+    "reading": "さいしょ",
+    "gloss": "first"
+   },
+   {
+    "text": "付き合っ",
+    "base": "付き合う",
+    "reading": "つきあっ",
+    "gloss": "to date"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "the one"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "start": "2:14",
+  "text": "それが、よく言われる神社で初体験したっていう子なんですよね。",
+  "translation": "She's the girl from the shrine story people always bring up, where I had my first time.",
+  "chunks": [
+   {
+    "text": "よく言われる",
+    "meaning": "often talked about"
+   },
+   {
+    "text": "っていう",
+    "meaning": "the one where…"
+   }
+  ],
+  "words": [
+   {
+    "text": "それ",
+    "base": "それ",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "よく",
+    "base": "よく",
+    "reading": "",
+    "gloss": "often"
+   },
+   {
+    "text": "言わ",
+    "base": "言う",
+    "reading": "いわ",
+    "gloss": "to say"
+   },
+   {
+    "text": "れる",
+    "base": "れる",
+    "reading": "",
+    "gloss": "(passive: is said)"
+   },
+   {
+    "text": "神社",
+    "base": "神社",
+    "reading": "じんじゃ",
+    "gloss": "shrine"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "at"
+   },
+   {
+    "text": "初体験し",
+    "base": "初体験する",
+    "reading": "はつたいけんし",
+    "gloss": "to have your first time"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "っていう",
+    "base": "っていう",
+    "reading": "",
+    "gloss": "the one where"
+   },
+   {
+    "text": "子",
+    "base": "子",
+    "reading": "こ",
+    "gloss": "girl"
+   },
+   {
+    "text": "な",
+    "base": "な",
+    "reading": "",
+    "gloss": "is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よね",
+    "base": "よね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "start": "2:21",
+  "text": "はいはい。",
+  "translation": "Right, right.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "はい",
+    "base": "はい",
+    "reading": "",
+    "gloss": "yes"
+   },
+   {
+    "text": "はい",
+    "base": "はい",
+    "reading": "",
+    "gloss": "yes"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "start": "2:22",
+  "text": "まあ当時のことね、俺も完璧に覚えてないんで、あれなんですけど。",
+  "translation": "Well, I don't remember everything from back then perfectly either, so it's a bit, you know.",
+  "chunks": [
+   {
+    "text": "あれなんですけど",
+    "meaning": "it's a bit, you know (softener)"
+   }
+  ],
+  "words": [
+   {
+    "text": "まあ",
+    "base": "まあ",
+    "reading": "",
+    "gloss": "well"
+   },
+   {
+    "text": "当時",
+    "base": "当時",
+    "reading": "とうじ",
+    "gloss": "back then"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "of"
+   },
+   {
+    "text": "こと",
+    "base": "こと",
+    "reading": "",
+    "gloss": "things"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "俺",
+    "base": "俺",
+    "reading": "おれ",
+    "gloss": "I"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "either"
+   },
+   {
+    "text": "完璧",
+    "base": "完璧",
+    "reading": "かんぺき",
+    "gloss": "perfect"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "-ly"
+   },
+   {
+    "text": "覚え",
+    "base": "覚える",
+    "reading": "おぼえ",
+    "gloss": "to remember"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "ない",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "あれ",
+    "base": "あれ",
+    "reading": "",
+    "gloss": "that (vague: awkward)"
+   },
+   {
+    "text": "な",
+    "base": "な",
+    "reading": "",
+    "gloss": "is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "start": "2:27",
+  "text": "でもなんか田舎の学校って、彼氏彼女を作ることがちょっと恥ずかしいことみたいな。",
+  "translation": "But at countryside schools, having a boyfriend or girlfriend was kind of embarrassing.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "でも",
+    "base": "でも",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "なんか",
+    "base": "なんか",
+    "reading": "",
+    "gloss": "kind of"
+   },
+   {
+    "text": "田舎",
+    "base": "田舎",
+    "reading": "いなか",
+    "gloss": "countryside"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "学校",
+    "base": "学校",
+    "reading": "がっこう",
+    "gloss": "school"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "as for"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "彼氏",
+    "base": "彼氏",
+    "reading": "かれし",
+    "gloss": "boyfriend"
+   },
+   {
+    "text": "彼女",
+    "base": "彼女",
+    "reading": "かのじょ",
+    "gloss": "girlfriend"
+   },
+   {
+    "text": "を",
+    "base": "を",
+    "reading": "",
+    "gloss": "object marker"
+   },
+   {
+    "text": "作る",
+    "base": "作る",
+    "reading": "つくる",
+    "gloss": "to get (a partner)"
+   },
+   {
+    "text": "こと",
+    "base": "こと",
+    "reading": "",
+    "gloss": "(doing) …"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "ちょっと",
+    "base": "ちょっと",
+    "reading": "",
+    "gloss": "a bit"
+   },
+   {
+    "text": "恥ずかしい",
+    "base": "恥ずかしい",
+    "reading": "はずかしい",
+    "gloss": "embarrassing"
+   },
+   {
+    "text": "こと",
+    "base": "こと",
+    "reading": "",
+    "gloss": "thing"
+   },
+   {
+    "text": "みたいな",
+    "base": "みたいな",
+    "reading": "",
+    "gloss": "like"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "start": "2:32",
+  "text": "まあありますね、それは。",
+  "translation": "Tencho: Yeah, that's a thing.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "まあ",
+    "base": "まあ",
+    "reading": "",
+    "gloss": "well"
+   },
+   {
+    "text": "あり",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "ます",
+    "base": "ます",
+    "reading": "",
+    "gloss": "polite verb ending"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "yeah"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "それ",
+    "base": "それ",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "start": "2:33",
+  "text": "あるんですよ、やっぱその、ちょっと茶化されるというか。",
+  "translation": "It really is. You'd get teased a bit, sort of.",
+  "chunks": [
+   {
+    "text": "というか",
+    "meaning": "or, sort of"
+   }
+  ],
+  "words": [
+   {
+    "text": "ある",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よ",
+    "base": "よ",
+    "reading": "",
+    "gloss": "you see"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "やっぱ",
+    "base": "やっぱ",
+    "reading": "",
+    "gloss": "as you'd expect"
+   },
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "um"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "ちょっと",
+    "base": "ちょっと",
+    "reading": "",
+    "gloss": "a bit"
+   },
+   {
+    "text": "茶化さ",
+    "base": "茶化す",
+    "reading": "ちゃかさ",
+    "gloss": "to tease, make fun of"
+   },
+   {
+    "text": "れる",
+    "base": "れる",
+    "reading": "",
+    "gloss": "(passive: get teased)"
+   },
+   {
+    "text": "というか",
+    "base": "というか",
+    "reading": "",
+    "gloss": "or rather"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "start": "2:36",
+  "text": "堂々と彼氏彼女を作ってやってる人ってあんまいなかったですよね。",
+  "translation": "There weren't many people who'd openly have a boyfriend or girlfriend.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "堂々と",
+    "base": "堂々と",
+    "reading": "どうどうと",
+    "gloss": "openly, boldly"
+   },
+   {
+    "text": "彼氏",
+    "base": "彼氏",
+    "reading": "かれし",
+    "gloss": "boyfriend"
+   },
+   {
+    "text": "彼女",
+    "base": "彼女",
+    "reading": "かのじょ",
+    "gloss": "girlfriend"
+   },
+   {
+    "text": "を",
+    "base": "を",
+    "reading": "",
+    "gloss": "object marker"
+   },
+   {
+    "text": "作っ",
+    "base": "作る",
+    "reading": "つくっ",
+    "gloss": "to get (a partner)"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "やってる",
+    "base": "やる",
+    "reading": "",
+    "gloss": "be going about it"
+   },
+   {
+    "text": "人",
+    "base": "人",
+    "reading": "ひと",
+    "gloss": "people"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "as for"
+   },
+   {
+    "text": "あんま",
+    "base": "あんま",
+    "reading": "",
+    "gloss": "not many (casual あまり)"
+   },
+   {
+    "text": "い",
+    "base": "いる",
+    "reading": "",
+    "gloss": "to be (exist)"
+   },
+   {
+    "text": "なかっ",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よね",
+    "base": "よね",
+    "reading": "",
+    "gloss": "right?"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "start": "2:41",
+  "text": "田舎の俺らの時代って。",
+  "translation": "In the countryside, back in our day.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "田舎",
+    "base": "田舎",
+    "reading": "いなか",
+    "gloss": "countryside"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "俺ら",
+    "base": "俺ら",
+    "reading": "おれら",
+    "gloss": "us"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "時代",
+    "base": "時代",
+    "reading": "じだい",
+    "gloss": "era, day"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "as for"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "start": "2:42",
+  "text": "はいはいはい。",
+  "translation": "Right, right, right.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "はい",
+    "base": "はい",
+    "reading": "",
+    "gloss": "yes"
+   },
+   {
+    "text": "はい",
+    "base": "はい",
+    "reading": "",
+    "gloss": "yes"
+   },
+   {
+    "text": "はい",
+    "base": "はい",
+    "reading": "",
+    "gloss": "yes"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "start": "2:43",
+  "text": "だから、都会とかだったらそうでもないかもしれないですけど、田舎ってそういうもんなんですよ。",
+  "translation": "So in the city it might not be like that, but that's just how the countryside is.",
+  "chunks": [
+   {
+    "text": "そうでもない",
+    "meaning": "not really so"
+   },
+   {
+    "text": "かもしれない",
+    "meaning": "might"
+   },
+   {
+    "text": "そういうもん",
+    "meaning": "that's just how it is"
+   }
+  ],
+  "words": [
+   {
+    "text": "だから",
+    "base": "だから",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "都会",
+    "base": "都会",
+    "reading": "とかい",
+    "gloss": "the city"
+   },
+   {
+    "text": "とか",
+    "base": "とか",
+    "reading": "",
+    "gloss": "or so"
+   },
+   {
+    "text": "だっ",
+    "base": "だ",
+    "reading": "",
+    "gloss": "is"
+   },
+   {
+    "text": "たら",
+    "base": "たら",
+    "reading": "",
+    "gloss": "if"
+   },
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "でも",
+    "base": "でも",
+    "reading": "",
+    "gloss": "even"
+   },
+   {
+    "text": "ない",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not"
+   },
+   {
+    "text": "かもしれない",
+    "base": "かもしれない",
+    "reading": "",
+    "gloss": "might"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "田舎",
+    "base": "田舎",
+    "reading": "いなか",
+    "gloss": "countryside"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "as for"
+   },
+   {
+    "text": "そういう",
+    "base": "そういう",
+    "reading": "",
+    "gloss": "that kind of"
+   },
+   {
+    "text": "もん",
+    "base": "もん",
+    "reading": "",
+    "gloss": "thing (casual もの)"
+   },
+   {
+    "text": "な",
+    "base": "な",
+    "reading": "",
+    "gloss": "is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よ",
+    "base": "よ",
+    "reading": "",
+    "gloss": "you see"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "start": "2:48",
+  "text": "で、俺らの時もそういうのがあって、でもその中でもやっぱり先陣を切って、",
+  "translation": "And it was like that in our time too, but even so, leading the way…",
+  "chunks": [
+   {
+    "text": "その中でも",
+    "meaning": "even among that"
+   },
+   {
+    "text": "先陣を切って",
+    "meaning": "leading the charge"
+   }
+  ],
+  "words": [
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "俺ら",
+    "base": "俺ら",
+    "reading": "おれら",
+    "gloss": "us"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "時",
+    "base": "時",
+    "reading": "じ",
+    "gloss": "time"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "too"
+   },
+   {
+    "text": "そういう",
+    "base": "そういう",
+    "reading": "",
+    "gloss": "that kind of"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "thing"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "あっ",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there was"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "でも",
+    "base": "でも",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "中",
+    "base": "中",
+    "reading": "なか",
+    "gloss": "among"
+   },
+   {
+    "text": "でも",
+    "base": "でも",
+    "reading": "",
+    "gloss": "even"
+   },
+   {
+    "text": "やっぱり",
+    "base": "やっぱり",
+    "reading": "",
+    "gloss": "as you'd expect"
+   },
+   {
+    "text": "先陣",
+    "base": "先陣",
+    "reading": "せんじん",
+    "gloss": "the vanguard"
+   },
+   {
+    "text": "を",
+    "base": "を",
+    "reading": "",
+    "gloss": "object marker"
+   },
+   {
+    "text": "切っ",
+    "base": "切る",
+    "reading": "きっ",
+    "gloss": "to cut (lead the charge)"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "start": "2:54",
+  "text": "まあ多分僕は付き合った方だと思いますね。",
+  "translation": "…I think I was probably one of the ones who dated.",
+  "chunks": [
+   {
+    "text": "方だと思います",
+    "meaning": "I'd say I was on the … side"
+   }
+  ],
+  "words": [
+   {
+    "text": "まあ",
+    "base": "まあ",
+    "reading": "",
+    "gloss": "well"
+   },
+   {
+    "text": "多分",
+    "base": "多分",
+    "reading": "たぶん",
+    "gloss": "probably"
+   },
+   {
+    "text": "僕",
+    "base": "僕",
+    "reading": "ぼく",
+    "gloss": "I"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "付き合っ",
+    "base": "付き合う",
+    "reading": "つきあっ",
+    "gloss": "to date"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "方",
+    "base": "方",
+    "reading": "ほう",
+    "gloss": "side, category"
+   },
+   {
+    "text": "だ",
+    "base": "だ",
+    "reading": "",
+    "gloss": "is"
+   },
+   {
+    "text": "と",
+    "base": "と",
+    "reading": "",
+    "gloss": "(quoting)"
+   },
+   {
+    "text": "思い",
+    "base": "思う",
+    "reading": "おもい",
+    "gloss": "to think"
+   },
+   {
+    "text": "ます",
+    "base": "ます",
+    "reading": "",
+    "gloss": "polite verb ending"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "start": "2:58",
+  "text": "そう、携帯持ってたんですよ、僕。中学生で。",
+  "translation": "Yeah, I had a phone. In middle school.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "yeah"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "携帯",
+    "base": "携帯",
+    "reading": "けいたい",
+    "gloss": "mobile phone"
+   },
+   {
+    "text": "持っ",
+    "base": "持つ",
+    "reading": "もっ",
+    "gloss": "to have"
+   },
+   {
+    "text": "てた",
+    "base": "てる",
+    "reading": "",
+    "gloss": "was (…ing)"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よ",
+    "base": "よ",
+    "reading": "",
+    "gloss": "you see"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "僕",
+    "base": "僕",
+    "reading": "ぼく",
+    "gloss": "I"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "中学生",
+    "base": "中学生",
+    "reading": "ちゅうがくせい",
+    "gloss": "middle schooler"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "as, while"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "start": "3:00",
+  "text": "で、その俺らの地元で、中学生で携帯持ってるやつ、",
+  "translation": "And where we're from, middle schoolers with phones…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "um"
+   },
+   {
+    "text": "俺ら",
+    "base": "俺ら",
+    "reading": "おれら",
+    "gloss": "us"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "地元",
+    "base": "地元",
+    "reading": "じもと",
+    "gloss": "hometown"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "in"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "中学生",
+    "base": "中学生",
+    "reading": "ちゅうがくせい",
+    "gloss": "middle schoolers"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "as"
+   },
+   {
+    "text": "携帯",
+    "base": "携帯",
+    "reading": "けいたい",
+    "gloss": "phone"
+   },
+   {
+    "text": "持っ",
+    "base": "持つ",
+    "reading": "もっ",
+    "gloss": "to have"
+   },
+   {
+    "text": "てる",
+    "base": "てる",
+    "reading": "",
+    "gloss": "is (…ing)"
+   },
+   {
+    "text": "やつ",
+    "base": "やつ",
+    "reading": "",
+    "gloss": "guys, people (casual)"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "start": "3:02",
+  "text": "ほんといなくて、マジでいなかったんですよ。",
+  "translation": "…there really weren't any. Seriously, none.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "ほんと",
+    "base": "ほんと",
+    "reading": "",
+    "gloss": "really"
+   },
+   {
+    "text": "い",
+    "base": "いる",
+    "reading": "",
+    "gloss": "to be (exist)"
+   },
+   {
+    "text": "なく",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "マジで",
+    "base": "マジで",
+    "reading": "",
+    "gloss": "seriously"
+   },
+   {
+    "text": "い",
+    "base": "いる",
+    "reading": "",
+    "gloss": "to be (exist)"
+   },
+   {
+    "text": "なかっ",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よ",
+    "base": "よ",
+    "reading": "",
+    "gloss": "you see"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "start": "3:05",
+  "text": "でもたまたま持ってて、まえっさんが持ったタイミングで僕持ったんですよね。",
+  "translation": "But I happened to have one. I got mine when Maesan got his.",
+  "chunks": [
+   {
+    "text": "タイミングで",
+    "meaning": "at the point when"
+   }
+  ],
+  "words": [
+   {
+    "text": "でも",
+    "base": "でも",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "たまたま",
+    "base": "たまたま",
+    "reading": "",
+    "gloss": "by chance"
+   },
+   {
+    "text": "持っ",
+    "base": "持つ",
+    "reading": "もっ",
+    "gloss": "to have"
+   },
+   {
+    "text": "てて",
+    "base": "てる",
+    "reading": "",
+    "gloss": "was (…ing) and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "まえっさん",
+    "base": "まえっさん",
+    "reading": "",
+    "gloss": "name: Hikaru's friend",
+    "name": true
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "持っ",
+    "base": "持つ",
+    "reading": "もっ",
+    "gloss": "to get, have"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "タイミング",
+    "base": "タイミング",
+    "reading": "",
+    "gloss": "timing"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "at"
+   },
+   {
+    "text": "僕",
+    "base": "僕",
+    "reading": "ぼく",
+    "gloss": "I"
+   },
+   {
+    "text": "持っ",
+    "base": "持つ",
+    "reading": "もっ",
+    "gloss": "to get, have"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よね",
+    "base": "よね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "start": "3:08",
+  "text": "そうっすね。",
+  "translation": "Yeah, that's right.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "っす",
+    "base": "っす",
+    "reading": "",
+    "gloss": "is (casual です)"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "yeah"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "start": "3:09",
+  "text": "まえっさんが高校行くタイミングで持つから、いや俺もよこせみたいな感じで親を論破して、何とか持つこと成功したけど、",
+  "translation": "Maesan got one when he started high school, so I was like \"give me one too!\", argued my parents down, and somehow managed to get one, but…",
+  "chunks": [
+   {
+    "text": "みたいな感じで",
+    "meaning": "kind of like…"
+   },
+   {
+    "text": "何とか",
+    "meaning": "somehow"
+   }
+  ],
+  "words": [
+   {
+    "text": "まえっさん",
+    "base": "まえっさん",
+    "reading": "",
+    "gloss": "name",
+    "name": true
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "高校",
+    "base": "高校",
+    "reading": "こうこう",
+    "gloss": "high school"
+   },
+   {
+    "text": "行く",
+    "base": "行く",
+    "reading": "いく",
+    "gloss": "to go"
+   },
+   {
+    "text": "タイミング",
+    "base": "タイミング",
+    "reading": "",
+    "gloss": "timing"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "at"
+   },
+   {
+    "text": "持つ",
+    "base": "持つ",
+    "reading": "もつ",
+    "gloss": "to get, have"
+   },
+   {
+    "text": "から",
+    "base": "から",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "いや",
+    "base": "いや",
+    "reading": "",
+    "gloss": "no way"
+   },
+   {
+    "text": "俺",
+    "base": "俺",
+    "reading": "おれ",
+    "gloss": "me"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "too"
+   },
+   {
+    "text": "よこせ",
+    "base": "よこす",
+    "reading": "",
+    "gloss": "give it here (rough command)"
+   },
+   {
+    "text": "みたいな",
+    "base": "みたいな",
+    "reading": "",
+    "gloss": "like"
+   },
+   {
+    "text": "感じ",
+    "base": "感じ",
+    "reading": "かんじ",
+    "gloss": "kind of"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "as"
+   },
+   {
+    "text": "親",
+    "base": "親",
+    "reading": "おや",
+    "gloss": "parents"
+   },
+   {
+    "text": "を",
+    "base": "を",
+    "reading": "",
+    "gloss": "object marker"
+   },
+   {
+    "text": "論破し",
+    "base": "論破する",
+    "reading": "ろんぱし",
+    "gloss": "to win an argument against"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "何とか",
+    "base": "何とか",
+    "reading": "なんとか",
+    "gloss": "somehow"
+   },
+   {
+    "text": "持つ",
+    "base": "持つ",
+    "reading": "もつ",
+    "gloss": "to have"
+   },
+   {
+    "text": "こと",
+    "base": "こと",
+    "reading": "",
+    "gloss": "(doing) …"
+   },
+   {
+    "text": "成功し",
+    "base": "成功する",
+    "reading": "せいこうし",
+    "gloss": "to succeed"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "start": "3:16",
+  "text": "でも俺の同級生みんな持ってないんで携帯。",
+  "translation": "…none of my classmates had phones.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "でも",
+    "base": "でも",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "俺",
+    "base": "俺",
+    "reading": "おれ",
+    "gloss": "my"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "同級生",
+    "base": "同級生",
+    "reading": "どうきゅうせい",
+    "gloss": "classmates"
+   },
+   {
+    "text": "みんな",
+    "base": "みんな",
+    "reading": "",
+    "gloss": "all"
+   },
+   {
+    "text": "持っ",
+    "base": "持つ",
+    "reading": "もっ",
+    "gloss": "to have"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "ない",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "携帯",
+    "base": "携帯",
+    "reading": "けいたい",
+    "gloss": "phones"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "start": "3:19",
+  "text": "もう誰も持ってないから、何にも使えなかったんですけど、唯一その女の子持ってたんですよ。",
+  "translation": "Nobody had one, so I couldn't use it for anything, except that one girl had one.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "もう",
+    "base": "もう",
+    "reading": "",
+    "gloss": "just"
+   },
+   {
+    "text": "誰も",
+    "base": "誰も",
+    "reading": "だれも",
+    "gloss": "nobody"
+   },
+   {
+    "text": "持っ",
+    "base": "持つ",
+    "reading": "もっ",
+    "gloss": "to have"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "ない",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not"
+   },
+   {
+    "text": "から",
+    "base": "から",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "何にも",
+    "base": "何にも",
+    "reading": "なんにも",
+    "gloss": "for nothing"
+   },
+   {
+    "text": "使え",
+    "base": "使える",
+    "reading": "つかえ",
+    "gloss": "can use"
+   },
+   {
+    "text": "なかっ",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "唯一",
+    "base": "唯一",
+    "reading": "ゆいいつ",
+    "gloss": "the only one"
+   },
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "女の子",
+    "base": "女の子",
+    "reading": "おんなのこ",
+    "gloss": "girl"
+   },
+   {
+    "text": "持っ",
+    "base": "持つ",
+    "reading": "もっ",
+    "gloss": "to have"
+   },
+   {
+    "text": "てた",
+    "base": "てる",
+    "reading": "",
+    "gloss": "was (…ing)"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よ",
+    "base": "よ",
+    "reading": "",
+    "gloss": "you see"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "start": "3:23",
+  "text": "えーーー。",
+  "translation": "Whoa.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "えーーー",
+    "base": "えーーー",
+    "reading": "",
+    "gloss": "whoa"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "start": "3:24",
+  "text": "言ったら、親と連絡取り合うために、ちょっと遠いところから来とうから。",
+  "translation": "Basically, she had it to keep in touch with her parents, since she came from a bit far away.",
+  "chunks": [
+   {
+    "text": "言ったら",
+    "meaning": "basically, I mean"
+   },
+   {
+    "text": "連絡取り合う",
+    "meaning": "to keep in touch"
+   }
+  ],
+  "words": [
+   {
+    "text": "言っ",
+    "base": "言う",
+    "reading": "いっ",
+    "gloss": "to say"
+   },
+   {
+    "text": "たら",
+    "base": "たら",
+    "reading": "",
+    "gloss": "if (I mean)"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "親",
+    "base": "親",
+    "reading": "おや",
+    "gloss": "parents"
+   },
+   {
+    "text": "と",
+    "base": "と",
+    "reading": "",
+    "gloss": "with"
+   },
+   {
+    "text": "連絡",
+    "base": "連絡",
+    "reading": "れんらく",
+    "gloss": "contact"
+   },
+   {
+    "text": "取り合う",
+    "base": "取り合う",
+    "reading": "とりあう",
+    "gloss": "to exchange (with each other)"
+   },
+   {
+    "text": "ために",
+    "base": "ために",
+    "reading": "",
+    "gloss": "in order to"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "ちょっと",
+    "base": "ちょっと",
+    "reading": "",
+    "gloss": "a bit"
+   },
+   {
+    "text": "遠い",
+    "base": "遠い",
+    "reading": "とおい",
+    "gloss": "far"
+   },
+   {
+    "text": "ところ",
+    "base": "ところ",
+    "reading": "",
+    "gloss": "place"
+   },
+   {
+    "text": "から",
+    "base": "から",
+    "reading": "",
+    "gloss": "from"
+   },
+   {
+    "text": "来",
+    "base": "来る",
+    "reading": "き",
+    "gloss": "to come"
+   },
+   {
+    "text": "とう",
+    "base": "とう",
+    "reading": "",
+    "gloss": "is (…ing) (Harima dialect for ている)"
+   },
+   {
+    "text": "から",
+    "base": "から",
+    "reading": "",
+    "gloss": "because"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "start": "3:29",
+  "text": "あーなるほどね。",
+  "translation": "Ah, I see.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "あー",
+    "base": "あー",
+    "reading": "",
+    "gloss": "ah"
+   },
+   {
+    "text": "なるほど",
+    "base": "なるほど",
+    "reading": "",
+    "gloss": "I see"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "huh"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "start": "3:30",
+  "text": "そうそうそう、必要で持ってて、もう俺それを知ってたんで、",
+  "translation": "Yeah yeah yeah, she had one because she needed it, and I knew that, so…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "yeah"
+   },
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "yeah"
+   },
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "yeah"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "必要",
+    "base": "必要",
+    "reading": "ひつよう",
+    "gloss": "necessary"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "because"
+   },
+   {
+    "text": "持っ",
+    "base": "持つ",
+    "reading": "もっ",
+    "gloss": "to have"
+   },
+   {
+    "text": "てて",
+    "base": "てる",
+    "reading": "",
+    "gloss": "was (…ing) and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "もう",
+    "base": "もう",
+    "reading": "",
+    "gloss": "(filler)"
+   },
+   {
+    "text": "俺",
+    "base": "俺",
+    "reading": "おれ",
+    "gloss": "I"
+   },
+   {
+    "text": "それ",
+    "base": "それ",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "を",
+    "base": "を",
+    "reading": "",
+    "gloss": "object marker"
+   },
+   {
+    "text": "知っ",
+    "base": "知る",
+    "reading": "しっ",
+    "gloss": "to know"
+   },
+   {
+    "text": "てた",
+    "base": "てる",
+    "reading": "",
+    "gloss": "was (…ing)"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "start": "3:34",
+  "text": "まあ何とか連絡交換するところがスタートですよね。",
+  "translation": "…it started with me somehow swapping contacts with her.",
+  "chunks": [
+   {
+    "text": "何とか",
+    "meaning": "somehow"
+   }
+  ],
+  "words": [
+   {
+    "text": "まあ",
+    "base": "まあ",
+    "reading": "",
+    "gloss": "well"
+   },
+   {
+    "text": "何とか",
+    "base": "何とか",
+    "reading": "なんとか",
+    "gloss": "somehow"
+   },
+   {
+    "text": "連絡",
+    "base": "連絡",
+    "reading": "れんらく",
+    "gloss": "contact (details)"
+   },
+   {
+    "text": "交換する",
+    "base": "交換する",
+    "reading": "こうかんする",
+    "gloss": "to exchange"
+   },
+   {
+    "text": "ところ",
+    "base": "ところ",
+    "reading": "",
+    "gloss": "the point"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "スタート",
+    "base": "スタート",
+    "reading": "",
+    "gloss": "start"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よね",
+    "base": "よね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "start": "3:38",
+  "text": "なんかその子の、あのー、その子って元々ほんとは地元にいたんですけど、田舎に。",
+  "translation": "She'd, um… originally she actually lived in our hometown, out in the countryside.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "なんか",
+    "base": "なんか",
+    "reading": "",
+    "gloss": "like"
+   },
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "子",
+    "base": "子",
+    "reading": "こ",
+    "gloss": "girl"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "あのー",
+    "base": "あのー",
+    "reading": "",
+    "gloss": "um"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "子",
+    "base": "子",
+    "reading": "こ",
+    "gloss": "girl"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "as for"
+   },
+   {
+    "text": "元々",
+    "base": "元々",
+    "reading": "もともと",
+    "gloss": "originally"
+   },
+   {
+    "text": "ほんと",
+    "base": "ほんと",
+    "reading": "",
+    "gloss": "really"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "actually"
+   },
+   {
+    "text": "地元",
+    "base": "地元",
+    "reading": "じもと",
+    "gloss": "hometown"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "in"
+   },
+   {
+    "text": "い",
+    "base": "いる",
+    "reading": "",
+    "gloss": "to be (live)"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "田舎",
+    "base": "田舎",
+    "reading": "いなか",
+    "gloss": "countryside"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "in"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "start": "3:45",
+  "text": "でも親の都合でちょっと離れたところに行ってしまったけど、地元の学校に通うっていうタイプの子だったんですよ。",
+  "translation": "But because of her parents' situation she moved a bit further away, and still went to school in our area. She was that kind of girl.",
+  "chunks": [
+   {
+    "text": "親の都合で",
+    "meaning": "because of parents' circumstances"
+   },
+   {
+    "text": "てしまった",
+    "meaning": "ended up (doing)"
+   },
+   {
+    "text": "っていうタイプ",
+    "meaning": "the type who…"
+   }
+  ],
+  "words": [
+   {
+    "text": "でも",
+    "base": "でも",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "親",
+    "base": "親",
+    "reading": "おや",
+    "gloss": "parents"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "都合",
+    "base": "都合",
+    "reading": "つごう",
+    "gloss": "circumstances"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "because of"
+   },
+   {
+    "text": "ちょっと",
+    "base": "ちょっと",
+    "reading": "",
+    "gloss": "a bit"
+   },
+   {
+    "text": "離れ",
+    "base": "離れる",
+    "reading": "はなれ",
+    "gloss": "to be apart"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "(past form)"
+   },
+   {
+    "text": "ところ",
+    "base": "ところ",
+    "reading": "",
+    "gloss": "place"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   },
+   {
+    "text": "行っ",
+    "base": "行く",
+    "reading": "いっ",
+    "gloss": "to go"
+   },
+   {
+    "text": "てしまっ",
+    "base": "てしまう",
+    "reading": "",
+    "gloss": "ended up"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "地元",
+    "base": "地元",
+    "reading": "じもと",
+    "gloss": "local"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "学校",
+    "base": "学校",
+    "reading": "がっこう",
+    "gloss": "school"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   },
+   {
+    "text": "通う",
+    "base": "通う",
+    "reading": "かよう",
+    "gloss": "to attend"
+   },
+   {
+    "text": "っていう",
+    "base": "っていう",
+    "reading": "",
+    "gloss": "that kind of"
+   },
+   {
+    "text": "タイプ",
+    "base": "タイプ",
+    "reading": "",
+    "gloss": "type"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "of"
+   },
+   {
+    "text": "子",
+    "base": "子",
+    "reading": "こ",
+    "gloss": "girl"
+   },
+   {
+    "text": "だっ",
+    "base": "だ",
+    "reading": "",
+    "gloss": "was"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よ",
+    "base": "よ",
+    "reading": "",
+    "gloss": "you see"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "start": "3:50",
+  "text": "はいはいはい。",
+  "translation": "Right, right, right.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "はい",
+    "base": "はい",
+    "reading": "",
+    "gloss": "yes"
+   },
+   {
+    "text": "はい",
+    "base": "はい",
+    "reading": "",
+    "gloss": "yes"
+   },
+   {
+    "text": "はい",
+    "base": "はい",
+    "reading": "",
+    "gloss": "yes"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "start": "3:50",
+  "text": "だから元は近く住んでて、で親の都合でちょっと離れたところに行った。",
+  "translation": "So she originally lived nearby, then moved a bit further away because of her parents.",
+  "chunks": [
+   {
+    "text": "親の都合で",
+    "meaning": "because of parents' circumstances"
+   }
+  ],
+  "words": [
+   {
+    "text": "だから",
+    "base": "だから",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "元",
+    "base": "元",
+    "reading": "もと",
+    "gloss": "originally"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "近く",
+    "base": "近く",
+    "reading": "ちかく",
+    "gloss": "nearby"
+   },
+   {
+    "text": "住ん",
+    "base": "住む",
+    "reading": "すん",
+    "gloss": "to live"
+   },
+   {
+    "text": "でて",
+    "base": "でる",
+    "reading": "",
+    "gloss": "was (…ing) and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "then"
+   },
+   {
+    "text": "親",
+    "base": "親",
+    "reading": "おや",
+    "gloss": "parents"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "都合",
+    "base": "都合",
+    "reading": "つごう",
+    "gloss": "circumstances"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "because of"
+   },
+   {
+    "text": "ちょっと",
+    "base": "ちょっと",
+    "reading": "",
+    "gloss": "a bit"
+   },
+   {
+    "text": "離れ",
+    "base": "離れる",
+    "reading": "はなれ",
+    "gloss": "to be apart"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "(past form)"
+   },
+   {
+    "text": "ところ",
+    "base": "ところ",
+    "reading": "",
+    "gloss": "place"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   },
+   {
+    "text": "行っ",
+    "base": "行く",
+    "reading": "いっ",
+    "gloss": "to go"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "start": "3:54",
+  "text": "でも学校だけは、あのー、近くの地元の学校に行ってるみたいな。",
+  "translation": "But just for school, um, she kept going to the local school nearby.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "でも",
+    "base": "でも",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "学校",
+    "base": "学校",
+    "reading": "がっこう",
+    "gloss": "school"
+   },
+   {
+    "text": "だけ",
+    "base": "だけ",
+    "reading": "",
+    "gloss": "only"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "あのー",
+    "base": "あのー",
+    "reading": "",
+    "gloss": "um"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "近く",
+    "base": "近く",
+    "reading": "ちかく",
+    "gloss": "nearby"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "地元",
+    "base": "地元",
+    "reading": "じもと",
+    "gloss": "local"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "学校",
+    "base": "学校",
+    "reading": "がっこう",
+    "gloss": "school"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   },
+   {
+    "text": "行っ",
+    "base": "行く",
+    "reading": "いっ",
+    "gloss": "to go"
+   },
+   {
+    "text": "てる",
+    "base": "てる",
+    "reading": "",
+    "gloss": "is (…ing)"
+   },
+   {
+    "text": "みたいな",
+    "base": "みたいな",
+    "reading": "",
+    "gloss": "like"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "start": "3:59",
+  "text": "だからその同じ地元の野球部のやつがいたんで、そいつとその子が仲良かったんで、",
+  "translation": "So there was a guy on the baseball team from the same area, and he was friends with her, so…",
+  "chunks": [
+   {
+    "text": "仲良かった",
+    "meaning": "were close, got on well"
+   }
+  ],
+  "words": [
+   {
+    "text": "だから",
+    "base": "だから",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "um"
+   },
+   {
+    "text": "同じ",
+    "base": "同じ",
+    "reading": "おなじ",
+    "gloss": "same"
+   },
+   {
+    "text": "地元",
+    "base": "地元",
+    "reading": "じもと",
+    "gloss": "area"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "野球部",
+    "base": "野球部",
+    "reading": "やきゅうぶ",
+    "gloss": "baseball club"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "やつ",
+    "base": "やつ",
+    "reading": "",
+    "gloss": "guy"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "い",
+    "base": "いる",
+    "reading": "",
+    "gloss": "to be (exist)"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "そいつ",
+    "base": "そいつ",
+    "reading": "",
+    "gloss": "that guy"
+   },
+   {
+    "text": "と",
+    "base": "と",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "子",
+    "base": "子",
+    "reading": "こ",
+    "gloss": "girl"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "仲",
+    "base": "仲",
+    "reading": "なか",
+    "gloss": "relationship"
+   },
+   {
+    "text": "良かっ",
+    "base": "良い",
+    "reading": "よかっ",
+    "gloss": "good"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "start": "4:04",
+  "text": "そこから、まあ連絡先を交換して、もう多分もうほんとにえげつい量のメールしたと思いますよ。",
+  "translation": "…through him we swapped contacts, and I think we sent each other an insane amount of texts.",
+  "chunks": [
+   {
+    "text": "連絡先を交換して",
+    "meaning": "swapping contact details"
+   },
+   {
+    "text": "えげつい",
+    "meaning": "insane, brutal (Kansai)"
+   }
+  ],
+  "words": [
+   {
+    "text": "そこ",
+    "base": "そこ",
+    "reading": "",
+    "gloss": "there"
+   },
+   {
+    "text": "から",
+    "base": "から",
+    "reading": "",
+    "gloss": "from"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "まあ",
+    "base": "まあ",
+    "reading": "",
+    "gloss": "well"
+   },
+   {
+    "text": "連絡先",
+    "base": "連絡先",
+    "reading": "れんらくさき",
+    "gloss": "contact details"
+   },
+   {
+    "text": "を",
+    "base": "を",
+    "reading": "",
+    "gloss": "object marker"
+   },
+   {
+    "text": "交換し",
+    "base": "交換する",
+    "reading": "こうかんし",
+    "gloss": "to exchange"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "もう",
+    "base": "もう",
+    "reading": "",
+    "gloss": "just"
+   },
+   {
+    "text": "多分",
+    "base": "多分",
+    "reading": "たぶん",
+    "gloss": "probably"
+   },
+   {
+    "text": "もう",
+    "base": "もう",
+    "reading": "",
+    "gloss": "(emphasis)"
+   },
+   {
+    "text": "ほんとに",
+    "base": "ほんとに",
+    "reading": "",
+    "gloss": "really"
+   },
+   {
+    "text": "えげつい",
+    "base": "えげつい",
+    "reading": "",
+    "gloss": "insane (Kansai)"
+   },
+   {
+    "text": "量",
+    "base": "量",
+    "reading": "りょう",
+    "gloss": "amount"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "of"
+   },
+   {
+    "text": "メール",
+    "base": "メール",
+    "reading": "",
+    "gloss": "texts, emails"
+   },
+   {
+    "text": "し",
+    "base": "する",
+    "reading": "",
+    "gloss": "to do"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "と",
+    "base": "と",
+    "reading": "",
+    "gloss": "(quoting)"
+   },
+   {
+    "text": "思い",
+    "base": "思う",
+    "reading": "おもい",
+    "gloss": "to think"
+   },
+   {
+    "text": "ます",
+    "base": "ます",
+    "reading": "",
+    "gloss": "polite verb ending"
+   },
+   {
+    "text": "よ",
+    "base": "よ",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "start": "4:13",
+  "text": "まじで。",
+  "translation": "Seriously.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "まじ",
+    "base": "まじ",
+    "reading": "",
+    "gloss": "serious"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "-ly"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "start": "4:14",
+  "text": "へー。",
+  "translation": "Huh.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "へー",
+    "base": "へー",
+    "reading": "",
+    "gloss": "huh, wow"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "start": "4:15",
+  "text": "なんか、人生初めてのメールの相手その子なんで、言ったら。",
+  "translation": "Like, the first text of my life was to her, basically.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "なんか",
+    "base": "なんか",
+    "reading": "",
+    "gloss": "like"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "人生",
+    "base": "人生",
+    "reading": "じんせい",
+    "gloss": "life"
+   },
+   {
+    "text": "初めて",
+    "base": "初めて",
+    "reading": "はじめて",
+    "gloss": "first"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "(links to noun)"
+   },
+   {
+    "text": "メール",
+    "base": "メール",
+    "reading": "",
+    "gloss": "text"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "'s"
+   },
+   {
+    "text": "相手",
+    "base": "相手",
+    "reading": "あいて",
+    "gloss": "the other person"
+   },
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "子",
+    "base": "子",
+    "reading": "こ",
+    "gloss": "girl"
+   },
+   {
+    "text": "な",
+    "base": "な",
+    "reading": "",
+    "gloss": "is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "言っ",
+    "base": "言う",
+    "reading": "いっ",
+    "gloss": "to say"
+   },
+   {
+    "text": "たら",
+    "base": "たら",
+    "reading": "",
+    "gloss": "if (I mean)"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "start": "4:21",
+  "text": "連絡を取り合うってことはなかったじゃないですか。",
+  "translation": "Keeping in touch with people just wasn't a thing before, right?",
+  "chunks": [
+   {
+    "text": "連絡を取り合う",
+    "meaning": "to keep in touch"
+   },
+   {
+    "text": "じゃないですか",
+    "meaning": "right? you know?"
+   }
+  ],
+  "words": [
+   {
+    "text": "連絡",
+    "base": "連絡",
+    "reading": "れんらく",
+    "gloss": "contact"
+   },
+   {
+    "text": "を",
+    "base": "を",
+    "reading": "",
+    "gloss": "object marker"
+   },
+   {
+    "text": "取り合う",
+    "base": "取り合う",
+    "reading": "とりあう",
+    "gloss": "to exchange (with each other)"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "(quoting)"
+   },
+   {
+    "text": "こと",
+    "base": "こと",
+    "reading": "",
+    "gloss": "thing"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "なかっ",
+    "base": "ない",
+    "reading": "",
+    "gloss": "there wasn't"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "じゃない",
+    "base": "じゃない",
+    "reading": "",
+    "gloss": "isn't it"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "か",
+    "base": "か",
+    "reading": "",
+    "gloss": "question"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "start": "4:23",
+  "text": "うん。",
+  "translation": "Mm.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "うん",
+    "base": "うん",
+    "reading": "",
+    "gloss": "mm, yeah"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "start": "4:24",
+  "text": "言ったら。だって、喋るしかないわけやん、当時って。",
+  "translation": "I mean, back then all you could do was talk face to face.",
+  "chunks": [
+   {
+    "text": "しかない",
+    "meaning": "all you can do is"
+   },
+   {
+    "text": "わけやん",
+    "meaning": "it's that…, right? (Kansai)"
+   }
+  ],
+  "words": [
+   {
+    "text": "言っ",
+    "base": "言う",
+    "reading": "いっ",
+    "gloss": "to say"
+   },
+   {
+    "text": "たら",
+    "base": "たら",
+    "reading": "",
+    "gloss": "if (I mean)"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "だって",
+    "base": "だって",
+    "reading": "",
+    "gloss": "because"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "喋る",
+    "base": "喋る",
+    "reading": "しゃべる",
+    "gloss": "to talk"
+   },
+   {
+    "text": "しか",
+    "base": "しか",
+    "reading": "",
+    "gloss": "only"
+   },
+   {
+    "text": "ない",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not (only … is possible)"
+   },
+   {
+    "text": "わけ",
+    "base": "わけ",
+    "reading": "",
+    "gloss": "it's that"
+   },
+   {
+    "text": "やん",
+    "base": "やん",
+    "reading": "",
+    "gloss": "right? (Kansai)"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "当時",
+    "base": "当時",
+    "reading": "とうじ",
+    "gloss": "back then"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "as for"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "start": "4:27",
+  "text": "確かに。携帯もなかったからね。",
+  "translation": "Tencho: True. There were no phones back then.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "確かに",
+    "base": "確かに",
+    "reading": "たしかに",
+    "gloss": "true"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "携帯",
+    "base": "携帯",
+    "reading": "けいたい",
+    "gloss": "phones"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "even"
+   },
+   {
+    "text": "なかっ",
+    "base": "ない",
+    "reading": "",
+    "gloss": "there weren't"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "から",
+    "base": "から",
+    "reading": "",
+    "gloss": "because"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "。",
+    "base": "。",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ }
+]

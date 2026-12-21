@@ -1,0 +1,1271 @@
+{
+ "241": {
+  "t": "Tencho: You didn't?",
+  "w": [
+   [
+    "し",
+    "to do",
+    "する"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "ない",
+    "not"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "や",
+    "is (Kansai for だ)"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "242": {
+  "t": "Probably not.",
+  "w": [
+   [
+    "たぶん",
+    "probably"
+   ],
+   [
+    "し",
+    "to do",
+    "する"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "ない",
+    "not"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "243": {
+  "t": "I went to her house once…",
+  "x": "向こうの家に行ったことあったな、",
+  "c": [
+   [
+    "たことあった",
+    "had (done) before"
+   ]
+  ],
+  "w": [
+   [
+    "向こう",
+    "her (the other side)"
+   ],
+   [
+    "の",
+    "'s"
+   ],
+   [
+    "家",
+    "house"
+   ],
+   [
+    "に",
+    "to"
+   ],
+   [
+    "行っ",
+    "to go",
+    "行く"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "こと",
+    "experience"
+   ],
+   [
+    "あっ",
+    "there was",
+    "ある"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "な",
+    "(to oneself)"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "244": {
+  "t": "…stuff like that, but…",
+  "w": [
+   [
+    "とか",
+    "stuff like"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "けど",
+    "but"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "245": {
+  "t": "…there was hardly anything, really.",
+  "c": [
+   [
+    "ほぼほぼ",
+    "almost, pretty much"
+   ]
+  ],
+  "w": [
+   [
+    "ほぼほぼ",
+    "pretty much"
+   ],
+   [
+    "なかっ",
+    "there wasn't",
+    "ない"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "な",
+    "(to oneself)"
+   ],
+   [
+    "、"
+   ],
+   [
+    "なんか",
+    "really, like"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "246": {
+  "t": "I mean, taking the train at all…",
+  "w": [
+   [
+    "そもそも",
+    "to begin with"
+   ],
+   [
+    "電車",
+    "train"
+   ],
+   [
+    "に",
+    "onto"
+   ],
+   [
+    "乗る",
+    "to ride"
+   ],
+   [
+    "っていう",
+    "that whole"
+   ],
+   [
+    "こと",
+    "thing"
+   ],
+   [
+    "を",
+    "object marker"
+   ]
+  ]
+ },
+ "247": {
+  "t": "…was something I never did.",
+  "x": "せんかったもん。",
+  "w": [
+   [
+    "せん",
+    "not do (Kansai for しない)",
+    "する"
+   ],
+   [
+    "かっ",
+    "(past)"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "もん",
+    "because, you see"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "248": {
+  "t": "As a kid.",
+  "w": [
+   [
+    "子供",
+    "child"
+   ],
+   [
+    "の",
+    "'s"
+   ],
+   [
+    "頃",
+    "time"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "249": {
+  "t": "So…",
+  "w": [
+   [
+    "だから",
+    "so"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "250": {
+  "t": "…I don't remember going on a proper date.",
+  "x": "デートっていうデートした覚えがないですね。",
+  "c": [
+   [
+    "デートっていうデート",
+    "a proper date, a real date"
+   ],
+   [
+    "覚えがない",
+    "don't remember (doing)"
+   ]
+  ],
+  "w": [
+   [
+    "デート",
+    "date"
+   ],
+   [
+    "っていう",
+    "called"
+   ],
+   [
+    "デート",
+    "date"
+   ],
+   [
+    "し",
+    "to do",
+    "する"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "覚え",
+    "memory, recollection"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "ない",
+    "there isn't"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "251": {
+  "t": "At first.",
+  "w": [
+   [
+    "最初",
+    "at first"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "252": {
+  "t": "In middle school.",
+  "w": [
+   [
+    "中学生",
+    "middle schooler"
+   ],
+   [
+    "の",
+    "'s"
+   ],
+   [
+    "頃",
+    "time"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "253": {
+  "t": "But yeah, there's really nothing in our hometown, right?",
+  "w": [
+   [
+    "でも",
+    "but"
+   ],
+   [
+    "、"
+   ],
+   [
+    "ほんま",
+    "really (Kansai)"
+   ],
+   [
+    "に",
+    "-ly"
+   ],
+   [
+    "俺ら",
+    "our",
+    "俺ら",
+    "おれら"
+   ],
+   [
+    "の",
+    "'s"
+   ],
+   [
+    "地元",
+    "hometown"
+   ],
+   [
+    "に",
+    "in"
+   ],
+   [
+    "何",
+    "anything"
+   ],
+   [
+    "も",
+    "(not) any"
+   ],
+   [
+    "ない",
+    "there isn't"
+   ],
+   [
+    "やん",
+    "right? (Kansai)"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "254": {
+  "t": "If you wanted to go somewhere with anything there…",
+  "x": "何かあるとこまで行こうと思ったら、",
+  "c": [
+   [
+    "行こうと思ったら",
+    "if you wanted to go"
+   ]
+  ],
+  "w": [
+   [
+    "何か",
+    "something"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "とこ",
+    "place (casual ところ)"
+   ],
+   [
+    "まで",
+    "as far as"
+   ],
+   [
+    "行こう",
+    "let's go",
+    "行く"
+   ],
+   [
+    "と",
+    "(quoting)"
+   ],
+   [
+    "思っ",
+    "to think",
+    "思う"
+   ],
+   [
+    "たら",
+    "if"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "255": {
+  "t": "…it took quite a distance, sort of.",
+  "c": [
+   [
+    "というか",
+    "sort of"
+   ]
+  ],
+  "w": [
+   [
+    "結構",
+    "quite"
+   ],
+   [
+    "の",
+    "of"
+   ],
+   [
+    "距離",
+    "distance"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "必要",
+    "necessary"
+   ],
+   [
+    "というか",
+    "sort of"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "256": {
+  "t": "Even for bowling and stuff.",
+  "w": [
+   [
+    "ボーリング",
+    "bowling"
+   ],
+   [
+    "とか",
+    "and stuff"
+   ],
+   [
+    "でも",
+    "even"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "257": {
+  "t": "Because it's Himeji.",
+  "x": "姫路やからな。",
+  "w": [
+   [
+    "姫路",
+    "name: a city in Hyogo",
+    "姫路",
+    "ひめじ",
+    "name"
+   ],
+   [
+    "や",
+    "is (Kansai for だ)"
+   ],
+   [
+    "から",
+    "because"
+   ],
+   [
+    "な",
+    "you know"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "258": {
+  "t": "Nowadays…",
+  "w": [
+   [
+    "今",
+    "now"
+   ],
+   [
+    "やっ",
+    "is (Kansai for だっ)",
+    "や"
+   ],
+   [
+    "たら",
+    "if"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "259": {
+  "t": "…30 minutes is close, right?",
+  "w": [
+   [
+    "30"
+   ],
+   [
+    "分",
+    "minutes"
+   ],
+   [
+    "で",
+    "is (and)"
+   ],
+   [
+    "近い",
+    "close"
+   ],
+   [
+    "やん",
+    "right? (Kansai)"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "260": {
+  "t": "It's like \"only 30 minutes\", but…",
+  "w": [
+   [
+    "30"
+   ],
+   [
+    "分",
+    "minutes"
+   ],
+   [
+    "だけ",
+    "only"
+   ],
+   [
+    "か",
+    "(huh?)"
+   ],
+   [
+    "みたい",
+    "like"
+   ],
+   [
+    "な",
+    "(…)"
+   ],
+   [
+    "や",
+    "is (Kansai for だ)"
+   ],
+   [
+    "けど",
+    "but"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "261": {
+  "t": "…back then 30 minutes was really far, wasn't it?",
+  "x": "当時の30分ってめっちゃ遠くない？",
+  "w": [
+   [
+    "当時",
+    "back then"
+   ],
+   [
+    "の",
+    "'s"
+   ],
+   [
+    "30"
+   ],
+   [
+    "分",
+    "minutes"
+   ],
+   [
+    "って",
+    "as for"
+   ],
+   [
+    "めっちゃ",
+    "really (Kansai)"
+   ],
+   [
+    "遠く",
+    "far",
+    "遠い"
+   ],
+   [
+    "ない",
+    "isn't it?"
+   ],
+   [
+    "？"
+   ]
+  ]
+ },
+ "262": {
+  "t": "It was far.",
+  "w": [
+   [
+    "遠い",
+    "far"
+   ],
+   [
+    "やん",
+    "right (Kansai)"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "263": {
+  "t": "Yeah.",
+  "w": [
+   [
+    "そう",
+    "yeah"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "264": {
+  "t": "And on top of that, you've got no money, right?",
+  "w": [
+   [
+    "しかも",
+    "on top of that"
+   ],
+   [
+    "お金",
+    "money"
+   ],
+   [
+    "も",
+    "also"
+   ],
+   [
+    "ない",
+    "not have"
+   ],
+   [
+    "わけ",
+    "it's that"
+   ],
+   [
+    "やん",
+    "right? (Kansai)"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "265": {
+  "t": "So…",
+  "w": [
+   [
+    "だから",
+    "so"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "266": {
+  "t": "…there wasn't really any way to get around…",
+  "x": "交通手段もなんかないし、",
+  "c": [
+   [
+    "交通手段",
+    "means of transport"
+   ]
+  ],
+  "w": [
+   [
+    "交通手段",
+    "means of transport",
+    "交通手段",
+    "こうつうしゅだん"
+   ],
+   [
+    "も",
+    "also"
+   ],
+   [
+    "なんか",
+    "like"
+   ],
+   [
+    "ない",
+    "there isn't"
+   ],
+   [
+    "し",
+    "and (listing reasons)"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "267": {
+  "t": "…so honestly it was a bit of a \"what do we do?\" situation.",
+  "c": [
+   [
+    "どうしよう",
+    "what should I do"
+   ],
+   [
+    "正直",
+    "honestly"
+   ]
+  ],
+  "w": [
+   [
+    "どう",
+    "how"
+   ],
+   [
+    "しよう",
+    "shall (I) do",
+    "する"
+   ],
+   [
+    "みたいな",
+    "like"
+   ],
+   [
+    "感じ",
+    "feeling"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "正直",
+    "honestly"
+   ],
+   [
+    "あり",
+    "there was",
+    "ある"
+   ],
+   [
+    "まし",
+    "polite verb ending",
+    "ます"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "268": {
+  "t": "Well, but, well…",
+  "w": [
+   [
+    "まあ",
+    "well"
+   ],
+   [
+    "、"
+   ],
+   [
+    "でも",
+    "but"
+   ],
+   [
+    "まあ",
+    "well"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "269": {
+  "t": "…it was fun though.",
+  "w": [
+   [
+    "楽しかっ",
+    "fun",
+    "楽しい"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "けど",
+    "but"
+   ],
+   [
+    "な",
+    "you know"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "270": {
+  "t": "You'll never get to feel that again…",
+  "c": [
+   [
+    "二度と",
+    "never again"
+   ]
+  ],
+  "w": [
+   [
+    "あの",
+    "that"
+   ],
+   [
+    "感覚",
+    "feeling"
+   ],
+   [
+    "って",
+    "as for"
+   ],
+   [
+    "もう",
+    "anymore"
+   ],
+   [
+    "二度と",
+    "never again"
+   ],
+   [
+    "味わえ",
+    "can taste, experience",
+    "味わえる"
+   ],
+   [
+    "へん",
+    "not (Kansai for ない)"
+   ],
+   [
+    "から",
+    "because"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "271": {
+  "t": "…that, how do I put it…",
+  "c": [
+   [
+    "何て言うか",
+    "how do I put it"
+   ]
+  ],
+  "w": [
+   [
+    "あの",
+    "that"
+   ],
+   [
+    "何て",
+    "what"
+   ],
+   [
+    "言う",
+    "to say"
+   ],
+   [
+    "か",
+    "(question)"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "272": {
+  "t": "…kind of youthful feeling?",
+  "w": [
+   [
+    "青春",
+    "youth (springtime of life)"
+   ],
+   [
+    "みたいな",
+    "like"
+   ],
+   [
+    "感じ",
+    "feeling"
+   ],
+   [
+    "?"
+   ]
+  ]
+ },
+ "273": {
+  "t": "Like a sentimental journey?",
+  "w": [
+   [
+    "センチメンタルジャーニー",
+    "sentimental journey"
+   ],
+   [
+    "みたいな",
+    "like"
+   ],
+   [
+    "感じ",
+    "feeling"
+   ],
+   [
+    "?"
+   ]
+  ]
+ },
+ "274": {
+  "t": "It's gone now.",
+  "w": [
+   [
+    "ない",
+    "there isn't"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "で",
+    "so"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "、"
+   ],
+   [
+    "もう",
+    "anymore"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "275": {
+  "t": "You can never feel it again, right?",
+  "x": "二度と味わえないじゃないですか。",
+  "c": [
+   [
+    "じゃないですか",
+    "right? you know?"
+   ]
+  ],
+  "w": [
+   [
+    "二度と",
+    "never again"
+   ],
+   [
+    "味わえ",
+    "can experience",
+    "味わえる"
+   ],
+   [
+    "ない",
+    "not"
+   ],
+   [
+    "じゃない",
+    "isn't it"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "か",
+    "question"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "276": {
+  "t": "You build up more and more of a tolerance inside you…",
+  "x": "どんどんどんどん自分の中に耐性ができてきて、",
+  "c": [
+   [
+    "どんどん",
+    "more and more"
+   ],
+   [
+    "耐性ができて",
+    "build up a tolerance"
+   ]
+  ],
+  "w": [
+   [
+    "どんどん",
+    "more and more"
+   ],
+   [
+    "どんどん",
+    "more and more"
+   ],
+   [
+    "自分",
+    "yourself"
+   ],
+   [
+    "の",
+    "'s"
+   ],
+   [
+    "中",
+    "inside"
+   ],
+   [
+    "に",
+    "in"
+   ],
+   [
+    "耐性",
+    "tolerance, resistance"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "でき",
+    "to form",
+    "できる"
+   ],
+   [
+    "てき",
+    "(has come to)",
+    "てくる"
+   ],
+   [
+    "て",
+    "and"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "277": {
+  "t": "…and it becomes normal.",
+  "w": [
+   [
+    "それ",
+    "that"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "当たり前",
+    "normal, a given"
+   ],
+   [
+    "。"
+   ]
+  ]
+ },
+ "278": {
+  "t": "Experience…",
+  "w": [
+   [
+    "経験",
+    "experience"
+   ],
+   [
+    "って",
+    "as for"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "279": {
+  "t": "…is a good thing too, but…",
+  "x": "いいもんでもあるんですけど、",
+  "w": [
+   [
+    "いい",
+    "good"
+   ],
+   [
+    "もん",
+    "thing (casual もの)"
+   ],
+   [
+    "で",
+    "is"
+   ],
+   [
+    "も",
+    "also"
+   ],
+   [
+    "ある",
+    "to be"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "けど",
+    "but"
+   ],
+   [
+    "、"
+   ]
+  ]
+ },
+ "280": {
+  "t": "…the more experience points you rack up…",
+  "c": [
+   [
+    "溜まれば溜まるほど",
+    "the more it builds up"
+   ]
+  ],
+  "w": [
+   [
+    "経験値",
+    "experience points",
+    "経験値",
+    "けいけんち"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "溜まれ",
+    "to build up",
+    "溜まる"
+   ],
+   [
+    "ば",
+    "if"
+   ],
+   [
+    "溜まる",
+    "to build up"
+   ],
+   [
+    "ほど",
+    "the more"
+   ],
+   [
+    "、"
+   ]
+  ]
+ }
+}
