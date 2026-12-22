@@ -1501,7 +1501,7 @@
   "id": 57,
   "start": "3:05",
   "text": "でもたまたま持ってて、まえっさんが持ったタイミングで僕持ったんですよね。",
-  "translation": "But I happened to have one. I got mine when Maesan got his.",
+  "translation": "But I happened to have one. I got mine when Maesu got his.",
   "chunks": [
    {
     "text": "タイミングで",
@@ -1543,7 +1543,7 @@
     "text": "まえっさん",
     "base": "まえっさん",
     "reading": "",
-    "gloss": "name: Hikaru's friend",
+    "gloss": "name: Maesu, Hikaru's older brother",
     "name": true
    },
    {
@@ -1657,7 +1657,7 @@
   "id": 59,
   "start": "3:09",
   "text": "まえっさんが高校行くタイミングで持つから、いや俺もよこせみたいな感じで親を論破して、何とか持つこと成功したけど、",
-  "translation": "Maesan got one when he started high school, so I was like \"give me one too!\", argued my parents down, and somehow managed to get one, but…",
+  "translation": "Maesu got one when he started high school, so I was like \"give me one too!\", argued my parents down, and somehow managed to get one, but…",
   "chunks": [
    {
     "text": "みたいな感じで",
@@ -1673,7 +1673,7 @@
     "text": "まえっさん",
     "base": "まえっさん",
     "reading": "",
-    "gloss": "name",
+    "gloss": "name: Maesu, Hikaru's older brother",
     "name": true
    },
    {

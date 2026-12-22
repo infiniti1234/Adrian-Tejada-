@@ -449,14 +449,14 @@
   "id": 5,
   "start": "0:17",
   "text": "まえっさんも聞きたいやろ？俺の初恋の話。",
-  "translation": "Maesan, you want to hear it too, right? My first love story.",
+  "translation": "Maesu, you want to hear it too, right? My first love story.",
   "chunks": [],
   "words": [
    {
     "text": "まえっさん",
     "base": "まえっさん",
     "reading": "",
-    "gloss": "name: Hikaru's friend",
+    "gloss": "name: Maesu, Hikaru's older brother",
     "name": true
    },
    {
@@ -531,7 +531,7 @@
   "id": 6,
   "start": "0:19",
   "text": "確かにもう聞いたことないかも。",
-  "translation": "Maesan: True, I don't think I've ever actually heard it.",
+  "translation": "Maesu: True, I don't think I've ever actually heard it.",
   "chunks": [
    {
     "text": "たことない",
@@ -1016,7 +1016,7 @@
   "id": 11,
   "start": "0:36",
   "text": "軽くは聞いてきたけどって感じやろ？",
-  "translation": "Maesan: I guess I've heard bits of it, like.",
+  "translation": "Maesu: I guess I've heard bits of it, like.",
   "chunks": [
    {
     "text": "って感じ",
