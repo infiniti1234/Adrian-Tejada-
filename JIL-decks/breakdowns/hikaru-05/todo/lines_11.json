@@ -1,0 +1,678 @@
+[
+ {
+  "id": 401,
+  "start": "9:10",
+  "text": "チャンネル登録お願いします!",
+  "translation": "…please subscribe to the channel!",
+  "chunks": [
+   {
+    "text": "チャンネル登録",
+    "meaning": "subscribing to a channel"
+   }
+  ],
+  "words": [
+   {
+    "text": "チャンネル登録",
+    "base": "チャンネル登録",
+    "reading": "ちゃんねるとうろく",
+    "gloss": "channel subscription"
+   },
+   {
+    "text": "お願いし",
+    "base": "お願いする",
+    "reading": "おねがいし",
+    "gloss": "to ask (please)"
+   },
+   {
+    "text": "ます",
+    "base": "ます",
+    "reading": "",
+    "gloss": "polite verb ending"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 402,
+  "start": "9:11",
+  "text": "よかったらグッドボタンも是非",
+  "translation": "And if you like, hit the like button too!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "よかったら",
+    "base": "よかったら",
+    "reading": "",
+    "gloss": "if you like"
+   },
+   {
+    "text": "グッドボタン",
+    "base": "グッドボタン",
+    "reading": "",
+    "gloss": "like button"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "too"
+   },
+   {
+    "text": "是非",
+    "base": "是非",
+    "reading": "ぜひ",
+    "gloss": "by all means, please"
+   }
+  ]
+ },
+ {
+  "id": 403,
+  "start": "9:12",
+  "text": "Twitterフォローしてくれたら",
+  "translation": "If you follow me on Twitter… (subtitle unclear)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "Twitter",
+    "base": "Twitter",
+    "reading": "",
+    "gloss": "",
+    "name": true
+   },
+   {
+    "text": "フォロー",
+    "base": "フォロー",
+    "reading": "",
+    "gloss": "follow"
+   },
+   {
+    "text": "し",
+    "base": "する",
+    "reading": "",
+    "gloss": "to do"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "くれ",
+    "base": "くれる",
+    "reading": "",
+    "gloss": "(do) for me"
+   },
+   {
+    "text": "たら",
+    "base": "たら",
+    "reading": "",
+    "gloss": "if"
+   }
+  ]
+ },
+ {
+  "id": 404,
+  "start": "9:13",
+  "text": "ファンクラブ色々やってますので",
+  "translation": "…I'm doing a fan club and all sorts, so…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "ファンクラブ",
+    "base": "ファンクラブ",
+    "reading": "",
+    "gloss": "fan club"
+   },
+   {
+    "text": "色々",
+    "base": "色々",
+    "reading": "いろいろ",
+    "gloss": "all sorts"
+   },
+   {
+    "text": "やっ",
+    "base": "やる",
+    "reading": "",
+    "gloss": "to do"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "ます",
+    "base": "ます",
+    "reading": "",
+    "gloss": "polite verb ending"
+   },
+   {
+    "text": "ので",
+    "base": "ので",
+    "reading": "",
+    "gloss": "so"
+   }
+  ]
+ },
+ {
+  "id": 405,
+  "start": "9:15",
+  "text": "見てってください！",
+  "translation": "…check it out! (subtitle unclear)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "見",
+    "base": "見る",
+    "reading": "み",
+    "gloss": "to look"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "(go on and) (casual ていって)"
+   },
+   {
+    "text": "ください",
+    "base": "ください",
+    "reading": "",
+    "gloss": "please"
+   },
+   {
+    "text": "！",
+    "base": "！",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 406,
+  "start": "9:16",
+  "text": "それでは今回はこれで終わります！",
+  "translation": "Well then, that's it for this time!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "それでは",
+    "base": "それでは",
+    "reading": "",
+    "gloss": "well then"
+   },
+   {
+    "text": "今回",
+    "base": "今回",
+    "reading": "こんかい",
+    "gloss": "this time"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "これ",
+    "base": "これ",
+    "reading": "",
+    "gloss": "this"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "with"
+   },
+   {
+    "text": "終わり",
+    "base": "終わる",
+    "reading": "おわり",
+    "gloss": "to end"
+   },
+   {
+    "text": "ます",
+    "base": "ます",
+    "reading": "",
+    "gloss": "polite verb ending"
+   },
+   {
+    "text": "！",
+    "base": "！",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 407,
+  "start": "9:17",
+  "text": "ありがとうございました!",
+  "translation": "Thank you very much!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "ありがとうございました",
+    "base": "ありがとうございました",
+    "reading": "",
+    "gloss": "thank you very much"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 408,
+  "start": "9:26",
+  "text": "ちなみに名人に",
+  "translation": "By the way, Meijin… (name unclear in the subtitles)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "ちなみに",
+    "base": "ちなみに",
+    "reading": "",
+    "gloss": "by the way"
+   },
+   {
+    "text": "名人",
+    "base": "名人",
+    "reading": "めいじん",
+    "gloss": "name: Meijin? (a crew member; the subtitle may be wrong)",
+    "name": true
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   }
+  ]
+ },
+ {
+  "id": 409,
+  "start": "9:27",
+  "text": "何か、高校生の自分に伝えたい事ある？",
+  "translation": "Got anything you'd tell your high-school self?",
+  "chunks": [],
+  "words": [
+   {
+    "text": "何か",
+    "base": "何か",
+    "reading": "なんか",
+    "gloss": "anything"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "高校生",
+    "base": "高校生",
+    "reading": "こうこうせい",
+    "gloss": "high schooler"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "(links to noun)"
+   },
+   {
+    "text": "自分",
+    "base": "自分",
+    "reading": "じぶん",
+    "gloss": "self"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   },
+   {
+    "text": "伝え",
+    "base": "伝える",
+    "reading": "つたえ",
+    "gloss": "to tell"
+   },
+   {
+    "text": "たい",
+    "base": "たい",
+    "reading": "",
+    "gloss": "want to"
+   },
+   {
+    "text": "事",
+    "base": "事",
+    "reading": "こと",
+    "gloss": "thing"
+   },
+   {
+    "text": "ある",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "？",
+    "base": "？",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 410,
+  "start": "9:29",
+  "text": "高校生のお前に伝えたい事ある？",
+  "translation": "Anything you'd tell high-school you? (subtitle unclear)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "高校生",
+    "base": "高校生",
+    "reading": "こうこうせい",
+    "gloss": "high schooler"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "(links to noun)"
+   },
+   {
+    "text": "お前",
+    "base": "お前",
+    "reading": "おまえ",
+    "gloss": "you"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   },
+   {
+    "text": "伝え",
+    "base": "伝える",
+    "reading": "つたえ",
+    "gloss": "to tell"
+   },
+   {
+    "text": "たい",
+    "base": "たい",
+    "reading": "",
+    "gloss": "want to"
+   },
+   {
+    "text": "事",
+    "base": "事",
+    "reading": "こと",
+    "gloss": "thing"
+   },
+   {
+    "text": "ある",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "？",
+    "base": "？",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 411,
+  "start": "9:31",
+  "text": "さっきも散々聞いとったわけやから",
+  "translation": "You've been listening to it all this time, after all.",
+  "chunks": [
+   {
+    "text": "わけやから",
+    "meaning": "after all, since (Kansai)"
+   }
+  ],
+  "words": [
+   {
+    "text": "さっき",
+    "base": "さっき",
+    "reading": "",
+    "gloss": "a moment ago"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "also"
+   },
+   {
+    "text": "散々",
+    "base": "散々",
+    "reading": "さんざん",
+    "gloss": "plenty, at length"
+   },
+   {
+    "text": "聞い",
+    "base": "聞く",
+    "reading": "きい",
+    "gloss": "to listen"
+   },
+   {
+    "text": "とっ",
+    "base": "とる",
+    "reading": "",
+    "gloss": "was (…ing) (Kansai)"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "わけ",
+    "base": "わけ",
+    "reading": "",
+    "gloss": "the case"
+   },
+   {
+    "text": "や",
+    "base": "や",
+    "reading": "",
+    "gloss": "is (Kansai for だ)"
+   },
+   {
+    "text": "から",
+    "base": "から",
+    "reading": "",
+    "gloss": "since"
+   }
+  ]
+ },
+ {
+  "id": 412,
+  "start": "9:33",
+  "text": "確かにね!",
+  "translation": "That's true!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "確か",
+    "base": "確か",
+    "reading": "たしか",
+    "gloss": "certain"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "-ly"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 413,
+  "start": "9:34",
+  "text": "名人絶対あるやろ何か!",
+  "translation": "Meijin, you've definitely got something!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "名人",
+    "base": "名人",
+    "reading": "めいじん",
+    "gloss": "name: Meijin? (a crew member; the subtitle may be wrong)",
+    "name": true
+   },
+   {
+    "text": "絶対",
+    "base": "絶対",
+    "reading": "ぜったい",
+    "gloss": "definitely"
+   },
+   {
+    "text": "ある",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "やろ",
+    "base": "やろ",
+    "reading": "",
+    "gloss": "surely (Kansai for だろう)"
+   },
+   {
+    "text": "何か",
+    "base": "何か",
+    "reading": "なんか",
+    "gloss": "something"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 414,
+  "start": "9:36",
+  "text": "高校生のお前に伝えたい事ある？",
+  "translation": "Anything you'd tell high-school you? (subtitle unclear)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "高校生",
+    "base": "高校生",
+    "reading": "こうこうせい",
+    "gloss": "high schooler"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "(links to noun)"
+   },
+   {
+    "text": "お前",
+    "base": "お前",
+    "reading": "おまえ",
+    "gloss": "you"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   },
+   {
+    "text": "伝え",
+    "base": "伝える",
+    "reading": "つたえ",
+    "gloss": "to tell"
+   },
+   {
+    "text": "たい",
+    "base": "たい",
+    "reading": "",
+    "gloss": "want to"
+   },
+   {
+    "text": "事",
+    "base": "事",
+    "reading": "こと",
+    "gloss": "thing"
+   },
+   {
+    "text": "ある",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "？",
+    "base": "？",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 415,
+  "start": "9:47",
+  "text": "きゃっ!",
+  "translation": "Eek!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "きゃっ",
+    "base": "きゃっ",
+    "reading": "",
+    "gloss": "eek"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ }
+]

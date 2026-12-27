@@ -1,0 +1,1376 @@
+{
+ "361": {
+  "t": "Same goes for when you fall for someone, for example.",
+  "w": [
+   [
+    "例えば",
+    "for example"
+   ],
+   [
+    "好き",
+    "liked"
+   ],
+   [
+    "な",
+    "(na-adjective link)"
+   ],
+   [
+    "人",
+    "person"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "でき",
+    "to come about",
+    "できる"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "時",
+    "when"
+   ],
+   [
+    "も",
+    "also"
+   ],
+   [
+    "そう",
+    "so"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "けど",
+    "but"
+   ]
+  ]
+ },
+ "362": {
+  "t": "Ehh, well, well.",
+  "x": "えーまぁまぁ",
+  "w": [
+   [
+    "えー",
+    "ehh"
+   ],
+   [
+    "まぁまぁ",
+    "well, well"
+   ]
+  ]
+ },
+ "363": {
+  "t": "If you can't be honest…",
+  "x": "素直になれへんかったら",
+  "w": [
+   [
+    "素直",
+    "honest, open"
+   ],
+   [
+    "に",
+    "(become) …"
+   ],
+   [
+    "なれ",
+    "can become",
+    "なれる"
+   ],
+   [
+    "へん",
+    "not (Kansai)"
+   ],
+   [
+    "かっ",
+    "(past)"
+   ],
+   [
+    "たら",
+    "if"
+   ]
+  ]
+ },
+ "364": {
+  "t": "…you'll definitely regret it, or…",
+  "x": "絶対後悔するというか",
+  "w": [
+   [
+    "絶対",
+    "definitely"
+   ],
+   [
+    "後悔する",
+    "to regret"
+   ],
+   [
+    "というか",
+    "or rather"
+   ]
+  ]
+ },
+ "365": {
+  "t": "Well, the one thing I want to say…",
+  "x": "まぁ一つ言いたい事は",
+  "w": [
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "一つ",
+    "one"
+   ],
+   [
+    "言い",
+    "to say",
+    "言う"
+   ],
+   [
+    "たい",
+    "want to"
+   ],
+   [
+    "事",
+    "thing"
+   ],
+   [
+    "は",
+    "topic marker"
+   ]
+  ]
+ },
+ "366": {
+  "t": "…is I'm crazy happy right now…",
+  "w": [
+   [
+    "俺",
+    "I"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "今",
+    "now"
+   ],
+   [
+    "すげぇ",
+    "crazy (casual すごい)"
+   ],
+   [
+    "幸せ",
+    "happy"
+   ],
+   [
+    "な",
+    "is"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "で",
+    "so"
+   ],
+   [
+    "ね",
+    "you know"
+   ]
+  ]
+ },
+ "367": {
+  "t": "…so just live as you are!",
+  "w": [
+   [
+    "その",
+    "that"
+   ],
+   [
+    "まま",
+    "as is"
+   ],
+   [
+    "生きれ",
+    "to live",
+    "生きる"
+   ],
+   [
+    "ば",
+    "if"
+   ],
+   [
+    "いい",
+    "good"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "けど",
+    "but"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "368": {
+  "t": "Well, that's true!",
+  "x": "まぁそれはそうですよ！",
+  "w": [
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "それ",
+    "that"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "そう",
+    "so"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "よ",
+    "I tell you"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "369": {
+  "t": "Same goes for me!",
+  "x": "それは僕もそうですね！",
+  "w": [
+   [
+    "それ",
+    "that"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "僕",
+    "me"
+   ],
+   [
+    "も",
+    "too"
+   ],
+   [
+    "そう",
+    "so"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "370": {
+  "t": "All sorts of things have happened, but…",
+  "w": [
+   [
+    "色んな",
+    "all sorts of"
+   ],
+   [
+    "事",
+    "things"
+   ],
+   [
+    "あり",
+    "there are",
+    "ある"
+   ],
+   [
+    "まし",
+    "polite verb ending",
+    "ます"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "けども",
+    "but"
+   ]
+  ]
+ },
+ "371": {
+  "t": "…I got so much backlash that you all know about it…",
+  "x": "皆さんも知ってるぐらい僕は炎上しましたし",
+  "c": [
+   [
+    "炎上しました",
+    "to get flamed online, a backlash"
+   ]
+  ],
+  "w": [
+   [
+    "皆さん",
+    "everyone"
+   ],
+   [
+    "も",
+    "too"
+   ],
+   [
+    "知っ",
+    "to know",
+    "知る"
+   ],
+   [
+    "てる",
+    "is (…ing)"
+   ],
+   [
+    "ぐらい",
+    "to the extent"
+   ],
+   [
+    "僕",
+    "I"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "炎上し",
+    "to get flamed online",
+    "炎上する"
+   ],
+   [
+    "まし",
+    "polite verb ending",
+    "ます"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "し",
+    "and"
+   ]
+  ]
+ },
+ "372": {
+  "t": "…the fact that I got flamed…",
+  "w": [
+   [
+    "多分",
+    "probably"
+   ],
+   [
+    "僕",
+    "I"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "炎上し",
+    "to get flamed online",
+    "炎上する"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "っていうのは",
+    "the fact that"
+   ]
+  ]
+ },
+ "373": {
+  "t": "…I think most people probably know about it!",
+  "w": [
+   [
+    "ほとんど",
+    "most"
+   ],
+   [
+    "の",
+    "of"
+   ],
+   [
+    "人",
+    "people"
+   ],
+   [
+    "も",
+    "too"
+   ],
+   [
+    "知っ",
+    "to know",
+    "知る"
+   ],
+   [
+    "てる",
+    "is (…ing)"
+   ],
+   [
+    "と",
+    "(quoting)"
+   ],
+   [
+    "思う",
+    "to think"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "よね",
+    "you see"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "374": {
+  "t": "People who watch YouTube.",
+  "x": "YouTube見てる人",
+  "w": [
+   [
+    "YouTube",
+    "",
+    "YouTube",
+    "",
+    "name"
+   ],
+   [
+    "見",
+    "to watch",
+    "見る"
+   ],
+   [
+    "てる",
+    "is (…ing)"
+   ],
+   [
+    "人",
+    "people"
+   ]
+  ]
+ },
+ "375": {
+  "t": "All sorts of things happened, but…",
+  "w": [
+   [
+    "色んな",
+    "all sorts of"
+   ],
+   [
+    "事",
+    "things"
+   ],
+   [
+    "あり",
+    "there are",
+    "ある"
+   ],
+   [
+    "まし",
+    "polite verb ending",
+    "ます"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "けど",
+    "but"
+   ]
+  ]
+ },
+ "376": {
+  "t": "…that included!",
+  "c": [
+   [
+    "も含めて",
+    "including"
+   ]
+  ],
+  "w": [
+   [
+    "それ",
+    "that"
+   ],
+   [
+    "も",
+    "too"
+   ],
+   [
+    "含め",
+    "to include",
+    "含める"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "377": {
+  "t": "Honestly, it's fun!",
+  "w": [
+   [
+    "やっぱ",
+    "after all"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "面白い",
+    "fun, interesting"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "よね",
+    "you see"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "378": {
+  "t": "Fun is what makes me happy!",
+  "w": [
+   [
+    "面白い",
+    "fun"
+   ],
+   [
+    "の",
+    "thing"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "幸せ",
+    "happiness"
+   ],
+   [
+    "な",
+    "is"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "よね",
+    "you see"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "379": {
+  "t": "These ups and downs!",
+  "w": [
+   [
+    "この",
+    "these"
+   ],
+   [
+    "上下",
+    "ups and downs"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "380": {
+  "t": "So, well, me…",
+  "w": [
+   [
+    "だから",
+    "so"
+   ],
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "俺",
+    "me"
+   ],
+   [
+    "は",
+    "topic marker"
+   ]
+  ]
+ },
+ "381": {
+  "t": "…I'd be fine living the exact same life again…",
+  "w": [
+   [
+    "もう",
+    "(once) more"
+   ],
+   [
+    "1"
+   ],
+   [
+    "回",
+    "time"
+   ],
+   [
+    "同じ",
+    "same"
+   ],
+   [
+    "人生",
+    "life"
+   ],
+   [
+    "歩ん",
+    "to walk (a path in life)",
+    "歩む"
+   ],
+   [
+    "で",
+    "(te-form)"
+   ],
+   [
+    "も",
+    "even if"
+   ],
+   [
+    "いい",
+    "fine"
+   ],
+   [
+    "かな",
+    "I think"
+   ],
+   [
+    "って",
+    "(quoting)"
+   ]
+  ]
+ },
+ "382": {
+  "t": "…that's how fulfilling my life is right now.",
+  "c": [
+   [
+    "思うぐらい",
+    "to the point I think"
+   ]
+  ],
+  "w": [
+   [
+    "思う",
+    "to think"
+   ],
+   [
+    "ぐらい",
+    "to the extent"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "今",
+    "now"
+   ],
+   [
+    "の",
+    "(links to noun)"
+   ],
+   [
+    "人生",
+    "life"
+   ],
+   [
+    "を",
+    "object marker"
+   ],
+   [
+    "充実し",
+    "to be fulfilling",
+    "充実する"
+   ],
+   [
+    "てる",
+    "is (…ing)"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "で",
+    "so"
+   ]
+  ]
+ },
+ "383": {
+  "t": "So, what I want to tell my high-school self…",
+  "w": [
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "高校生",
+    "high schooler"
+   ],
+   [
+    "の",
+    "(links to noun)"
+   ],
+   [
+    "自分",
+    "self"
+   ],
+   [
+    "に",
+    "to"
+   ],
+   [
+    "伝え",
+    "to tell",
+    "伝える"
+   ],
+   [
+    "たい",
+    "want to"
+   ],
+   [
+    "事",
+    "thing"
+   ],
+   [
+    "は",
+    "topic marker"
+   ]
+  ]
+ },
+ "384": {
+  "t": "…there isn't really anything!",
+  "w": [
+   [
+    "あんまり",
+    "not really"
+   ],
+   [
+    "無い",
+    "there isn't"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "385": {
+  "t": "It's kind of hard to say.",
+  "w": [
+   [
+    "なんか",
+    "kind of"
+   ],
+   [
+    "微妙",
+    "hard to say, iffy"
+   ],
+   [
+    "な",
+    "is"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "よね",
+    "you see"
+   ]
+  ]
+ },
+ "386": {
+  "t": "Isn't it because of what you did that you're where you are? (subtitle unclear)",
+  "x": "その行動しとったから今があるんちゃうか？",
+  "w": [
+   [
+    "その",
+    "that"
+   ],
+   [
+    "行動し",
+    "to act",
+    "行動する"
+   ],
+   [
+    "とっ",
+    "was (…ing) (Kansai)",
+    "とる"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "から",
+    "because"
+   ],
+   [
+    "今",
+    "now"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "ちゃう",
+    "isn't it (Kansai for 違う)"
+   ],
+   [
+    "か",
+    "question"
+   ],
+   [
+    "？"
+   ]
+  ]
+ },
+ "387": {
+  "t": "Precisely because you played around that much…",
+  "x": "そんだけ遊んだからこそ",
+  "c": [
+   [
+    "からこそ",
+    "precisely because"
+   ]
+  ],
+  "w": [
+   [
+    "そんだけ",
+    "that much (casual それだけ)"
+   ],
+   [
+    "遊ん",
+    "to play around",
+    "遊ぶ"
+   ],
+   [
+    "だ",
+    "past tense"
+   ],
+   [
+    "からこそ",
+    "precisely because"
+   ]
+  ]
+ },
+ "388": {
+  "t": "Yeah, that seems likely! (subtitle unclear)",
+  "x": "そりゃあ、ありそう！",
+  "w": [
+   [
+    "そりゃあ",
+    "well sure (casual それは)"
+   ],
+   [
+    "、"
+   ],
+   [
+    "あり",
+    "there is",
+    "ある"
+   ],
+   [
+    "そう",
+    "seems"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "389": {
+  "t": "Because I played around, now this much…",
+  "w": [
+   [
+    "遊ん",
+    "to play around",
+    "遊ぶ"
+   ],
+   [
+    "で",
+    "(te-form)"
+   ],
+   [
+    "き",
+    "(have been)",
+    "くる"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "から",
+    "because"
+   ],
+   [
+    "今",
+    "now"
+   ],
+   [
+    "こんだけ",
+    "this much (casual これだけ)"
+   ]
+  ]
+ },
+ "390": {
+  "t": "…maybe that's why I can talk like this, possibly.",
+  "x": "喋れるんかもしれんし、もしかしたら",
+  "w": [
+   [
+    "喋れる",
+    "can talk",
+    "喋る"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "かもしれん",
+    "might (Kansai)"
+   ],
+   [
+    "し",
+    "and"
+   ],
+   [
+    "、"
+   ],
+   [
+    "もしかしたら",
+    "possibly"
+   ]
+  ]
+ },
+ "391": {
+  "t": "I can't know that, though.",
+  "x": "それは分かんないんですけど",
+  "w": [
+   [
+    "それ",
+    "that"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "分かん",
+    "to know (casual)",
+    "分かる"
+   ],
+   [
+    "ない",
+    "not"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "けど",
+    "but"
+   ]
+  ]
+ },
+ "392": {
+  "t": "You guys, in the comments… (subtitle unclear)",
+  "x": "皆さんもコメント欄で",
+  "w": [
+   [
+    "皆さん",
+    "everyone"
+   ],
+   [
+    "も",
+    "too"
+   ],
+   [
+    "コメント欄",
+    "comments section"
+   ],
+   [
+    "で",
+    "in"
+   ]
+  ]
+ },
+ "393": {
+  "t": "…what you'd tell your high-school self…",
+  "w": [
+   [
+    "高校生",
+    "high schooler"
+   ],
+   [
+    "の",
+    "(links to noun)"
+   ],
+   [
+    "自分",
+    "self"
+   ],
+   [
+    "に",
+    "to"
+   ],
+   [
+    "伝え",
+    "to tell",
+    "伝える"
+   ],
+   [
+    "たい",
+    "want to"
+   ],
+   [
+    "事",
+    "thing"
+   ]
+  ]
+ },
+ "394": {
+  "t": "…write it in the comments!",
+  "w": [
+   [
+    "コメント欄",
+    "comments section"
+   ],
+   [
+    "に",
+    "in"
+   ],
+   [
+    "書い",
+    "to write",
+    "書く"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "ください",
+    "please"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "395": {
+  "t": "Because I'm curious what kind of stuff there'll be. (subtitle unclear)",
+  "x": "逆にどんなんあるんかって気になるんで",
+  "w": [
+   [
+    "逆",
+    "reverse"
+   ],
+   [
+    "に",
+    "-ly (in turn)"
+   ],
+   [
+    "どんなん",
+    "what kind of thing (Kansai)"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "か",
+    "question"
+   ],
+   [
+    "って",
+    "(quoting)"
+   ],
+   [
+    "気",
+    "mind"
+   ],
+   [
+    "に",
+    "(on)"
+   ],
+   [
+    "なる",
+    "to become (気になる = curious)"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "で",
+    "so"
+   ]
+  ]
+ },
+ "396": {
+  "t": "It might be a good chance, right?",
+  "w": [
+   [
+    "いい",
+    "good"
+   ],
+   [
+    "機会",
+    "opportunity"
+   ],
+   [
+    "も",
+    "also"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "じゃない",
+    "isn't it"
+   ],
+   [
+    "かな",
+    "I wonder"
+   ],
+   [
+    "?"
+   ]
+  ]
+ },
+ "397": {
+  "t": "Like on Twitter and that. (subtitle unclear)",
+  "x": "Twitterみたいな感じでね",
+  "w": [
+   [
+    "Twitter",
+    "",
+    "Twitter",
+    "",
+    "name"
+   ],
+   [
+    "みたいな",
+    "like"
+   ],
+   [
+    "感じ",
+    "feel"
+   ],
+   [
+    "で",
+    "in"
+   ],
+   [
+    "ね",
+    "you know"
+   ]
+  ]
+ },
+ "398": {
+  "t": "If you're interested, write one.",
+  "w": [
+   [
+    "もし",
+    "if"
+   ],
+   [
+    "興味",
+    "interest"
+   ],
+   [
+    "あっ",
+    "there is",
+    "ある"
+   ],
+   [
+    "たら",
+    "if"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "書い",
+    "to write",
+    "書く"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "ください",
+    "please"
+   ]
+  ]
+ },
+ "399": {
+  "t": "OK, so that's about it.",
+  "w": [
+   [
+    "はい",
+    "OK"
+   ],
+   [
+    "そんな",
+    "that"
+   ],
+   [
+    "感じ",
+    "kind of way"
+   ],
+   [
+    "で",
+    "with"
+   ]
+  ]
+ },
+ "400": {
+  "t": "If you thought this was fun…",
+  "x": "面白いと思ったら",
+  "w": [
+   [
+    "面白い",
+    "fun, interesting"
+   ],
+   [
+    "と",
+    "(quoting)"
+   ],
+   [
+    "思っ",
+    "to think",
+    "思う"
+   ],
+   [
+    "たら",
+    "if"
+   ]
+  ]
+ }
+}

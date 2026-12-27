@@ -1,0 +1,457 @@
+{
+ "401": {
+  "t": "…please subscribe to the channel!",
+  "c": [
+   [
+    "チャンネル登録",
+    "subscribing to a channel"
+   ]
+  ],
+  "w": [
+   [
+    "チャンネル登録",
+    "channel subscription"
+   ],
+   [
+    "お願いし",
+    "to ask (please)",
+    "お願いする"
+   ],
+   [
+    "ます",
+    "polite verb ending"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "402": {
+  "t": "And if you like, hit the like button too!",
+  "w": [
+   [
+    "よかったら",
+    "if you like"
+   ],
+   [
+    "グッドボタン",
+    "like button"
+   ],
+   [
+    "も",
+    "too"
+   ],
+   [
+    "是非",
+    "by all means, please"
+   ]
+  ]
+ },
+ "403": {
+  "t": "If you follow me on Twitter… (subtitle unclear)",
+  "x": "Twitterフォローしてくれたら",
+  "w": [
+   [
+    "Twitter",
+    "",
+    "Twitter",
+    "",
+    "name"
+   ],
+   [
+    "フォロー",
+    "follow"
+   ],
+   [
+    "し",
+    "to do",
+    "する"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "くれ",
+    "(do) for me",
+    "くれる"
+   ],
+   [
+    "たら",
+    "if"
+   ]
+  ]
+ },
+ "404": {
+  "t": "…I'm doing a fan club and all sorts, so…",
+  "w": [
+   [
+    "ファンクラブ",
+    "fan club"
+   ],
+   [
+    "色々",
+    "all sorts"
+   ],
+   [
+    "やっ",
+    "to do",
+    "やる"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "ます",
+    "polite verb ending"
+   ],
+   [
+    "ので",
+    "so"
+   ]
+  ]
+ },
+ "405": {
+  "t": "…check it out! (subtitle unclear)",
+  "x": "見てってください！",
+  "w": [
+   [
+    "見",
+    "to look",
+    "見る"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "って",
+    "(go on and) (casual ていって)"
+   ],
+   [
+    "ください",
+    "please"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "406": {
+  "t": "Well then, that's it for this time!",
+  "x": "それでは今回はこれで終わります！",
+  "w": [
+   [
+    "それでは",
+    "well then"
+   ],
+   [
+    "今回",
+    "this time"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "これ",
+    "this"
+   ],
+   [
+    "で",
+    "with"
+   ],
+   [
+    "終わり",
+    "to end",
+    "終わる"
+   ],
+   [
+    "ます",
+    "polite verb ending"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "407": {
+  "t": "Thank you very much!",
+  "w": [
+   [
+    "ありがとうございました",
+    "thank you very much"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "408": {
+  "t": "By the way, Meijin… (name unclear in the subtitles)",
+  "w": [
+   [
+    "ちなみに",
+    "by the way"
+   ],
+   [
+    "名人",
+    "name: Meijin? (a crew member; the subtitle may be wrong)",
+    "名人",
+    "めいじん",
+    "name"
+   ],
+   [
+    "に",
+    "to"
+   ]
+  ]
+ },
+ "409": {
+  "t": "Got anything you'd tell your high-school self?",
+  "x": "何か、高校生の自分に伝えたい事ある？",
+  "w": [
+   [
+    "何か",
+    "anything"
+   ],
+   [
+    "、"
+   ],
+   [
+    "高校生",
+    "high schooler"
+   ],
+   [
+    "の",
+    "(links to noun)"
+   ],
+   [
+    "自分",
+    "self"
+   ],
+   [
+    "に",
+    "to"
+   ],
+   [
+    "伝え",
+    "to tell",
+    "伝える"
+   ],
+   [
+    "たい",
+    "want to"
+   ],
+   [
+    "事",
+    "thing"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "？"
+   ]
+  ]
+ },
+ "410": {
+  "t": "Anything you'd tell high-school you? (subtitle unclear)",
+  "x": "高校生のお前に伝えたい事ある？",
+  "w": [
+   [
+    "高校生",
+    "high schooler"
+   ],
+   [
+    "の",
+    "(links to noun)"
+   ],
+   [
+    "お前",
+    "you"
+   ],
+   [
+    "に",
+    "to"
+   ],
+   [
+    "伝え",
+    "to tell",
+    "伝える"
+   ],
+   [
+    "たい",
+    "want to"
+   ],
+   [
+    "事",
+    "thing"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "？"
+   ]
+  ]
+ },
+ "411": {
+  "t": "You've been listening to it all this time, after all.",
+  "x": "さっきも散々聞いとったわけやから",
+  "c": [
+   [
+    "わけやから",
+    "after all, since (Kansai)"
+   ]
+  ],
+  "w": [
+   [
+    "さっき",
+    "a moment ago"
+   ],
+   [
+    "も",
+    "also"
+   ],
+   [
+    "散々",
+    "plenty, at length"
+   ],
+   [
+    "聞い",
+    "to listen",
+    "聞く"
+   ],
+   [
+    "とっ",
+    "was (…ing) (Kansai)",
+    "とる"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "わけ",
+    "the case"
+   ],
+   [
+    "や",
+    "is (Kansai for だ)"
+   ],
+   [
+    "から",
+    "since"
+   ]
+  ]
+ },
+ "412": {
+  "t": "That's true!",
+  "w": [
+   [
+    "確か",
+    "certain"
+   ],
+   [
+    "に",
+    "-ly"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "413": {
+  "t": "Meijin, you've definitely got something!",
+  "w": [
+   [
+    "名人",
+    "name: Meijin? (a crew member; the subtitle may be wrong)",
+    "名人",
+    "めいじん",
+    "name"
+   ],
+   [
+    "絶対",
+    "definitely"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "やろ",
+    "surely (Kansai for だろう)"
+   ],
+   [
+    "何か",
+    "something"
+   ],
+   [
+    "!"
+   ]
+  ]
+ },
+ "414": {
+  "t": "Anything you'd tell high-school you? (subtitle unclear)",
+  "x": "高校生のお前に伝えたい事ある？",
+  "w": [
+   [
+    "高校生",
+    "high schooler"
+   ],
+   [
+    "の",
+    "(links to noun)"
+   ],
+   [
+    "お前",
+    "you"
+   ],
+   [
+    "に",
+    "to"
+   ],
+   [
+    "伝え",
+    "to tell",
+    "伝える"
+   ],
+   [
+    "たい",
+    "want to"
+   ],
+   [
+    "事",
+    "thing"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "？"
+   ]
+  ]
+ },
+ "415": {
+  "t": "Eek!",
+  "w": [
+   [
+    "きゃっ",
+    "eek"
+   ],
+   [
+    "!"
+   ]
+  ]
+ }
+}

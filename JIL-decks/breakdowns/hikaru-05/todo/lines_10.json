@@ -1,0 +1,2052 @@
+[
+ {
+  "id": 361,
+  "start": "8:11",
+  "text": "例えば好きな人ができた時もそうですけど",
+  "translation": "Same goes for when you fall for someone, for example.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "例えば",
+    "base": "例えば",
+    "reading": "たとえば",
+    "gloss": "for example"
+   },
+   {
+    "text": "好き",
+    "base": "好き",
+    "reading": "すき",
+    "gloss": "liked"
+   },
+   {
+    "text": "な",
+    "base": "な",
+    "reading": "",
+    "gloss": "(na-adjective link)"
+   },
+   {
+    "text": "人",
+    "base": "人",
+    "reading": "ひと",
+    "gloss": "person"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "でき",
+    "base": "できる",
+    "reading": "",
+    "gloss": "to come about"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "時",
+    "base": "時",
+    "reading": "じ",
+    "gloss": "when"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "also"
+   },
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   }
+  ]
+ },
+ {
+  "id": 362,
+  "start": "8:13",
+  "text": "えーまぁまぁ",
+  "translation": "Ehh, well, well.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "えー",
+    "base": "えー",
+    "reading": "",
+    "gloss": "ehh"
+   },
+   {
+    "text": "まぁまぁ",
+    "base": "まぁまぁ",
+    "reading": "",
+    "gloss": "well, well"
+   }
+  ]
+ },
+ {
+  "id": 363,
+  "start": "8:13",
+  "text": "素直になれへんかったら",
+  "translation": "If you can't be honest…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "素直",
+    "base": "素直",
+    "reading": "すなお",
+    "gloss": "honest, open"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "(become) …"
+   },
+   {
+    "text": "なれ",
+    "base": "なれる",
+    "reading": "",
+    "gloss": "can become"
+   },
+   {
+    "text": "へん",
+    "base": "へん",
+    "reading": "",
+    "gloss": "not (Kansai)"
+   },
+   {
+    "text": "かっ",
+    "base": "かっ",
+    "reading": "",
+    "gloss": "(past)"
+   },
+   {
+    "text": "たら",
+    "base": "たら",
+    "reading": "",
+    "gloss": "if"
+   }
+  ]
+ },
+ {
+  "id": 364,
+  "start": "8:14",
+  "text": "絶対後悔するというか",
+  "translation": "…you'll definitely regret it, or…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "絶対",
+    "base": "絶対",
+    "reading": "ぜったい",
+    "gloss": "definitely"
+   },
+   {
+    "text": "後悔する",
+    "base": "後悔する",
+    "reading": "こうかいする",
+    "gloss": "to regret"
+   },
+   {
+    "text": "というか",
+    "base": "というか",
+    "reading": "",
+    "gloss": "or rather"
+   }
+  ]
+ },
+ {
+  "id": 365,
+  "start": "8:16",
+  "text": "まぁ一つ言いたい事は",
+  "translation": "Well, the one thing I want to say…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "まぁ",
+    "base": "まぁ",
+    "reading": "",
+    "gloss": "well"
+   },
+   {
+    "text": "一つ",
+    "base": "一つ",
+    "reading": "ひとつ",
+    "gloss": "one"
+   },
+   {
+    "text": "言い",
+    "base": "言う",
+    "reading": "いい",
+    "gloss": "to say"
+   },
+   {
+    "text": "たい",
+    "base": "たい",
+    "reading": "",
+    "gloss": "want to"
+   },
+   {
+    "text": "事",
+    "base": "事",
+    "reading": "こと",
+    "gloss": "thing"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   }
+  ]
+ },
+ {
+  "id": 366,
+  "start": "8:17",
+  "text": "俺は今すげぇ幸せなんでね",
+  "translation": "…is I'm crazy happy right now…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "俺",
+    "base": "俺",
+    "reading": "おれ",
+    "gloss": "I"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "今",
+    "base": "今",
+    "reading": "いま",
+    "gloss": "now"
+   },
+   {
+    "text": "すげぇ",
+    "base": "すげぇ",
+    "reading": "",
+    "gloss": "crazy (casual すごい)"
+   },
+   {
+    "text": "幸せ",
+    "base": "幸せ",
+    "reading": "しあわせ",
+    "gloss": "happy"
+   },
+   {
+    "text": "な",
+    "base": "な",
+    "reading": "",
+    "gloss": "is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   }
+  ]
+ },
+ {
+  "id": 367,
+  "start": "8:19",
+  "text": "そのまま生きればいいですけどね!",
+  "translation": "…so just live as you are!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "まま",
+    "base": "まま",
+    "reading": "",
+    "gloss": "as is"
+   },
+   {
+    "text": "生きれ",
+    "base": "生きる",
+    "reading": "いきれ",
+    "gloss": "to live"
+   },
+   {
+    "text": "ば",
+    "base": "ば",
+    "reading": "",
+    "gloss": "if"
+   },
+   {
+    "text": "いい",
+    "base": "いい",
+    "reading": "",
+    "gloss": "good"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 368,
+  "start": "8:21",
+  "text": "まぁそれはそうですよ！",
+  "translation": "Well, that's true!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "まぁ",
+    "base": "まぁ",
+    "reading": "",
+    "gloss": "well"
+   },
+   {
+    "text": "それ",
+    "base": "それ",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よ",
+    "base": "よ",
+    "reading": "",
+    "gloss": "I tell you"
+   },
+   {
+    "text": "！",
+    "base": "！",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 369,
+  "start": "8:23",
+  "text": "それは僕もそうですね！",
+  "translation": "Same goes for me!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "それ",
+    "base": "それ",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "僕",
+    "base": "僕",
+    "reading": "ぼく",
+    "gloss": "me"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "too"
+   },
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "！",
+    "base": "！",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 370,
+  "start": "8:24",
+  "text": "色んな事ありましたけども",
+  "translation": "All sorts of things have happened, but…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "色んな",
+    "base": "色んな",
+    "reading": "いろんな",
+    "gloss": "all sorts of"
+   },
+   {
+    "text": "事",
+    "base": "事",
+    "reading": "こと",
+    "gloss": "things"
+   },
+   {
+    "text": "あり",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there are"
+   },
+   {
+    "text": "まし",
+    "base": "ます",
+    "reading": "",
+    "gloss": "polite verb ending"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "けども",
+    "base": "けども",
+    "reading": "",
+    "gloss": "but"
+   }
+  ]
+ },
+ {
+  "id": 371,
+  "start": "8:26",
+  "text": "皆さんも知ってるぐらい僕は炎上しましたし",
+  "translation": "…I got so much backlash that you all know about it…",
+  "chunks": [
+   {
+    "text": "炎上しました",
+    "meaning": "to get flamed online, a backlash"
+   }
+  ],
+  "words": [
+   {
+    "text": "皆さん",
+    "base": "皆さん",
+    "reading": "みなさん",
+    "gloss": "everyone"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "too"
+   },
+   {
+    "text": "知っ",
+    "base": "知る",
+    "reading": "しっ",
+    "gloss": "to know"
+   },
+   {
+    "text": "てる",
+    "base": "てる",
+    "reading": "",
+    "gloss": "is (…ing)"
+   },
+   {
+    "text": "ぐらい",
+    "base": "ぐらい",
+    "reading": "",
+    "gloss": "to the extent"
+   },
+   {
+    "text": "僕",
+    "base": "僕",
+    "reading": "ぼく",
+    "gloss": "I"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "炎上し",
+    "base": "炎上する",
+    "reading": "えんじょうし",
+    "gloss": "to get flamed online"
+   },
+   {
+    "text": "まし",
+    "base": "ます",
+    "reading": "",
+    "gloss": "polite verb ending"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "し",
+    "base": "し",
+    "reading": "",
+    "gloss": "and"
+   }
+  ]
+ },
+ {
+  "id": 372,
+  "start": "8:28",
+  "text": "多分僕が炎上したっていうのは",
+  "translation": "…the fact that I got flamed…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "多分",
+    "base": "多分",
+    "reading": "たぶん",
+    "gloss": "probably"
+   },
+   {
+    "text": "僕",
+    "base": "僕",
+    "reading": "ぼく",
+    "gloss": "I"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "炎上し",
+    "base": "炎上する",
+    "reading": "えんじょうし",
+    "gloss": "to get flamed online"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "っていうのは",
+    "base": "っていうのは",
+    "reading": "",
+    "gloss": "the fact that"
+   }
+  ]
+ },
+ {
+  "id": 373,
+  "start": "8:29",
+  "text": "ほとんどの人も知ってると思うんですよね!",
+  "translation": "…I think most people probably know about it!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "ほとんど",
+    "base": "ほとんど",
+    "reading": "",
+    "gloss": "most"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "of"
+   },
+   {
+    "text": "人",
+    "base": "人",
+    "reading": "ひと",
+    "gloss": "people"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "too"
+   },
+   {
+    "text": "知っ",
+    "base": "知る",
+    "reading": "しっ",
+    "gloss": "to know"
+   },
+   {
+    "text": "てる",
+    "base": "てる",
+    "reading": "",
+    "gloss": "is (…ing)"
+   },
+   {
+    "text": "と",
+    "base": "と",
+    "reading": "",
+    "gloss": "(quoting)"
+   },
+   {
+    "text": "思う",
+    "base": "思う",
+    "reading": "おもう",
+    "gloss": "to think"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よね",
+    "base": "よね",
+    "reading": "",
+    "gloss": "you see"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 374,
+  "start": "8:31",
+  "text": "YouTube見てる人",
+  "translation": "People who watch YouTube.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "YouTube",
+    "base": "YouTube",
+    "reading": "",
+    "gloss": "",
+    "name": true
+   },
+   {
+    "text": "見",
+    "base": "見る",
+    "reading": "み",
+    "gloss": "to watch"
+   },
+   {
+    "text": "てる",
+    "base": "てる",
+    "reading": "",
+    "gloss": "is (…ing)"
+   },
+   {
+    "text": "人",
+    "base": "人",
+    "reading": "ひと",
+    "gloss": "people"
+   }
+  ]
+ },
+ {
+  "id": 375,
+  "start": "8:31",
+  "text": "色んな事ありましたけど",
+  "translation": "All sorts of things happened, but…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "色んな",
+    "base": "色んな",
+    "reading": "いろんな",
+    "gloss": "all sorts of"
+   },
+   {
+    "text": "事",
+    "base": "事",
+    "reading": "こと",
+    "gloss": "things"
+   },
+   {
+    "text": "あり",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there are"
+   },
+   {
+    "text": "まし",
+    "base": "ます",
+    "reading": "",
+    "gloss": "polite verb ending"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   }
+  ]
+ },
+ {
+  "id": 376,
+  "start": "8:32",
+  "text": "それも含めてね!",
+  "translation": "…that included!",
+  "chunks": [
+   {
+    "text": "も含めて",
+    "meaning": "including"
+   }
+  ],
+  "words": [
+   {
+    "text": "それ",
+    "base": "それ",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "too"
+   },
+   {
+    "text": "含め",
+    "base": "含める",
+    "reading": "ふくめ",
+    "gloss": "to include"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 377,
+  "start": "8:34",
+  "text": "やっぱね面白いんですよね!",
+  "translation": "Honestly, it's fun!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "やっぱ",
+    "base": "やっぱ",
+    "reading": "",
+    "gloss": "after all"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "面白い",
+    "base": "面白い",
+    "reading": "おもしろい",
+    "gloss": "fun, interesting"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よね",
+    "base": "よね",
+    "reading": "",
+    "gloss": "you see"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 378,
+  "start": "8:35",
+  "text": "面白いのが幸せなんですよね!",
+  "translation": "Fun is what makes me happy!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "面白い",
+    "base": "面白い",
+    "reading": "おもしろい",
+    "gloss": "fun"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "thing"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "幸せ",
+    "base": "幸せ",
+    "reading": "しあわせ",
+    "gloss": "happiness"
+   },
+   {
+    "text": "な",
+    "base": "な",
+    "reading": "",
+    "gloss": "is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よね",
+    "base": "よね",
+    "reading": "",
+    "gloss": "you see"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 379,
+  "start": "8:37",
+  "text": "この上下が!",
+  "translation": "These ups and downs!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "この",
+    "base": "この",
+    "reading": "",
+    "gloss": "these"
+   },
+   {
+    "text": "上下",
+    "base": "上下",
+    "reading": "じょうげ",
+    "gloss": "ups and downs"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 380,
+  "start": "8:37",
+  "text": "だからまぁ俺は",
+  "translation": "So, well, me…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "だから",
+    "base": "だから",
+    "reading": "",
+    "gloss": "so"
+   },
+   {
+    "text": "まぁ",
+    "base": "まぁ",
+    "reading": "",
+    "gloss": "well"
+   },
+   {
+    "text": "俺",
+    "base": "俺",
+    "reading": "おれ",
+    "gloss": "me"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   }
+  ]
+ },
+ {
+  "id": 381,
+  "start": "8:38",
+  "text": "もう1回同じ人生歩んでもいいかなって",
+  "translation": "…I'd be fine living the exact same life again…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "もう",
+    "base": "もう",
+    "reading": "",
+    "gloss": "(once) more"
+   },
+   {
+    "text": "1",
+    "base": "1",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "回",
+    "base": "回",
+    "reading": "かい",
+    "gloss": "time"
+   },
+   {
+    "text": "同じ",
+    "base": "同じ",
+    "reading": "おなじ",
+    "gloss": "same"
+   },
+   {
+    "text": "人生",
+    "base": "人生",
+    "reading": "じんせい",
+    "gloss": "life"
+   },
+   {
+    "text": "歩ん",
+    "base": "歩む",
+    "reading": "あゆん",
+    "gloss": "to walk (a path in life)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "even if"
+   },
+   {
+    "text": "いい",
+    "base": "いい",
+    "reading": "",
+    "gloss": "fine"
+   },
+   {
+    "text": "かな",
+    "base": "かな",
+    "reading": "",
+    "gloss": "I think"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "(quoting)"
+   }
+  ]
+ },
+ {
+  "id": 382,
+  "start": "8:40",
+  "text": "思うぐらいね今の人生を充実してるんで",
+  "translation": "…that's how fulfilling my life is right now.",
+  "chunks": [
+   {
+    "text": "思うぐらい",
+    "meaning": "to the point I think"
+   }
+  ],
+  "words": [
+   {
+    "text": "思う",
+    "base": "思う",
+    "reading": "おもう",
+    "gloss": "to think"
+   },
+   {
+    "text": "ぐらい",
+    "base": "ぐらい",
+    "reading": "",
+    "gloss": "to the extent"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "今",
+    "base": "今",
+    "reading": "いま",
+    "gloss": "now"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "(links to noun)"
+   },
+   {
+    "text": "人生",
+    "base": "人生",
+    "reading": "じんせい",
+    "gloss": "life"
+   },
+   {
+    "text": "を",
+    "base": "を",
+    "reading": "",
+    "gloss": "object marker"
+   },
+   {
+    "text": "充実し",
+    "base": "充実する",
+    "reading": "じゅうじつし",
+    "gloss": "to be fulfilling"
+   },
+   {
+    "text": "てる",
+    "base": "てる",
+    "reading": "",
+    "gloss": "is (…ing)"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "so"
+   }
+  ]
+ },
+ {
+  "id": 383,
+  "start": "8:42",
+  "text": "まぁ高校生の自分に伝えたい事は",
+  "translation": "So, what I want to tell my high-school self…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "まぁ",
+    "base": "まぁ",
+    "reading": "",
+    "gloss": "well"
+   },
+   {
+    "text": "高校生",
+    "base": "高校生",
+    "reading": "こうこうせい",
+    "gloss": "high schooler"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "(links to noun)"
+   },
+   {
+    "text": "自分",
+    "base": "自分",
+    "reading": "じぶん",
+    "gloss": "self"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   },
+   {
+    "text": "伝え",
+    "base": "伝える",
+    "reading": "つたえ",
+    "gloss": "to tell"
+   },
+   {
+    "text": "たい",
+    "base": "たい",
+    "reading": "",
+    "gloss": "want to"
+   },
+   {
+    "text": "事",
+    "base": "事",
+    "reading": "こと",
+    "gloss": "thing"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   }
+  ]
+ },
+ {
+  "id": 384,
+  "start": "8:44",
+  "text": "あんまり無いですね!",
+  "translation": "…there isn't really anything!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "あんまり",
+    "base": "あんまり",
+    "reading": "",
+    "gloss": "not really"
+   },
+   {
+    "text": "無い",
+    "base": "無い",
+    "reading": "ない",
+    "gloss": "there isn't"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 385,
+  "start": "8:47",
+  "text": "なんか微妙なんですよね",
+  "translation": "It's kind of hard to say.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "なんか",
+    "base": "なんか",
+    "reading": "",
+    "gloss": "kind of"
+   },
+   {
+    "text": "微妙",
+    "base": "微妙",
+    "reading": "びみょう",
+    "gloss": "hard to say, iffy"
+   },
+   {
+    "text": "な",
+    "base": "な",
+    "reading": "",
+    "gloss": "is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "よね",
+    "base": "よね",
+    "reading": "",
+    "gloss": "you see"
+   }
+  ]
+ },
+ {
+  "id": 386,
+  "start": "8:48",
+  "text": "その行動しとったから今があるんちゃうか？",
+  "translation": "Isn't it because of what you did that you're where you are? (subtitle unclear)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "その",
+    "base": "その",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "行動し",
+    "base": "行動する",
+    "reading": "こうどうし",
+    "gloss": "to act"
+   },
+   {
+    "text": "とっ",
+    "base": "とる",
+    "reading": "",
+    "gloss": "was (…ing) (Kansai)"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "から",
+    "base": "から",
+    "reading": "",
+    "gloss": "because"
+   },
+   {
+    "text": "今",
+    "base": "今",
+    "reading": "いま",
+    "gloss": "now"
+   },
+   {
+    "text": "が",
+    "base": "が",
+    "reading": "",
+    "gloss": "subject marker"
+   },
+   {
+    "text": "ある",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "ちゃう",
+    "base": "ちゃう",
+    "reading": "",
+    "gloss": "isn't it (Kansai for 違う)"
+   },
+   {
+    "text": "か",
+    "base": "か",
+    "reading": "",
+    "gloss": "question"
+   },
+   {
+    "text": "？",
+    "base": "？",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 387,
+  "start": "8:49",
+  "text": "そんだけ遊んだからこそ",
+  "translation": "Precisely because you played around that much…",
+  "chunks": [
+   {
+    "text": "からこそ",
+    "meaning": "precisely because"
+   }
+  ],
+  "words": [
+   {
+    "text": "そんだけ",
+    "base": "そんだけ",
+    "reading": "",
+    "gloss": "that much (casual それだけ)"
+   },
+   {
+    "text": "遊ん",
+    "base": "遊ぶ",
+    "reading": "あそん",
+    "gloss": "to play around"
+   },
+   {
+    "text": "だ",
+    "base": "だ",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "からこそ",
+    "base": "からこそ",
+    "reading": "",
+    "gloss": "precisely because"
+   }
+  ]
+ },
+ {
+  "id": 388,
+  "start": "8:51",
+  "text": "そりゃあ、ありそう！",
+  "translation": "Yeah, that seems likely! (subtitle unclear)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "そりゃあ",
+    "base": "そりゃあ",
+    "reading": "",
+    "gloss": "well sure (casual それは)"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "あり",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "そう",
+    "base": "そう",
+    "reading": "",
+    "gloss": "seems"
+   },
+   {
+    "text": "！",
+    "base": "！",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 389,
+  "start": "8:53",
+  "text": "遊んできたから今こんだけ",
+  "translation": "Because I played around, now this much…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "遊ん",
+    "base": "遊ぶ",
+    "reading": "あそん",
+    "gloss": "to play around"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "き",
+    "base": "くる",
+    "reading": "",
+    "gloss": "(have been)"
+   },
+   {
+    "text": "た",
+    "base": "た",
+    "reading": "",
+    "gloss": "past tense"
+   },
+   {
+    "text": "から",
+    "base": "から",
+    "reading": "",
+    "gloss": "because"
+   },
+   {
+    "text": "今",
+    "base": "今",
+    "reading": "いま",
+    "gloss": "now"
+   },
+   {
+    "text": "こんだけ",
+    "base": "こんだけ",
+    "reading": "",
+    "gloss": "this much (casual これだけ)"
+   }
+  ]
+ },
+ {
+  "id": 390,
+  "start": "8:54",
+  "text": "喋れるんかもしれんし、もしかしたら",
+  "translation": "…maybe that's why I can talk like this, possibly.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "喋れる",
+    "base": "喋る",
+    "reading": "しゃべれる",
+    "gloss": "can talk"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "かもしれん",
+    "base": "かもしれん",
+    "reading": "",
+    "gloss": "might (Kansai)"
+   },
+   {
+    "text": "し",
+    "base": "し",
+    "reading": "",
+    "gloss": "and"
+   },
+   {
+    "text": "、",
+    "base": "、",
+    "reading": "",
+    "gloss": ""
+   },
+   {
+    "text": "もしかしたら",
+    "base": "もしかしたら",
+    "reading": "",
+    "gloss": "possibly"
+   }
+  ]
+ },
+ {
+  "id": 391,
+  "start": "8:56",
+  "text": "それは分かんないんですけど",
+  "translation": "I can't know that, though.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "それ",
+    "base": "それ",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "は",
+    "base": "は",
+    "reading": "",
+    "gloss": "topic marker"
+   },
+   {
+    "text": "分かん",
+    "base": "分かる",
+    "reading": "わかん",
+    "gloss": "to know (casual)"
+   },
+   {
+    "text": "ない",
+    "base": "ない",
+    "reading": "",
+    "gloss": "not"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "です",
+    "base": "です",
+    "reading": "",
+    "gloss": "is (polite)"
+   },
+   {
+    "text": "けど",
+    "base": "けど",
+    "reading": "",
+    "gloss": "but"
+   }
+  ]
+ },
+ {
+  "id": 392,
+  "start": "8:57",
+  "text": "皆さんもコメント欄で",
+  "translation": "You guys, in the comments… (subtitle unclear)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "皆さん",
+    "base": "皆さん",
+    "reading": "みなさん",
+    "gloss": "everyone"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "too"
+   },
+   {
+    "text": "コメント欄",
+    "base": "コメント欄",
+    "reading": "こめんとらん",
+    "gloss": "comments section"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "in"
+   }
+  ]
+ },
+ {
+  "id": 393,
+  "start": "8:59",
+  "text": "高校生の自分に伝えたい事",
+  "translation": "…what you'd tell your high-school self…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "高校生",
+    "base": "高校生",
+    "reading": "こうこうせい",
+    "gloss": "high schooler"
+   },
+   {
+    "text": "の",
+    "base": "の",
+    "reading": "",
+    "gloss": "(links to noun)"
+   },
+   {
+    "text": "自分",
+    "base": "自分",
+    "reading": "じぶん",
+    "gloss": "self"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "to"
+   },
+   {
+    "text": "伝え",
+    "base": "伝える",
+    "reading": "つたえ",
+    "gloss": "to tell"
+   },
+   {
+    "text": "たい",
+    "base": "たい",
+    "reading": "",
+    "gloss": "want to"
+   },
+   {
+    "text": "事",
+    "base": "事",
+    "reading": "こと",
+    "gloss": "thing"
+   }
+  ]
+ },
+ {
+  "id": 394,
+  "start": "9:00",
+  "text": "コメント欄に書いてください!",
+  "translation": "…write it in the comments!",
+  "chunks": [],
+  "words": [
+   {
+    "text": "コメント欄",
+    "base": "コメント欄",
+    "reading": "こめんとらん",
+    "gloss": "comments section"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "in"
+   },
+   {
+    "text": "書い",
+    "base": "書く",
+    "reading": "かい",
+    "gloss": "to write"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "ください",
+    "base": "ください",
+    "reading": "",
+    "gloss": "please"
+   },
+   {
+    "text": "!",
+    "base": "!",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 395,
+  "start": "9:02",
+  "text": "逆にどんなんあるんかって気になるんで",
+  "translation": "Because I'm curious what kind of stuff there'll be. (subtitle unclear)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "逆",
+    "base": "逆",
+    "reading": "ぎゃく",
+    "gloss": "reverse"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "-ly (in turn)"
+   },
+   {
+    "text": "どんなん",
+    "base": "どんなん",
+    "reading": "",
+    "gloss": "what kind of thing (Kansai)"
+   },
+   {
+    "text": "ある",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "か",
+    "base": "か",
+    "reading": "",
+    "gloss": "question"
+   },
+   {
+    "text": "って",
+    "base": "って",
+    "reading": "",
+    "gloss": "(quoting)"
+   },
+   {
+    "text": "気",
+    "base": "気",
+    "reading": "き",
+    "gloss": "mind"
+   },
+   {
+    "text": "に",
+    "base": "に",
+    "reading": "",
+    "gloss": "(on)"
+   },
+   {
+    "text": "なる",
+    "base": "なる",
+    "reading": "",
+    "gloss": "to become (気になる = curious)"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "so"
+   }
+  ]
+ },
+ {
+  "id": 396,
+  "start": "9:04",
+  "text": "いい機会もあるんじゃないかな?",
+  "translation": "It might be a good chance, right?",
+  "chunks": [],
+  "words": [
+   {
+    "text": "いい",
+    "base": "いい",
+    "reading": "",
+    "gloss": "good"
+   },
+   {
+    "text": "機会",
+    "base": "機会",
+    "reading": "きかい",
+    "gloss": "opportunity"
+   },
+   {
+    "text": "も",
+    "base": "も",
+    "reading": "",
+    "gloss": "also"
+   },
+   {
+    "text": "ある",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "ん",
+    "base": "ん",
+    "reading": "",
+    "gloss": "(explaining)"
+   },
+   {
+    "text": "じゃない",
+    "base": "じゃない",
+    "reading": "",
+    "gloss": "isn't it"
+   },
+   {
+    "text": "かな",
+    "base": "かな",
+    "reading": "",
+    "gloss": "I wonder"
+   },
+   {
+    "text": "?",
+    "base": "?",
+    "reading": "",
+    "gloss": ""
+   }
+  ]
+ },
+ {
+  "id": 397,
+  "start": "9:05",
+  "text": "Twitterみたいな感じでね",
+  "translation": "Like on Twitter and that. (subtitle unclear)",
+  "chunks": [],
+  "words": [
+   {
+    "text": "Twitter",
+    "base": "Twitter",
+    "reading": "",
+    "gloss": "",
+    "name": true
+   },
+   {
+    "text": "みたいな",
+    "base": "みたいな",
+    "reading": "",
+    "gloss": "like"
+   },
+   {
+    "text": "感じ",
+    "base": "感じ",
+    "reading": "かんじ",
+    "gloss": "feel"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "in"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   }
+  ]
+ },
+ {
+  "id": 398,
+  "start": "9:06",
+  "text": "もし興味あったらね書いてください",
+  "translation": "If you're interested, write one.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "もし",
+    "base": "もし",
+    "reading": "",
+    "gloss": "if"
+   },
+   {
+    "text": "興味",
+    "base": "興味",
+    "reading": "きょうみ",
+    "gloss": "interest"
+   },
+   {
+    "text": "あっ",
+    "base": "ある",
+    "reading": "",
+    "gloss": "there is"
+   },
+   {
+    "text": "たら",
+    "base": "たら",
+    "reading": "",
+    "gloss": "if"
+   },
+   {
+    "text": "ね",
+    "base": "ね",
+    "reading": "",
+    "gloss": "you know"
+   },
+   {
+    "text": "書い",
+    "base": "書く",
+    "reading": "かい",
+    "gloss": "to write"
+   },
+   {
+    "text": "て",
+    "base": "て",
+    "reading": "",
+    "gloss": "(te-form)"
+   },
+   {
+    "text": "ください",
+    "base": "ください",
+    "reading": "",
+    "gloss": "please"
+   }
+  ]
+ },
+ {
+  "id": 399,
+  "start": "9:08",
+  "text": "はいそんな感じで",
+  "translation": "OK, so that's about it.",
+  "chunks": [],
+  "words": [
+   {
+    "text": "はい",
+    "base": "はい",
+    "reading": "",
+    "gloss": "OK"
+   },
+   {
+    "text": "そんな",
+    "base": "そんな",
+    "reading": "",
+    "gloss": "that"
+   },
+   {
+    "text": "感じ",
+    "base": "感じ",
+    "reading": "かんじ",
+    "gloss": "kind of way"
+   },
+   {
+    "text": "で",
+    "base": "で",
+    "reading": "",
+    "gloss": "with"
+   }
+  ]
+ },
+ {
+  "id": 400,
+  "start": "9:09",
+  "text": "面白いと思ったら",
+  "translation": "If you thought this was fun…",
+  "chunks": [],
+  "words": [
+   {
+    "text": "面白い",
+    "base": "面白い",
+    "reading": "おもしろい",
+    "gloss": "fun, interesting"
+   },
+   {
+    "text": "と",
+    "base": "と",
+    "reading": "",
+    "gloss": "(quoting)"
+   },
+   {
+    "text": "思っ",
+    "base": "思う",
+    "reading": "おもっ",
+    "gloss": "to think"
+   },
+   {
+    "text": "たら",
+    "base": "たら",
+    "reading": "",
+    "gloss": "if"
+   }
+  ]
+ }
+]

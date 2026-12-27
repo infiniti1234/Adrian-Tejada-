@@ -1,0 +1,1357 @@
+{
+ "201": {
+  "t": "Well, but something close to that? (subtitle unclear)",
+  "x": "まぁでもそれに近いぐらいのやつ？",
+  "w": [
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "でも",
+    "but"
+   ],
+   [
+    "それ",
+    "that"
+   ],
+   [
+    "に",
+    "to"
+   ],
+   [
+    "近い",
+    "close"
+   ],
+   [
+    "ぐらい",
+    "about"
+   ],
+   [
+    "の",
+    "(links to noun)"
+   ],
+   [
+    "やつ",
+    "thing"
+   ],
+   [
+    "？"
+   ]
+  ]
+ },
+ "202": {
+  "t": "But the coach didn't like them, sort of. (subtitle unclear)",
+  "x": "でも監督には嫌われとるみたいな",
+  "w": [
+   [
+    "でも",
+    "but"
+   ],
+   [
+    "監督",
+    "coach, manager"
+   ],
+   [
+    "に",
+    "by"
+   ],
+   [
+    "は",
+    "(contrast)"
+   ],
+   [
+    "嫌わ",
+    "to dislike",
+    "嫌う"
+   ],
+   [
+    "れ",
+    "(passive: be disliked)",
+    "れる"
+   ],
+   [
+    "とる",
+    "is (…ing) (Kansai for ている)"
+   ],
+   [
+    "みたいな",
+    "sort of"
+   ]
+  ]
+ },
+ "203": {
+  "t": "Yeah, that's right!",
+  "x": "そうやな！",
+  "w": [
+   [
+    "そう",
+    "so"
+   ],
+   [
+    "や",
+    "is (Kansai for だ)"
+   ],
+   [
+    "な",
+    "yeah"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "204": {
+  "t": "Because they weren't serious, after all.",
+  "x": "真面目じゃないからさ、やっぱり",
+  "w": [
+   [
+    "真面目",
+    "serious"
+   ],
+   [
+    "じゃ",
+    "is"
+   ],
+   [
+    "ない",
+    "not"
+   ],
+   [
+    "から",
+    "because"
+   ],
+   [
+    "さ",
+    "you know"
+   ],
+   [
+    "、"
+   ],
+   [
+    "やっぱり",
+    "after all"
+   ]
+  ]
+ },
+ "205": {
+  "t": "But they had the skill, so he had no choice but to play them.",
+  "x": "実力あるから使わざるを得ないっていうか",
+  "c": [
+   [
+    "ざるを得ない",
+    "have no choice but to"
+   ]
+  ],
+  "w": [
+   [
+    "実力",
+    "real ability"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "から",
+    "so"
+   ],
+   [
+    "使わ",
+    "to use",
+    "使う"
+   ],
+   [
+    "ざるを得ない",
+    "have no choice but to"
+   ],
+   [
+    "っていうか",
+    "sort of"
+   ]
+  ]
+ },
+ "206": {
+  "t": "Yeah yeah yeah yeah!",
+  "x": "そうそうそうそう！",
+  "w": [
+   [
+    "そうそうそうそう",
+    "yeah yeah"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "207": {
+  "t": "But anyway, high schoolers…",
+  "x": "いやでもまぁ高校生はな",
+  "w": [
+   [
+    "いや",
+    "no, well"
+   ],
+   [
+    "でも",
+    "but"
+   ],
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "高校生",
+    "high schoolers"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "な",
+    "you know"
+   ]
+  ]
+ },
+ "208": {
+  "t": "…people might say it's for life experience, but…",
+  "x": "社会経験とか言うかもしれんけど",
+  "w": [
+   [
+    "社会",
+    "society, the working world"
+   ],
+   [
+    "経験",
+    "experience"
+   ],
+   [
+    "とか",
+    "or something"
+   ],
+   [
+    "言う",
+    "to say"
+   ],
+   [
+    "かもしれん",
+    "might (Kansai)"
+   ],
+   [
+    "けど",
+    "but"
+   ]
+  ]
+ },
+ "209": {
+  "t": "…you'll get that in the working world whether you like it or not.",
+  "x": "そんなの社会で嫌でも経験するからさ",
+  "c": [
+   [
+    "嫌でも",
+    "like it or not"
+   ]
+  ],
+  "w": [
+   [
+    "そんなの",
+    "that sort of thing"
+   ],
+   [
+    "社会",
+    "the working world"
+   ],
+   [
+    "で",
+    "in"
+   ],
+   [
+    "嫌",
+    "unwanted"
+   ],
+   [
+    "でも",
+    "even if"
+   ],
+   [
+    "経験する",
+    "to experience"
+   ],
+   [
+    "から",
+    "because"
+   ],
+   [
+    "さ",
+    "you know"
+   ]
+  ]
+ },
+ "210": {
+  "t": "But club activities, you can't join those later! (subtitle unclear)",
+  "x": "逆に部活なんかもう入られへん！",
+  "w": [
+   [
+    "逆",
+    "reverse"
+   ],
+   [
+    "に",
+    "-ly (on the other hand)"
+   ],
+   [
+    "部活",
+    "club activities"
+   ],
+   [
+    "なんか",
+    "things like"
+   ],
+   [
+    "もう",
+    "any more"
+   ],
+   [
+    "入ら",
+    "to join",
+    "入る"
+   ],
+   [
+    "れ",
+    "can",
+    "れる"
+   ],
+   [
+    "へん",
+    "not (Kansai for ない)"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "211": {
+  "t": "You join uni circles and that, but…",
+  "w": [
+   [
+    "サークル",
+    "club (at uni)"
+   ],
+   [
+    "とか",
+    "and stuff"
+   ],
+   [
+    "そんなん",
+    "that sort of thing (Kansai)"
+   ],
+   [
+    "入る",
+    "to join"
+   ],
+   [
+    "けど",
+    "but"
+   ]
+  ],
+  "x": "サークルとかそんなん入るけど"
+ },
+ "212": {
+  "t": "…it's different, right!",
+  "x": "まぁ違うやん！",
+  "w": [
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "違う",
+    "different"
+   ],
+   [
+    "やん",
+    "right? (Kansai)"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "213": {
+  "t": "For that, a bit, you know… (subtitle unclear)",
+  "x": "そのためにはちょっと何かね",
+  "w": [
+   [
+    "その",
+    "that"
+   ],
+   [
+    "ため",
+    "sake"
+   ],
+   [
+    "に",
+    "for"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "ちょっと",
+    "a bit"
+   ],
+   [
+    "何か",
+    "like"
+   ],
+   [
+    "ね",
+    "you know"
+   ]
+  ]
+ },
+ "214": {
+  "t": "I know studying is important too, but…",
+  "x": "勉強もした方がいいのは分かるんですけど",
+  "c": [
+   [
+    "た方がいい",
+    "it's better to"
+   ]
+  ],
+  "w": [
+   [
+    "勉強",
+    "studying"
+   ],
+   [
+    "も",
+    "too"
+   ],
+   [
+    "し",
+    "to do",
+    "する"
+   ],
+   [
+    "た方がいい",
+    "it's better to"
+   ],
+   [
+    "の",
+    "(the fact)"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "分かる",
+    "to understand"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "けど",
+    "but"
+   ]
+  ]
+ },
+ "215": {
+  "t": "Studying, well, me…",
+  "w": [
+   [
+    "勉強",
+    "studying"
+   ],
+   [
+    "は",
+    "topic marker"
+   ],
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "俺",
+    "me"
+   ],
+   [
+    "は",
+    "topic marker"
+   ]
+  ],
+  "x": "勉強はまぁ俺は"
+ },
+ "216": {
+  "t": "…even if I went back now, I probably still wouldn't do it.",
+  "x": "今から戻ってもしてへんかなぁ、やっぱ",
+  "w": [
+   [
+    "今",
+    "now"
+   ],
+   [
+    "から",
+    "from"
+   ],
+   [
+    "戻っ",
+    "to go back",
+    "戻る"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "も",
+    "even if"
+   ],
+   [
+    "し",
+    "to do",
+    "する"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "へん",
+    "not (Kansai)"
+   ],
+   [
+    "かなぁ",
+    "I guess"
+   ],
+   [
+    "、"
+   ],
+   [
+    "やっぱ",
+    "after all"
+   ]
+  ]
+ },
+ "217": {
+  "t": "Well, but, like…",
+  "w": [
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "でも",
+    "but"
+   ],
+   [
+    "何か",
+    "like"
+   ]
+  ],
+  "x": "まぁでも何か"
+ },
+ "218": {
+  "t": "…I wish I'd done some stocks or something.",
+  "w": [
+   [
+    "株",
+    "stocks"
+   ],
+   [
+    "とか",
+    "or something"
+   ],
+   [
+    "し",
+    "to do",
+    "する"
+   ],
+   [
+    "とい",
+    "(in advance) (Kansai for ておい)",
+    "とく"
+   ],
+   [
+    "て",
+    "(te-form)"
+   ],
+   [
+    "欲しかっ",
+    "wanted (someone) to",
+    "欲しい"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "な",
+    "(to oneself)"
+   ],
+   [
+    "っていう",
+    "that's the"
+   ]
+  ],
+  "x": "株とかしといて欲しかったなっていう"
+ },
+ "219": {
+  "t": "So much of that!",
+  "x": "むちゃくちゃある！",
+  "w": [
+   [
+    "むちゃくちゃ",
+    "really, ridiculously"
+   ],
+   [
+    "ある",
+    "there is"
+   ],
+   [
+    "！"
+   ]
+  ]
+ },
+ "220": {
+  "t": "If I'd learned a bit about that…",
+  "w": [
+   [
+    "そこ",
+    "that (area)"
+   ],
+   [
+    "ちょっと",
+    "a bit"
+   ],
+   [
+    "学ん",
+    "to learn",
+    "学ぶ"
+   ],
+   [
+    "で",
+    "(te-form)"
+   ],
+   [
+    "おい",
+    "(in advance)",
+    "おく"
+   ],
+   [
+    "たら",
+    "if"
+   ]
+  ],
+  "x": "そこちょっと学んでおいたら"
+ },
+ "221": {
+  "t": "…I reckon I'd simply be smarter…",
+  "c": [
+   [
+    "んちゃうかなぁ",
+    "I reckon (Kansai)"
+   ]
+  ],
+  "w": [
+   [
+    "純粋",
+    "pure"
+   ],
+   [
+    "に",
+    "-ly"
+   ],
+   [
+    "賢く",
+    "smart",
+    "賢い"
+   ],
+   [
+    "なっ",
+    "to become",
+    "なる"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "ちゃう",
+    "isn't it (Kansai for 違う)"
+   ],
+   [
+    "かなぁ",
+    "I wonder"
+   ],
+   [
+    "って",
+    "(quoting)"
+   ]
+  ],
+  "x": "純粋に賢くなったんちゃうかなぁって"
+ },
+ "222": {
+  "t": "…I'd be a bit better with money, I reckon…",
+  "c": [
+   [
+    "お金に強い",
+    "good with money"
+   ]
+  ],
+  "w": [
+   [
+    "ちょっと",
+    "a bit"
+   ],
+   [
+    "お金",
+    "money"
+   ],
+   [
+    "に",
+    "at"
+   ],
+   [
+    "強い",
+    "strong"
+   ],
+   [
+    "人間",
+    "person"
+   ],
+   [
+    "だっ",
+    "was",
+    "だ"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "ちゃう",
+    "isn't it (Kansai for 違う)"
+   ],
+   [
+    "かなぁ",
+    "I wonder"
+   ],
+   [
+    "って",
+    "(quoting)"
+   ]
+  ],
+  "x": "ちょっとお金に強い人間だったんちゃうかなぁって"
+ },
+ "223": {
+  "t": "…I think, so there's that too.",
+  "w": [
+   [
+    "思う",
+    "to think"
+   ],
+   [
+    "から",
+    "so"
+   ],
+   [
+    "それ",
+    "that"
+   ],
+   [
+    "も",
+    "too"
+   ],
+   [
+    "あり",
+    "there is",
+    "ある"
+   ],
+   [
+    "ます",
+    "polite verb ending"
+   ],
+   [
+    "ね",
+    "you know"
+   ]
+  ],
+  "x": "思うからそれもありますね"
+ },
+ "224": {
+  "t": "And also…",
+  "w": [
+   [
+    "あと",
+    "also"
+   ],
+   [
+    "ね",
+    "you know"
+   ]
+  ],
+  "x": "あとね"
+ },
+ "225": {
+  "t": "My grandpa…",
+  "w": [
+   [
+    "僕",
+    "my"
+   ],
+   [
+    "おじいちゃん",
+    "grandpa"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "ね",
+    "you know"
+   ]
+  ],
+  "x": "僕おじいちゃんがね"
+ },
+ "226": {
+  "t": "…died about two years after I finished high school.",
+  "x": "高校卒業して2年ぐらいで死んじゃうんですよね",
+  "w": [
+   [
+    "高校",
+    "high school"
+   ],
+   [
+    "卒業し",
+    "to graduate",
+    "卒業する"
+   ],
+   [
+    "て",
+    "and"
+   ],
+   [
+    "2"
+   ],
+   [
+    "年",
+    "years"
+   ],
+   [
+    "ぐらい",
+    "about"
+   ],
+   [
+    "で",
+    "in"
+   ],
+   [
+    "死ん",
+    "to die",
+    "死ぬ"
+   ],
+   [
+    "じゃう",
+    "(sadly) end up",
+    "ちゃう"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "よね",
+    "you see"
+   ]
+  ]
+ },
+ "227": {
+  "t": "Well, he's the same grandpa for me and Maesu, but…",
+  "w": [
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "俺",
+    "me"
+   ],
+   [
+    "と",
+    "and"
+   ],
+   [
+    "まえっさん",
+    "name: Maesu, Hikaru's older brother",
+    "まえっさん",
+    "",
+    "name"
+   ],
+   [
+    "同じ",
+    "same"
+   ],
+   [
+    "な",
+    "is"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "や",
+    "is (Kansai for だ)"
+   ],
+   [
+    "けど",
+    "but"
+   ]
+  ],
+  "x": "まぁ俺とまえっさん同じなんやけど"
+ },
+ "228": {
+  "t": "Actually, with grandpa…",
+  "w": [
+   [
+    "実際",
+    "actually"
+   ],
+   [
+    "おじいちゃん",
+    "grandpa"
+   ],
+   [
+    "と",
+    "with"
+   ],
+   [
+    "ね",
+    "you know"
+   ]
+  ],
+  "x": "実際おじいちゃんとね"
+ },
+ "229": {
+  "t": "…back then I hardly talked with him at all.",
+  "w": [
+   [
+    "ほとんど",
+    "hardly"
+   ],
+   [
+    "当時",
+    "back then"
+   ],
+   [
+    "会話し",
+    "to talk",
+    "会話する"
+   ],
+   [
+    "なかっ",
+    "not",
+    "ない"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "というか",
+    "sort of"
+   ]
+  ],
+  "x": "ほとんど当時会話しなかったというか"
+ },
+ "230": {
+  "t": "Up to high school…",
+  "w": [
+   [
+    "高校生",
+    "high schooler"
+   ],
+   [
+    "まで",
+    "until"
+   ],
+   [
+    "は",
+    "topic marker"
+   ]
+  ],
+  "x": "高校生までは"
+ },
+ "231": {
+  "t": "…we'd go bug catching together…",
+  "w": [
+   [
+    "一緒",
+    "together"
+   ],
+   [
+    "に",
+    "-ly"
+   ],
+   [
+    "虫取り",
+    "bug catching"
+   ],
+   [
+    "し",
+    "to do",
+    "する"
+   ],
+   [
+    "たり",
+    "(and so on)"
+   ],
+   [
+    "とか",
+    "and stuff"
+   ]
+  ],
+  "x": "一緒に虫取りしたりとか"
+ },
+ "232": {
+  "t": "…and catch fish in the river and stuff, but…",
+  "w": [
+   [
+    "川",
+    "river"
+   ],
+   [
+    "の",
+    "'s"
+   ],
+   [
+    "魚",
+    "fish"
+   ],
+   [
+    "とっ",
+    "to catch",
+    "とる"
+   ],
+   [
+    "たり",
+    "(and so on)"
+   ],
+   [
+    "とか",
+    "and stuff"
+   ],
+   [
+    "し",
+    "to do",
+    "する"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "けど",
+    "but"
+   ]
+  ],
+  "x": "川の魚とったりとかしたんですけど"
+ },
+ "233": {
+  "t": "…right when I graduated high school…",
+  "w": [
+   [
+    "ちょうど",
+    "just, right when"
+   ],
+   [
+    "ね",
+    "you know"
+   ],
+   [
+    "まぁ",
+    "well"
+   ],
+   [
+    "俺",
+    "I"
+   ],
+   [
+    "高校",
+    "high school"
+   ],
+   [
+    "卒業し",
+    "to graduate",
+    "卒業する"
+   ],
+   [
+    "たら",
+    "when"
+   ]
+  ],
+  "x": "ちょうどねまぁ俺高校卒業したら"
+ },
+ "234": {
+  "t": "…I started working.",
+  "w": [
+   [
+    "仕事",
+    "work"
+   ],
+   [
+    "始め",
+    "to start",
+    "始める"
+   ],
+   [
+    "ちゃっ",
+    "(ended up)",
+    "ちゃう"
+   ],
+   [
+    "て",
+    "and"
+   ]
+  ]
+ },
+ "235": {
+  "t": "Bug catching stops, right? (subtitle unclear)",
+  "x": "虫取りも行かへんくなるでしょ？",
+  "w": [
+   [
+    "虫取り",
+    "bug catching"
+   ],
+   [
+    "も",
+    "also"
+   ],
+   [
+    "行か",
+    "to go",
+    "行く"
+   ],
+   [
+    "へんく",
+    "not (Kansai for なく)"
+   ],
+   [
+    "なる",
+    "to become"
+   ],
+   [
+    "でしょ",
+    "right?"
+   ],
+   [
+    "？"
+   ]
+  ]
+ },
+ "236": {
+  "t": "I wasn't around any more, right?",
+  "w": [
+   [
+    "いなく",
+    "not be there",
+    "いない"
+   ],
+   [
+    "なっ",
+    "to become",
+    "なる"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "でしょ",
+    "right?"
+   ],
+   [
+    "?"
+   ]
+  ]
+ },
+ "237": {
+  "t": "And I started my own work…",
+  "w": [
+   [
+    "で",
+    "and"
+   ],
+   [
+    "俺",
+    "I"
+   ],
+   [
+    "も",
+    "also"
+   ],
+   [
+    "自分",
+    "myself"
+   ],
+   [
+    "で",
+    "by"
+   ],
+   [
+    "仕事",
+    "work"
+   ],
+   [
+    "始め",
+    "to start",
+    "始める"
+   ],
+   [
+    "て",
+    "and"
+   ]
+  ]
+ },
+ "238": {
+  "t": "…and honestly all I did was work.",
+  "w": [
+   [
+    "ほんと",
+    "really"
+   ],
+   [
+    "仕事",
+    "work"
+   ],
+   [
+    "ばっかり",
+    "nothing but"
+   ],
+   [
+    "だっ",
+    "was",
+    "だ"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "ん",
+    "(explaining)"
+   ],
+   [
+    "です",
+    "is (polite)"
+   ],
+   [
+    "よね",
+    "you see"
+   ]
+  ]
+ },
+ "239": {
+  "t": "I almost never went back to my family home…",
+  "w": [
+   [
+    "実家",
+    "family home"
+   ],
+   [
+    "に",
+    "to"
+   ],
+   [
+    "帰る",
+    "to go back"
+   ],
+   [
+    "って",
+    "(quoting)"
+   ],
+   [
+    "事",
+    "thing"
+   ],
+   [
+    "が",
+    "subject marker"
+   ],
+   [
+    "ほぼ",
+    "almost"
+   ],
+   [
+    "無く",
+    "not exist",
+    "無い"
+   ],
+   [
+    "て",
+    "and"
+   ]
+  ]
+ },
+ "240": {
+  "t": "Even when I occasionally went home…",
+  "w": [
+   [
+    "たまに",
+    "occasionally"
+   ],
+   [
+    "実家",
+    "family home"
+   ],
+   [
+    "帰っ",
+    "to go back",
+    "帰る"
+   ],
+   [
+    "た",
+    "past tense"
+   ],
+   [
+    "時",
+    "when"
+   ],
+   [
+    "に",
+    "at"
+   ]
+  ]
+ }
+}
