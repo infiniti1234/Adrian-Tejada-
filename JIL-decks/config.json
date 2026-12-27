@@ -7,5 +7,6 @@
  "tts_model": "eleven_v3",
  "hikaru500": false,
  "video_front": "mix",
- "english_loanwords": "skip"
+ "english_loanwords": "skip",
+ "whisper_model": "medium"
 }
